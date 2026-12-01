@@ -1,0 +1,926 @@
+--------- beginning of system
+12-01 15:27:51.849  1875  2093 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:27:51.861  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10345
+--------- beginning of main
+12-01 15:27:51.875  2412  2502 E TraceUtils:  call instant
+12-01 15:27:51.877  2412  2502 E TraceUtils:  call instant
+12-01 15:27:51.912  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10272
+12-01 15:27:51.915  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.178123,dur:1027.23,max:35.91,min:29.97  
+12-01 15:27:51.959  2412  2502 E TraceUtils:  call instant
+12-01 15:27:51.960  1477  1477 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:am force-stop com.example.flutter_realtime_notification'
+12-01 15:27:51.960  2412  2502 E TraceUtils:  call instant
+12-01 15:27:51.982  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-01 15:27:51.983  1118  1223 I libPerfCtl: xgfGetFPS pid:11596 fps:-1
+12-01 15:27:51.991  2332  2339 I WifiHAL : LLS RSP: data=0xb40000728e415060, len=3740
+12-01 15:27:51.991  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-01 15:27:51.991  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-01 15:27:51.991  2332  2339 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-01 15:27:51.997  1875  5661 I ActivityManager: Force stopping com.example.flutter_realtime_notification appid=10347 user=0: from pid 11658
+12-01 15:27:52.000  1875  5661 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:27:52.001  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-01 15:27:52.002  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-01 15:27:52.002  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-01 15:27:52.002  1875  5661 I AppsFilter: interaction: PackageSetting{628cbec com.example.aplikasi_saya/10332} -> PackageSetting{4cbf72 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:27:52.002  1875  5661 I AppsFilter: interaction: PackageSetting{89bb24a com.android.microdroid.empty_payload/10252} -> PackageSetting{4cbf72 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:27:52.002  1875  5661 I AppsFilter: interaction: PackageSetting{9d9a5bb com.example.kerjain_tubes/10331} -> PackageSetting{4cbf72 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:27:52.002  1875  5661 I AppsFilter: interaction: PackageSetting{bccbad8 com.example.latihan_ui/10329} -> PackageSetting{4cbf72 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:27:52.002  1875  5661 I AppsFilter: interaction: PackageSetting{2298e31 com.example.lapar_app/10341} -> PackageSetting{4cbf72 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:27:52.002  1875  5661 I AppsFilter: interaction: PackageSetting{feaa916 com.example.latihan_provider/10338} -> PackageSetting{4cbf72 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:27:52.003  1875  5661 I AppsFilter: interaction: PackageSetting{372e297 com.example.latihan_shared_pref/10333} -> PackageSetting{4cbf72 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:27:52.003  1875  5661 I AppsFilter: interaction: PackageSetting{beac84 com.example.app_produk/10339} -> PackageSetting{4cbf72 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:27:52.009  1875  2207 I system_server: AssetManager2(0xb40000702b952ab8) locale list changing from [] to [in-ID]
+12-01 15:27:52.014  1875  2086 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:27:52.016  1875  2061 I system_server: Background young concurrent mark compact GC freed 41MB AllocSpace bytes, 182(3960KB) LOS objects, 26% free, 125MB/170MB, paused 320us,14.129ms total 164.735ms
+12-01 15:27:52.016  5384  5384 I RegisteredServicesCache: onReceive: Intent action: android.intent.action.PACKAGE_RESTARTED,packageName: com.example.flutter_realtime_notification
+12-01 15:27:52.017  1875  2207 I system_server: AssetManager2(0xb40000702b9dd898) locale list changing from [] to [in-ID]
+12-01 15:27:52.018  1875  2062 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-01 15:27:52.022  1875  2062 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-01 15:27:52.025  1875  2207 I system_server: AssetManager2(0xb40000702b945958) locale list changing from [] to [in-ID]
+12-01 15:27:52.047  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.09 dur=1030.28 max=34.23 min=31.71
+12-01 15:27:52.102  1875  2093 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:27:52.109  1875  2207 I system_server: AssetManager2(0xb40000702b94b0d8) locale list changing from [] to [in-ID]
+12-01 15:27:52.114  1077  1135 I netd    : tetherGetStats() -> {[TetherStatsParcel{iface: ccmni2, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}, TetherStatsParcel{iface: ccmni3, rxBytes: 3563519, rxPackets: 6311, txBytes: 1382701, txPackets: 5950, ifIndex: 0}, TetherStatsParcel{iface: wlan0, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}]} <3.91ms>
+12-01 15:27:52.324  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:27:52.419  1875  2093 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:27:52.442  1875  2318 I thermalLightController: updateBrightness!!!!!
+12-01 15:27:52.444  1875  2124 I AutomaticBrightnessController: set fast adjustment config to false
+12-01 15:27:52.447  1875  2124 I DisplayPowerController[0]: thermalLight brightnessState: 0.118363455 time: 15.0
+12-01 15:27:52.448  1875  2124 I DisplayPowerController[0]: thermalLight currentHlg: 0.58266586 targetHlg: 0.58266586 rate: 0.0
+12-01 15:27:52.947  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.028515,dur:1032.35,max:35.32,min:30.36  
+12-01 15:27:53.077  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.10 dur=1030.00 max=34.31 min=32.27
+12-01 15:27:53.094  2733  3416 I TranVoDataController: isVoDataCloudEnabled : true
+12-01 15:27:53.325  1320  1338 E thermal_core: node_read:"Failed to open /sys/kernel/thermal/abnormal_temp: No such file or directory\n"
+12-01 15:27:53.325  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:27:53.392  2402  2531 I Usf_Hiber/importantScene: widget: packageName=com.rlk.weathers
+12-01 15:27:53.574  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-01 15:27:53.575  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-01 15:27:53.575  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :326 SSID :"NAWAF"
+12-01 15:27:53.576  1875  3839 I WifiNetworkQuality: 168.15/169.58
+12-01 15:27:53.577  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-01 15:27:53.577  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 5
+12-01 15:27:53.577  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-53
+12-01 15:27:53.660  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:27:53.788  1875  2093 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:27:53.844  1875  2093 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:27:53.857  1077  1135 I netd    : tetherGetStats() -> {[TetherStatsParcel{iface: ccmni2, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}, TetherStatsParcel{iface: ccmni3, rxBytes: 3563519, rxPackets: 6311, txBytes: 1382701, txPackets: 5950, ifIndex: 0}, TetherStatsParcel{iface: wlan0, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}]} <7.21ms>
+12-01 15:27:53.867  1077  1135 I netd    : socketDestroy([UidRangeParcel{start: 10345, stop: 10345}], []) <3.45ms>
+12-01 15:27:53.973  1875  2093 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:27:53.977  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.122454,dur:1029.13,max:48.61,min:16.89  
+12-01 15:27:54.024  2402  2531 I Usf_Hiber/importantScene: widget: packageName=com.mediaplus.kalender
+12-01 15:27:54.107  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.09 dur=1030.31 max=49.72 min=16.40
+12-01 15:27:54.157  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:27:54.326  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:27:54.404  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:27:54.404, policy_scene_name=board-temperature-changed, policy_start_time=1321949680, policy_policy_name=cpu-optimizer, policy_end_time=1321949680}] tid = 37
+12-01 15:27:54.408  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=41.005C, level=40, scene=scene_short_video, fgPkg=com.ss.android.ugc.trill, fgAct=com.ss.android.ugc.aweme.detail.ui.DetailActivity, screenOn=true, backlight=31, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1800000,cluster1=2200000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-01 15:27:54.408  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:27:54.405, policy_scene_name=board-temperature-changed, policy_start_time=1321949681, policy_policy_name=thermal-policy, policy_end_time=1321949684}] tid = 37
+12-01 15:27:54.752  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:27:54.992  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:29.547836,dur:1015.30,max:51.01,min:15.23  
+12-01 15:27:55.019  2332  2339 I WifiHAL : LLS RSP: data=0xb40000728e415060, len=3740
+12-01 15:27:55.019  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-01 15:27:55.019  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-01 15:27:55.019  2332  2339 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-01 15:27:55.036  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-01 15:27:55.037  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-01 15:27:55.037  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-01 15:27:55.121  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=29.60 dur=1013.64 max=50.15 min=16.08
+12-01 15:27:55.328  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:27:56.021  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.120356,dur:1029.20,max:35.53,min:31.88  
+12-01 15:27:56.152  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.07 dur=1031.00 max=33.87 min=32.46
+12-01 15:27:56.329  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:27:56.581  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-01 15:27:56.582  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-01 15:27:56.582  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :326 SSID :"NAWAF"
+12-01 15:27:56.583  1875  3839 I WifiNetworkQuality: 78.86/79.46
+12-01 15:27:56.584  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-01 15:27:56.584  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 5
+12-01 15:27:56.585  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-49
+12-01 15:27:57.052  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.076378,dur:1030.71,max:35.61,min:30.77  
+12-01 15:27:57.181  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.11 dur=1029.48 max=34.18 min=32.22
+12-01 15:27:57.330  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:27:57.412  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:27:57.411, policy_scene_name=board-temperature-changed, policy_start_time=1321952687, policy_policy_name=cpu-optimizer, policy_end_time=1321952687}] tid = 37
+12-01 15:27:57.416  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=40.923C, level=40, scene=scene_short_video, fgPkg=com.ss.android.ugc.trill, fgAct=com.ss.android.ugc.aweme.detail.ui.DetailActivity, screenOn=true, backlight=31, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1800000,cluster1=2200000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-01 15:27:57.417  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:27:57.413, policy_scene_name=board-temperature-changed, policy_start_time=1321952689, policy_policy_name=thermal-policy, policy_end_time=1321952692}] tid = 37
+12-01 15:27:58.065  2332  2339 I WifiHAL : LLS RSP: data=0xb40000728e415060, len=3740
+12-01 15:27:58.066  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-01 15:27:58.066  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-01 15:27:58.066  2332  2339 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-01 15:27:58.076  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-01 15:27:58.076  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-01 15:27:58.077  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-01 15:27:58.081  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.125517,dur:1029.03,max:48.92,min:17.49  
+12-01 15:27:58.128  1213  1213 I BufferQueueProducer: [StatusBar#92](this:0xb400006eb133a850,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=0.10 dur=10169.86 max=10169.86 min=10169.86
+12-01 15:27:58.207  2733  3416 I TranVoDataController: isVoDataCloudEnabled : true
+12-01 15:27:58.211  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.11 dur=1029.52 max=49.68 min=16.85
+12-01 15:27:58.331  1320  1338 E thermal_core: node_read:"Failed to open /sys/kernel/thermal/abnormal_temp: No such file or directory\n"
+12-01 15:27:58.331  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:27:59.111  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:31.046530,dur:1030.71,max:35.98,min:15.88  
+12-01 15:27:59.121  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-01 15:27:59.243  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.04 dur=1032.08 max=34.11 min=32.23
+12-01 15:27:59.332  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:27:59.346   691   699 E memoryleak_detector: [memoryleak_detector] Configer Thread : loop
+12-01 15:27:59.347   691   703 E memoryleak_detector: [memoryleak_detector] Reader Thread : kernel
+12-01 15:27:59.348   691   703 E memoryleak_detector: [memoryleak_detector] Reader Thread : kernel : loop
+12-01 15:27:59.350   691   702 E memoryleak_detector: [memoryleak_detector] Writer Thread : kernel : parse_method_kernel slab_unreclaim:496780 vmalloc_used:390128
+12-01 15:27:59.350   691   702 E memoryleak_detector: [memoryleak_detector] Writer Thread : kernel
+12-01 15:27:59.350   691   702 E memoryleak_detector: [memoryleak_detector] Writer Thread : kernel loop
+12-01 15:27:59.352  1875  3832 I WifiStatistics:WifiNetworkCheck: Ping result: {success=true, time=20ms}
+12-01 15:27:59.388  4138  4155 I AegisJNIEventCallback: [tran_ebpf] Collected GPU memory data: {"gpu_0":{"global_total":815370240,"pid_1213":281169920,"pid_1356":4177920,"pid_1362":401408,"pid_1875":15499264,"pid_2388":72392704,"pid_2719":4722688,"pid_2774":29761536,"pid_2788":210231296,"pid_3601":11157504,"pid_3730":9048064,"pid_3985":557056,"pid_5891":4288512,"pid_10008":11124736,"pid_11596":4845568,"pid_11610":4071424,"pid_14677":39886848,"pid_15093":42078208,"pid_18863":417792,"pid_21751":3981312,"pid_22088":7548928,"pid_22778":55603200,"pid_26706":6967296,"pid_27340":7323648,"pid_30058":417792,"pid_31549":157184000,"pid_31755":557056}}
+12-01 15:27:59.394  4138  4155 W AegisClient: Service vendor.transsion.hardware.aegis.IAegisService/default does not exist
+12-01 15:27:59.394  4138  4155 E AegisClient: AegisService not available
+12-01 15:27:59.394  4138  4155 E AegisJNIEventCallback: [tran_ebpf] Failed to report GPU memory data to Aegis
+12-01 15:27:59.589  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-01 15:27:59.593  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-01 15:27:59.594  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :326 SSID :"NAWAF"
+12-01 15:27:59.596  1875  3839 I WifiNetworkQuality: 0.01/0.02
+12-01 15:27:59.596  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-01 15:27:59.597  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 5
+12-01 15:27:59.597  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-49
+12-01 15:27:59.634  1077  1095 E TcpSocketMonitor: TcpSocketMonitor.poll() error: tcpListener is nullptr
+12-01 15:27:59.956  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:28:00.014  2774  3255 W BroadcastDispatcherLog: [89918] Broadcast received for user 0: Intent { act=android.intent.action.TIME_TICK flg=0x50200010 xflg=0x4 }
+12-01 15:28:00.017  2774  3255 W BroadcastDispatcherLog: [89919] Broadcast received for user -1: Intent { act=android.intent.action.TIME_TICK flg=0x50200010 xflg=0x4 }
+12-01 15:28:00.021  5336  5724 I Kolun_AI.StepCount: [16.03.00.018]onTimeTick()
+12-01 15:28:00.055  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:28:00.058  1213  1213 I BufferQueueProducer: [StatusBar#92](this:0xb400006eb133a850,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=0.52 dur=1930.02 max=1930.02 min=1930.02
+12-01 15:28:00.122  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-01 15:28:00.158  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:29.616055,dur:1046.73,max:56.09,min:14.74  
+12-01 15:28:00.256  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=29.62 dur=1012.94 max=52.30 min=15.78
+12-01 15:28:00.333  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:00.423  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:00.423, policy_scene_name=board-temperature-changed, policy_start_time=1321955699, policy_policy_name=cpu-optimizer, policy_end_time=1321955699}] tid = 37
+12-01 15:28:00.430  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=40.812C, level=40, scene=scene_short_video, fgPkg=com.ss.android.ugc.trill, fgAct=com.ss.android.ugc.aweme.detail.ui.DetailActivity, screenOn=true, backlight=31, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1800000,cluster1=2200000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-01 15:28:00.431  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:00.424, policy_scene_name=board-temperature-changed, policy_start_time=1321955700, policy_policy_name=thermal-policy, policy_end_time=1321955706}] tid = 37
+12-01 15:28:00.518  2788  2788 I Pictorial2Controller: action=android.intent.action.TIME_TICK
+12-01 15:28:00.518  2788  2788 I Pictorial2Controller: wakeupEngine
+12-01 15:28:00.518 32017 32047 I TAB.TimeTickDataProvider: dispatch event data, event type: TimeTickEvent
+12-01 15:28:00.519  2788  2788 I sruty   : assets: init local assetsmanager(0xb40000702b931a70) for android.
+12-01 15:28:00.519  2788  2788 I sruty   : AndroidLilyContext(1) resumed
+12-01 15:28:00.519  2788  2788 I sruty   : CustomPictorialApp(1): resumed..
+12-01 15:28:00.519  2788  2788 I sruty   : sr_application: 0xb400006fdb92e390 on resume..
+12-01 15:28:00.520  2788  3073 W sruty   : srevent2: event 48 has not been registed !
+12-01 15:28:00.520 32017 32017 I TAB.TimeWorkManager: onBusEvent:event={"eventName":"TimeTickEvent","currentTime":"15_28"}
+12-01 15:28:00.520 32017 32017 I TAB.BrainEventManager: TimeTickEvent: currentTime=15_28
+12-01 15:28:00.521 32017   509 I TAB.RuleManager: parseInnerTimeRule: ruleId=10012, rawValues=[20_00] ruleId=10004, rawValues=[20_00] ruleId=10003, rawValues=[10_00] ruleId=10035, rawValues=[11_00] ruleId=10013, rawValues=[09_50, 13_30]
+12-01 15:28:00.527  2788  3074 I Keyguard_Clock: getWallpaperClock, level: 4, hourString: 15, minString: 28, clockType: digital_horizontal_center_clock, clockFont: fonts/Transsion-Tecno.ttf data: Des 1 
+12-01 15:28:00.528  2788  3074 I sruty   : Pictorial(0xb400006fdb92e390): set clock string(15:28)
+12-01 15:28:00.535  2788  3073 I sruty   : ClockFactory(1): update clock(15:28)
+12-01 15:28:00.538  1213  1213 I BufferQueueProducer: [Wallpaper BBQ wrapper#64](this:0xb400006eb12f07b0,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=0.03 dur=60005.21 max=59954.80 min=50.41
+12-01 15:28:00.685  1086 30985 W audio_sw_mixer: sw_mixer_mix_fp_direct_write(-),   MIXER_PLAYBACK  , path T_DEEP=>T_PRIMARY   , size_out 16384, rb     0, latency/total: 42.666/68.480 (60.202+0.005+8.273) ms
+12-01 15:28:00.706 31549 10855 I MediaCodec: [0x6fabd8d750] setState: 7
+12-01 15:28:00.745  1099 10860 W C2MtkComponent: [0xB400006FC2716870] processQueue: queue is empty.
+12-01 15:28:00.745  1099 10861 W C2MtkComponent: [0xB400006FC2716870] processPreQueue: queue is empty.
+12-01 15:28:00.745  1099 10864 W C2MtkComponent: [0xB400006FC2716870] processPostQueue: queue is empty.
+12-01 15:28:00.747 31549 10855 I MediaCodec: [0x6fabd8d750] setState: 8
+12-01 15:28:00.752 31549 10855 I MediaCodec: [0x6fabd8d750] setState: 6
+12-01 15:28:00.756 31549 10855 I CCodecConfig: query failed after returning 31 values (BAD_INDEX)
+12-01 15:28:00.757 31549 10855 I CCodecConfig: c2 config diff is   c2::u32 coded.vui.color.matrix = 3
+12-01 15:28:00.757 31549 10855 I CCodecConfig:   c2::u32 coded.vui.color.primaries = 3
+12-01 15:28:00.757 31549 10855 I CCodecConfig:   c2::u32 coded.vui.color.transfer = 3
+12-01 15:28:00.761 31549 10855 W Codec2Client: query -- param skipped: index = 1342179345.
+12-01 15:28:00.761 31549 10855 W Codec2Client: query -- param skipped: index = 2415921170.
+12-01 15:28:00.761 31549 10855 W Codec2Client: query -- param skipped: index = 1610614798.
+12-01 15:28:00.874  5336  6137 I DataStorageManager: batchSaveRunnable  isBatchSaveRunning true
+12-01 15:28:00.874  5336  6137 I DataStorageManager: postBatchSave skip and call next 10s
+12-01 15:28:00.902  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:28:00.965  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:28:01.015  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:28:01.092  2332  2339 I WifiHAL : LLS RSP: data=0xb40000728e415060, len=3740
+12-01 15:28:01.092  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-01 15:28:01.092  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-01 15:28:01.092  2332  2339 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-01 15:28:01.104  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-01 15:28:01.106  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-01 15:28:01.106  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-01 15:28:01.122  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-01 15:28:01.122  1118  1223 I libPerfCtl: xgfGetFPS pid:2788 fps:-1
+12-01 15:28:01.137  1213  1213 I BufferQueueProducer: [StatusBar#92](this:0xb400006eb133a850,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=0.93 dur=1078.64 max=1078.64 min=1078.64
+12-01 15:28:01.187  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:28.191381,dur:1028.68,max:97.95,min:13.33  
+12-01 15:28:01.270  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=25.65 dur=1013.83 max=99.03 min=16.00
+12-01 15:28:01.335  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:01.521  2788  2788 I Pictorial2Controller: pauseEngine
+12-01 15:28:01.523  2788  2788 I sruty   : AndroidLilyContext(1) paused
+12-01 15:28:01.524  2788  2788 I sruty   : CustomPictorialApp(1): paused..
+12-01 15:28:01.524  2788  2788 I sruty   : sr_application: 0xb400006fdb92e390 on pause..
+12-01 15:28:02.122  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-01 15:28:02.122  1118  1223 I libPerfCtl: xgfGetFPS pid:2788 fps:-1
+12-01 15:28:02.203  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:29.511036,dur:1016.57,max:51.52,min:30.55  
+12-01 15:28:02.300  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.09 dur=1030.32 max=34.29 min=32.02
+12-01 15:28:02.335  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:02.599  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-01 15:28:02.600  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-01 15:28:02.601  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :326 SSID :"NAWAF"
+12-01 15:28:02.603  1875  3839 I WifiNetworkQuality: 0.21/0.68
+12-01 15:28:02.603  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-01 15:28:02.604  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 5
+12-01 15:28:02.604  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-50
+12-01 15:28:03.122  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-01 15:28:03.123  1118  1223 I libPerfCtl: xgfGetFPS pid:2788 fps:-1
+12-01 15:28:03.233  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.112398,dur:1029.48,max:35.92,min:31.04  
+12-01 15:28:03.329  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.12 dur=1029.34 max=34.04 min=32.41
+12-01 15:28:03.330  2733  3416 I TranVoDataController: isVoDataCloudEnabled : true
+12-01 15:28:03.337  1320  1338 E thermal_core: node_read:"Failed to open /sys/kernel/thermal/abnormal_temp: No such file or directory\n"
+12-01 15:28:03.337  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:03.436  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:03.436, policy_scene_name=board-temperature-changed, policy_start_time=1321958712, policy_policy_name=cpu-optimizer, policy_end_time=1321958712}] tid = 37
+12-01 15:28:03.442  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=40.808C, level=40, scene=scene_short_video, fgPkg=com.ss.android.ugc.trill, fgAct=com.ss.android.ugc.aweme.detail.ui.DetailActivity, screenOn=true, backlight=31, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1800000,cluster1=2200000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-01 15:28:03.443  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:03.437, policy_scene_name=board-temperature-changed, policy_start_time=1321958712, policy_policy_name=thermal-policy, policy_end_time=1321958718}] tid = 37
+12-01 15:28:03.541 29870 29908 I Finsky  : [69829] AIM: AppInfoManager-Perf > Destroying AppInfoManager ...
+12-01 15:28:04.123  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-01 15:28:04.123  1118  1223 I libPerfCtl: xgfGetFPS pid:2788 fps:-1
+12-01 15:28:04.124  2332  2339 I WifiHAL : LLS RSP: data=0xb40000728e415060, len=3740
+12-01 15:28:04.124  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-01 15:28:04.124  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-01 15:28:04.124  2332  2339 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-01 15:28:04.138  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-01 15:28:04.138  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-01 15:28:04.138  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-01 15:28:04.263  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.084646,dur:1030.43,max:35.43,min:31.47  
+12-01 15:28:04.275 29870 29906 I Finsky  : [69827] AIM: AppInfoManager-Perf > Destroying AppInfoManager ...
+12-01 15:28:04.338  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:04.360  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.07 dur=1030.83 max=34.04 min=32.32
+12-01 15:28:05.294  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.086611,dur:1030.36,max:35.04,min:29.49  
+12-01 15:28:05.339  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:05.373  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=29.60 dur=1013.48 max=49.93 min=32.61
+12-01 15:28:05.608  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-01 15:28:05.609  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-01 15:28:05.610  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :326 SSID :"NAWAF"
+12-01 15:28:05.612  1875  3839 I WifiNetworkQuality: 0.03/0.22
+12-01 15:28:05.613  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-01 15:28:05.613  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 5
+12-01 15:28:05.614  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-51
+12-01 15:28:06.173  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:28:06.307  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:29.610743,dur:1013.15,max:51.38,min:15.55  
+12-01 15:28:06.339  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:06.387  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.58 dur=1013.78 max=50.54 min=16.05
+12-01 15:28:06.448  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:06.448, policy_scene_name=board-temperature-changed, policy_start_time=1321961724, policy_policy_name=cpu-optimizer, policy_end_time=1321961724}] tid = 37
+12-01 15:28:06.453  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=40.767C, level=40, scene=scene_short_video, fgPkg=com.ss.android.ugc.trill, fgAct=com.ss.android.ugc.aweme.detail.ui.DetailActivity, screenOn=true, backlight=31, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1800000,cluster1=2200000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-01 15:28:06.453  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:06.449, policy_scene_name=board-temperature-changed, policy_start_time=1321961725, policy_policy_name=thermal-policy, policy_end_time=1321961728}] tid = 37
+12-01 15:28:06.470  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:28:06.715  1875  2409 I rmsSS_DownloadState: download app list size :1,list:[com.ss.android.ugc.trill]
+12-01 15:28:06.737  1099 10869 W C2MtkBufferManager: [0xB4000070D27188C0] fetchNewCcBlock: wait fence 0x0xb400006fd273fdd0 failed. ret 110
+12-01 15:28:07.152  2332  2339 I WifiHAL : LLS RSP: data=0xb40000728e415060, len=3740
+12-01 15:28:07.152  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-01 15:28:07.152  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-01 15:28:07.152  2332  2339 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-01 15:28:07.161  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-01 15:28:07.162  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-01 15:28:07.163  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-01 15:28:07.337  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.103308,dur:1029.79,max:51.33,min:16.10  
+12-01 15:28:07.342  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:07.400  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=29.62 dur=1012.93 max=50.25 min=16.31
+12-01 15:28:08.137  6715  6940 E Athena  : ------------------------------------------------------------
+12-01 15:28:08.137  6715  6940 E Athena  : 
+12-01 15:28:08.137  6715  6940 E Athena  :   - Athena is in Release mode with log enabled. Please set AthenaAnalytics.setDebug(false) to release this APK （Debug模式）[com.transsion.iotservice]
+12-01 15:28:08.137  6715  6940 E Athena  : 
+12-01 15:28:08.137  6715  6940 E Athena  : ------------------------------------------------------------
+12-01 15:28:08.343  1320  1338 E thermal_core: node_read:"Failed to open /sys/kernel/thermal/abnormal_temp: No such file or directory\n"
+12-01 15:28:08.344  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:08.367  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:30.085791,dur:1030.39,max:35.53,min:31.92  
+12-01 15:28:08.431  1213  1213 I BufferQueueProducer: [[BBQ] TTPS-Player-324#268925#268926](this:0xb400006eb139b570,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=30.06 dur=1031.15 max=33.94 min=32.54
+12-01 15:28:08.559 31549  6055 E SensorManager: start observe ops mode change for app com.ss.android.ugc.trill ,sensor = 1
+12-01 15:28:08.567  1101  1101 I OriginChannel: flush: [1]
+12-01 15:28:08.568  1875  5887 I SensorService: enable: connectionUid = 10284; connectionPackage = cs.bd.o.y1; handle = 0x01000001; activate = true
+12-01 15:28:08.569  1101  1249 I HfLooper: [1] flush complete
+12-01 15:28:08.570 31549  6055 E SensorManager: start observe ops mode change for app com.ss.android.ugc.trill ,sensor = 4
+12-01 15:28:08.575  1101  1101 I OriginChannel: batch: [4,200000000,0]
+12-01 15:28:08.577  1875  5887 I SensorService: 	>>> actuating h/w activate handle=16777220 enabled=1
+12-01 15:28:08.577  1101  1101 I OriginChannel: activate: [4,1]
+12-01 15:28:08.581  1875  5887 I SensorService: enable: connectionUid = 10284; connectionPackage = cs.bd.o.y1; handle = 0x01000004; activate = true
+12-01 15:28:08.618  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-01 15:28:08.618  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-01 15:28:08.619  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :326 SSID :"NAWAF"
+12-01 15:28:08.620  1875  3839 I WifiNetworkQuality: 0.79/1.10
+12-01 15:28:08.620  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-01 15:28:08.620  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 5
+12-01 15:28:08.620  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-53
+12-01 15:28:09.232  1477  1477 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:am start -n com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity'
+12-01 15:28:09.283  1875  5661 I ActivityManager: AgaresFW_starting=Intent { flg=0x10000000 cmp=com.example.flutter_realtime_notification/.MainActivity }
+12-01 15:28:09.283  1875  5661 W TranPerf-SystemBinderBigCoreFeature: [setAffinity] Tid:5661 mask:240
+12-01 15:28:09.283  1875  5661 W TranPerf-SystemBinderBigCoreFeature: [setAffinity] Pid:5661 mask:240
+12-01 15:28:09.285  2402  6707 I Usf_Hiber/fastState: do fastFreeze reason=appStart
+12-01 15:28:09.285  2402  2537 W Usf_Hiber/fastState: uid=10284 is resume
+12-01 15:28:09.285  2402  2537 W Usf_Hiber/fastState: uid=10290 is default-app
+12-01 15:28:09.285  2402  2537 W Usf_Hiber/fastState: uid=10113 is default-app
+12-01 15:28:09.283  1875  1875 W binder:1875_12: type=1400 audit(0.0:11468194): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=607 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-01 15:28:09.285  1875  5661 I ActivityTaskManager: floatWindow: multiWindowId = 0
+12-01 15:28:09.285  1875  5661 W ActivityTaskManager: callingPackage for (uid=2000, pid=11674) has no WPC
+12-01 15:28:09.286  1875  5661 I ActivityStartInterceptor: isBal04:false,isBal05:false
+12-01 15:28:09.286  1875  5661 I TranStartActivityBal: shouldIntercept, recordKey: com.android.shell|com.example.flutter_realtime_notification activityRecord.size = 0 activityRecord.getSize = 0
+12-01 15:28:09.286  2412  2474 E rms_ProcState: getProcByPid failed procInfo null, pid = 7173, userId=0
+12-01 15:28:09.286  2412  2474 E rms_ReclaimPivot: ProcInfo is null, pid: 7173
+12-01 15:28:09.286  1875  5661 W ActivityStartInterceptor: package = com.example.flutter_realtime_notification ,opsmode = 2
+12-01 15:28:09.286  1875  5661 I ActivityTaskManager: TaskLaunchParamsModifier: pkgName = null, isMultiWindowTaskDisplayArea  = false
+12-01 15:28:09.286  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10074
+12-01 15:28:09.286  1875  5661 I AppLockLice: onActivityStarterIntercept: callingPackage = com.android.shell, aInfo.packageName:com.example.flutter_realtime_notification,mComeLockPkgList =[]
+12-01 15:28:09.287  1875  5661 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+12-01 15:28:09.287  1875  5661 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+12-01 15:28:09.287  1875  5661 W OptProp : Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+12-01 15:28:09.287  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10134
+12-01 15:28:09.288  1875  5661 I Transition:  syncId = -1, mSyncId = 14382, recentAnim = false, wc = ActivityRecord{102762931 u0 com.example.flutter_realtime_notification/.MainActivity,wc.requestVisible = false, wc.visible = false
+12-01 15:28:09.288  1875  5661 I ActivityTaskManager: TaskLaunchParamsModifier: pkgName = null, isMultiWindowTaskDisplayArea  = false
+12-01 15:28:09.288  1875  5661 I ActivityTaskManager: TaskLaunchParamsModifier: pkgName = null
+12-01 15:28:09.288  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10142
+12-01 15:28:09.288  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10196
+12-01 15:28:09.288  1875  5661 I ActivityTaskManager: TaskLaunchParamsModifier: pkgName = null, isMultiWindowTaskDisplayArea  = false
+12-01 15:28:09.288  1875  5661 I ActivityTaskManager: TaskLaunchParamsModifier: pkgName = null
+12-01 15:28:09.288  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10207
+12-01 15:28:09.289  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10222
+12-01 15:28:09.289  1875  5661 W libc    : Access denied finding property "ro.odm.tr_game.controller.feature.support"
+12-01 15:28:09.289  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10237
+12-01 15:28:09.289  1875  5661 I ActivityTaskManager: needHookReparentToDefaultDisplay: sourceRecord = null,r = ActivityRecord{102762931 u0 com.example.flutter_realtime_notification/.MainActivity t-1}, tda = null
+12-01 15:28:09.289  2402  2537 I Usf_Hiber/fastState: fastFreeze reason=appStart size=8 uids=[10074, 10134, 10142, 10196, 10207, 10222, 10237, 10256] about costTime=4ms
+12-01 15:28:09.289  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10256
+12-01 15:28:09.290  1875  5661 W libc    : Access denied finding property "ro.odm.tr_game.controller.feature.support"
+12-01 15:28:09.290  1875  5661 W libc    : Access denied finding property "ro.odm.tr_game.controller.feature.support"
+12-01 15:28:09.287  1875  1875 W binder:1875_12: type=1400 audit(0.0:11468195): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=607 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-01 15:28:09.287  1875  1875 W binder:1875_12: type=1400 audit(0.0:11468196): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=607 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-01 15:28:09.291  1139  1165 I mtkpower@impl: [setMode] type:5, enabled:1
+12-01 15:28:09.291  1875  2087 W BoostModuleDispatcher: Not found identify scenario.
+12-01 15:28:09.291  1875  5661 I ActivityTaskManager: TaskLaunchParamsModifier: pkgName = null, isMultiWindowTaskDisplayArea  = false
+12-01 15:28:09.291  1875  5661 I ActivityTaskManager: TaskLaunchParamsModifier: pkgName = null
+12-01 15:28:09.292  1875  5661 W libc    : Access denied finding property "ro.odm.tr_game.controller.feature.support"
+12-01 15:28:09.287  1875  1875 W binder:1875_12: type=1400 audit(0.0:11468197): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=607 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-01 15:28:09.292  1875  5661 I Transition:  syncId = -1, mSyncId = 14382, recentAnim = false, wc = Task{f31776e #7644 type=standard I=com.example.flutter_realtime_notification/.MainActivity},wc.requestVisible = false, wc.visible = false
+12-01 15:28:09.292  1139  1232 I libPowerHal: [perfLockAcq] idx:0 hdl:700038 hint:124 pid:1139 tid:1139 duration:30000 lock_user:vendor.mediatek => ret_hdl:700038
+12-01 15:28:09.292  1139  1232 I libPowerHal: [setClusterFreq] LAUNCH set cpufreq[0] min:2000000 max:-1 cpufreq[1] min:2500000 max:-1 
+12-01 15:28:09.292  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 0, maxToSet value: 1800000
+12-01 15:28:09.292  1139  1232 I libPowerHal: [tran_thermal_engine] cluster2 = 0, freqToSet value: 1800000
+12-01 15:28:09.293  1139  1232 I libPowerHal: [thermal ux] update cluster0 to freqToSet:2000000 maxToSet:2000000
+12-01 15:28:09.293  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 1, maxToSet value: 2200000
+12-01 15:28:09.293  1139  1232 I libPowerHal: [tran_thermal_engine] cluster2 = 1, freqToSet value: 2200000
+12-01 15:28:09.293  1139  1232 I libPowerHal: [thermal ux] update cluster1 to freqToSet:2500000 maxToSet:2500000
+12-01 15:28:09.293  1139  1232 I libPowerHal: [setClusterFreq]  set cpu_ctrl cpufreq: 2000000 -1 2500000 -1 
+12-01 15:28:09.293  1139  1232 I libPowerHal: [setClusterHardFreq] LAUNCH: hard userlimit set cpu freq: -1 -1 -1 -1
+12-01 15:28:09.293  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 0, maxToSet value: 1800000
+12-01 15:28:09.293  1139  1232 I libPowerHal: [tran_thermal_engine] cluster2 = 0, freqToSet value: 1800000
+12-01 15:28:09.294  1139  1232 I libPowerHal: [thermal ux] update cluster0 to freqToSet:2000000 maxToSet:2000000
+12-01 15:28:09.294  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 1, maxToSet value: 2200000
+12-01 15:28:09.294  1139  1232 I libPowerHal: [tran_thermal_engine] cluster2 = 1, freqToSet value: 2200000
+12-01 15:28:09.294  1139  1232 I libPowerHal: [thermal ux] update cluster1 to freqToSet:2500000 maxToSet:2500000
+12-01 15:28:09.294  1139  1232 I libPowerHal: [setClusterFreq]  set cpu_ctrl cpufreq: 2000000 -1 2500000 -1 
+12-01 15:28:09.294  1139  1232 I libPowerHal: [setDvfsrcDevFreqOpp] opp:1, freq:4212000000
+12-01 15:28:09.294  1875  5661 I ActivityTaskManager: Add starting :ActivityRecord{102762931 u0 com.example.flutter_realtime_notification/.MainActivity t7644} startingData=SplashScreenStartingData{9a3e9c removeAfterTransaction= 0}
+12-01 15:28:09.294  5891 13855 I ScenesManager: handlerTaskChange new TaskId com.example.flutter_realtime_notification7644 old TaskId 
+12-01 15:28:09.294  5891 13855 I SmartPanelService: onTaskCreated mCreateTaskId = com.example.flutter_realtime_notification7644
+12-01 15:28:09.295  1875  5661 I PowerHalWrapper: amsBoostNotify pid:31549,activity:com.ss.android.ugc.aweme.detail.ui.DetailActivity, package:com.ss.android.ugc.trill, mProcessCreatePackcom.example.flutter_realtime_notification 
+12-01 15:28:09.295  1875  5661 I PowerHalWrapper: state: 0 
+12-01 15:28:09.295  1875  5661 I ScnModule: [GameDetection] requestedPermissions1/2:: com.ss.android.ugc.trill:: [com.oplus.ocs.permission.third, android.permission.CHANGE_WIFI_STATE, com.google.android.gms.permission.AD_ID, android.permission.FOREGROUND_SERVICE_MICROPHONE, android.permission.ACCESS_FINE_LOCATION, android.permission.ACCESS_COARSE_LOCATION, android.permission.MANAGE_OWN_CALLS, android.permission.SYSTEM_ALERT_WINDOW, android.permission.DETECT_SCREEN_RECORDING, android.permission.ACCESS_LOCAL_NETWORK, android.permission.DETECT_SCREEN_CAPTURE, android.permission.WRITE_EXTERNAL_STORAGE, android.permission.REORDER_TASKS, android.permission.INTERNET, android.permission.READ_MEDIA_VISUAL_USER_SELECTED, android.permission.ACCESS_NETWORK_STATE, android.permission.ACCESS_WIFI_STATE, android.permission.CAMERA, android.permission.RECORD_AUDIO, android.permission.WAKE_LOCK, android.permission.READ_CONTACTS, android.permission.VIBRATE, com.android.launcher.permission.READ_SETTINGS, android.permission.FOREGROUND_SERVICE, android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION, com.sec.android.provider.badge.permission.READ, com.sec.android.provider.badge.permission.WRITE, android.permission.POST_NOTIFICATIONS, com.orange.update.permission.READ_ATTRIBUTION, com.samsung.android.mapsagent.permission.READ_APP_INFO, com.tiktok.preload.permission.IDENTIFY, com.tiktok.manager.SYS_START_PERMISSION, android.permission.READ_MEDIA_IMAGES, android.permission.READ_MEDIA_VIDEO, android.permission.BLUETOOTH_SCAN, android.permission.BLUETOOTH_ADVERTISE, android.permission.BLUETOOTH_CONNECT, android.permission.FOREGROUND_SERVICE_DATA_SYNC, android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK, android.permission.ACCESS_MEDIA_LOCATION, android.permission.READ_MEDIA_AUDIO, com.ss.android.ugc.trill.permission.PRF_INTERNAL, android.permission.CHANGE_NETWORK_STATE, android.permission.FOREGROUND_SERVICE_CAMERA, android.permission.MODIFY_AUDIO_SETTINGS, android.permission.NFC, com.ss.android.ugc.tiktok.livewallpaper.permission.wallpaperplugin, android.permission.USE_BIOMETRIC, android.permission.USE_FINGERPRINT, com.google.android.c2dm.permission.RECEIVE] 
+12-01 15:28:09.295  1875  5661 I ScnModule: [GameDetection] requestedPermissions2/2:: com.ss.android.ugc.trill:: [com.android.vending.BILLING, android.permission.ACCESS_ADSERVICES_ATTRIBUTION, android.permission.ACCESS_ADSERVICES_AD_ID, com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE, com.ss.android.ugc.trill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION, com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA, com.ss.android.ugc.trill.permission.RECEIVE_ADM_MESSAGE, com.amazon.device.messaging.permission.RECEIVE, android.permission.USE_FULL_SCREEN_INTENT, android.permission.FOREGROUND_SERVICE_PHONE_CALL, com.google.android.apps.aicore.service.BIND_SERVICE, android.permission.SET_WALLPAPER, android.permission.READ_EXTERNAL_STORAGE] 
+12-01 15:28:09.296  1875  5661 I ScnModule: [GameDetection] numOfPermissiom:: com.ss.android.ugc.trill:: 63 
+12-01 15:28:09.296  1213  1301 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] nativeLibs1/6:: com.ss.android.ugc.trill:: [libTTMStrategyCenter.so, libttmverify.so, libresource_monitor.so, libdecoration_sdk.so, libconfigcenter.so, libptyjemalloc.so, libvcn.so, libminizip.so, libsscronet.so, libEncryptor.so, libbytevc0.so, liblynxbase.so, liblynxsuit2.so, libttmplayer.so, libflock-lib.so, libworkerv8.so, libNLEMediaRemoteJni.so, libEffectEditorJni.so, libwasm.so, libAndroidPitayaProxy.so, liblens.so, libbach-sdk-jni.so, libbdmpg123.so, libshadowhook.so, libnpth_tls_monitor.so, libjson_opt.so, libanimax_bytevc1.so, libsliver.so, libworker.so, liblynxstarlight.so, libbdheif.so, libnpth_logcat.so, libanimax_napi.so, libhprof_tailor.so, libbytehook.so, libnative-filters.so, libzoin.so, libtt_c2pa_sdk.so, libfly-main-color-lib.so, liblynx_v8_bridge.so, libaudioeffect.so, libgaia_lib.so, libttdemux.so, libfileprotect.so, libjnidispatch.so, libvcnverify.so, libwcdb.so, libgodzilla-memsponge.so, libavmdlbase.so, libpreload.so] 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] nativeLibs2/6:: com.ss.android.ugc.trill:: [libropaencrypt.so, liburiparser.so, libnapi.so, libvcbasekit.so, libfast_engine_api.so, libAGFX.so, libbdvideouploader.so, libbdsword.so, libstandalone_fileinfo.so, libttr.so, libartlog_monitor.so, libalog.so, libgodzilla-sysopt.so, libnpth_xasan.so, libprofiler.so, libttffmpeg.so, liboecsec_ov.so, libvideodec.so, libopus.so, libart_sym.so, libnpth_bt.so, libcybertron_base.so, libgifimage.so, liblynx_krypton.so, libCepEngine.so, libttcrypto.so, liblynxtrace.so, libbytemonitor.so, liblynxsecurity.so, libmemrelief.so, libnpth_dl.so, libnxreword.so, libNLEResourcesDAVJni.so, libyuv.so, libjazz.so, libnpth_fd_tracker.so, libstorage-hook.so, liblink_mic_sdk.so, libCepAST.so, liblynx_text_service.so, libstarship_wrapper.so, libfile_lock.so, libsysoptimizer.so, libbyteVC2dec.so, libandroidx.graphics.path.so, libbytenn.so, liblynxservice.so, libnpth_dumper.so, libvegasdk.so, libanrrelief.so] 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] nativeLibs3/6:: com.ss.android.ugc.trill:: [libttheif_dec.so, libbuffer.so, libaudio_fingerprint_sdk.so, libfastcv.so, libnpth_fp_unw.so, libvctfo.so, libdex_df_livesdk_module.so, libNLEMediaJni.so, libnpth.so, libDavinciResourceJni.so, libArchive.so, libjato.so, libspeechengine.so, libanrthanos.so, libotisopt.so, libwhisper.so, libapplog_rust.so, libstarship_sdk.so, libvcnverifylite.so, libyoga.so, libres_memory.so, libttmverifylite.so, libNLEEditorJni.so, libgeckox_bspatch.so, libmetasec_ov.so, libEffectEditorABTestJni.so, libnpth_unw.so, libbytebench.so, libbdzstd.so, libskanda-decompressor.so, libnpth_unwind.so, libnewep.so, libkeva.so, libpsiencrypt.so, liblynxgfx.so, libotis_attrib.so, libttminisnative.so, libalignpage.so, libimagepipeline.so, liblynxsuit3.so, libc++_shared.so, libnpth_ref_monitor.so, libbytedt.so, libfdk-aac.so, libNLEMediaPublicJni.so, liborbuculumadapter.so, libbvcparser.so, librex.so, libtt_ugen_layout.so, libforestx_native_buffer.so] 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] nativeLibs4/6:: com.ss.android.ugc.trill:: [libpns_ttmachine_adapter.so, libCutSameJni.so, libquick.so, libstatic-webp.so, libTTMachineCore.so, liblynxsuit.so, libnetecho.so, libflipped.so, libpipo-security-sdk.so, libbd-install.so, libdex_df_im_enterchat.so, libdelta.so, libkomprese-decompressor.so, libNLETemplateModelJni.so, libpsp_engine.so, libtailor.so, libbdhm_native.so, liblynx_service_api.so, libpns_crypto.so, libdex_df_camera_biz.so, libdex_df_kakao.so, libvoip.so, libpunch.so, libbase_live.so, libbytevc1enc.so, libttquic.so, libdex_df_location.so, libpreload-plugin.so, libdex_df_music_dsp.so, libdex_df_pipo_bnpl.so, libPitayaTTPPolicy.so, libByteAINN.so, libByteAIDT.so, libCepFast.so, libpy-numpy.so, libpy-cv-numpycv.so, libAndroidPitayaCore.so, libdex_df_player.so, libEffectCreatorJni.so, libkryptoneffect.so, libonetex.so, libjarvis-trace.so, libmotion.so, libspeechspg.so, libkryptonremote.so, libbytennllm-jni.so, libkrypton_plugin.so, libarcore_sdk_c.so, libhmp.so, libLiteRt.so] 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] nativeLibs5/6:: com.ss.android.ugc.trill:: [libarcore_sdk_jni.so, libxtrace.so, libbmf_hydra.so, lib_jhmp.so, libLiteRtClGlAccelerator.so, libbmf_hydra_lite.so, libnterp_blacklist.so, libdex_df_social_fi.so, libdex_df_transsion.so, libwatson.so, libartshadowhook.so, libshadowhook_nothing.so, libnpth_repair.so, libbytennwrapper.so, libqmiVsyncHook.so, libanimax_textra.so, libmedia.so, libmonitorcollector-lib.so, libCepAuth.so, libavocadoguard.so, libpumbaa-network.so, libiesapplogger.so, libmmt.so, liblynxsuit4.so, liborbuculum.so, liblyrax.so, libresource_psi.so, libskbase.so, libicu.so, libByteVC1_dec.so, libttboringssl.so, libfast_engine_api_loader.so, libspeechsdk.so, libskity-capi.so, libdex_df_ccdc_impl_ocr.so, libBlinkCard.so, libdex_df_im_bootfinish.so, libdex_df_kids_mode.so, libdex_df_line.so, libdex_df_live_cast.so, libbytelink.so, libbat.so, libffmpeg_dashdec.so, libttmcmaf.so, libp2plivevdp.so, libttpreload.so, librtmglobal.so, libh3-java.so, libttmplayer-plugin.so, libttmediaiocore_plugin.so] 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] nativeLibs6/6:: com.ss.android.ugc.trill:: [libdex_df_oppo_hyperboost.so, libdex_df_pitaya.so, libBDPythonVM.so, libfast_engine.so, libpythonA.so, libTTNativeML.so, libBDMicroPythonVM.so, libCepProxy.so, libPitayaBdComponent.so, libavmdlp2pv2.so, libstarship_subset.so, libxaacdec.so, libdex_df_pns_biz.so, libdex_df_search_biz.so, lib_jbmf.so, libclient_ai_impl_df_jni.so, libspeechepg.so, libdex_df_ship.so, libreschecker.so, libtask_memory_probe.so, libbmf_module_sdk.so, libagame-webengine.so, libjarvis-metrics.so, libug_share_sort.so, libkrypton_sar.so, libbmf_mods.so, libbytennllm.so, liblitert_jni.so, libILAMaterialSDK.so, libbtch_collection.so, libnapi_v8.so, libv8_libfull.cr.so, libdex_df_wallpaper_main.so] 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] inputPermissions:: com.ss.android.ugc.trill:: [1.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] inputGameFeature:: com.ss.android.ugc.trill:: [0.38782156, 0.0, 0.0, 0.0] 
+12-01 15:28:09.301  1875  5661 I ScnModule: [GameDetection] GamePredictor:: com.ss.android.ugc.trill:: nonGame:38,4190,isGame:-40,3553 
+12-01 15:28:09.301  1875  5661 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity pid=31549 activityId:162539137 state:0
+12-01 15:28:09.302  1118  1118 I IPCThreadState: oneway function results for code 2 on binder at 0xb400006f2a1a8e60 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-01 15:28:09.302  1118  1118 I vendor.mediatek.hardware.mtkpower_applist-service.mediatek: packName: com.ss.android.ugc.trill actName: com.ss.android.ugc.aweme.detail.ui.DetailActivity pid: 31549 uid: 10284 state: 0
+12-01 15:28:09.302  1875  5661 I PowerHalWrapper: amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:false 
+12-01 15:28:09.302  1118  1118 I MTK_APPList: [notifyAPPstate] com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity, pid=31549, uid=10284, state:PAUSED, fps:-1, win:0
+12-01 15:28:09.302  1118  1118 I MTK_APPList: [notifyAPPstate] multi_resumed_app_count: 0
+12-01 15:28:09.302  1118  1118 I MTK_APPList: [getForegroundAPPCount] 1
+12-01 15:28:09.302  1118  1118 I MTK_APPList: [notifyNetdUID] 10284
+12-01 15:28:09.303  1875  1875 E MBrainLocalService: notifyAppSwitch failed
+12-01 15:28:09.303  1118  1118 I MTK_APPList: [notifyPID] 31549
+12-01 15:28:09.303  1875  5661 I Transition:  syncId = -1, mSyncId = 14382, recentAnim = false, wc = ActivityRecord{102762931 u0 com.example.flutter_realtime_notification/.MainActivity t7644},wc.requestVisible = false, wc.visible = false
+12-01 15:28:09.303  1139  1232 I libPowerHal: [perfSetSysInfo] pid type:24, 31549
+12-01 15:28:09.304  1875  5661 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.example.flutter_realtime_notification/.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-01 15:28:09.304  1875  5661 I ActivityTaskManager: Add pending draw ActivityRecord{102762931 u0 com.example.flutter_realtime_notification/.MainActivity t7644}
+12-01 15:28:09.305  1875  2092 I mtkpower_client: perf_cus_lock_hint hint:101, dur:1000, pid:1875
+12-01 15:28:09.305  1875  2129 W TranPerf-KswapdLittleCoreFeature: [setAffinity] Tid:79 mask:63
+12-01 15:28:09.305  1875  2129 W TranPerf-KswapdLittleCoreFeature: [setAffinity] Pid:79 mask:63
+12-01 15:28:09.305  1875  2129 W TranPerf-SystemBinderBigCoreFeature: [setAffinity] Tid:5661 mask:255
+12-01 15:28:09.305  2774  2806 I UASManager: startUASBoost tid =3112 type=ux_exact_wmshell.main
+12-01 15:28:09.306  1875  2092 I mtkpower_client: perf_cus_lock_hint, ret_hdl:700039
+12-01 15:28:09.306  1875  2092 I PowerHalMgrImpl: hdl:700039, pid:1875 
+12-01 15:28:09.306  1875  2092 I mtkpower_client: perf_lock_acq, hdl:700020, dur:5000, num:2, pid:1875, tid:2092
+12-01 15:28:09.307  1139  1232 I libPowerHal: [perfLockAcq] idx:1 hdl:700039 hint:101 pid:1875 tid:1875 duration:1000 lock_user:system_server => ret_hdl:700039
+12-01 15:28:09.307  1139  1232 I libPowerHal: [setClusterFreq] MTKPOWER_HINT_LAUNCHER_ANIMA set cpufreq[0] min:2000000 max:-1 cpufreq[1] min:2500000 max:-1 
+12-01 15:28:09.307  1139  1232 I libPowerHal: [setGPUFreq] MTKPOWER_HINT_LAUNCHER_ANIMA user set gpu freq min:0, max:-1
+12-01 15:28:09.307  1139  1232 I libPowerHal: MTKPOWER_HINT_LAUNCHER_ANIMA: set gpu opp level: 0
+12-01 15:28:09.307  1139  1232 I libPowerHal: MTKPOWER_HINT_LAUNCHER_ANIMA: set gpu opp level max: 0
+12-01 15:28:09.307  5891 13855 I SmartPanelService: activityCheck pkgName: com.example.flutter_realtime_notification, className: com.example.flutter_realtime_notification.MainActivity isResume=false isDrawn = false
+12-01 15:28:09.307  5891 13855 I MultiWindowUtils: pkg in multi window
+12-01 15:28:09.307  1139  1232 I libPowerHal: [setGPUFreq] Soft min/max = (0, 0); Hard min/max = (35, 0)
+12-01 15:28:09.307  1139  1232 I libPowerHal: [setGPUFreq] final min/max = (0, 0)
+12-01 15:28:09.307  1139  1232 I libPowerHal: MTKPOWER_HINT_LAUNCHER_ANIMA: set gpu opp level: 0
+12-01 15:28:09.308  1139  1232 I libPowerHal: MTKPOWER_HINT_LAUNCHER_ANIMA: set gpu opp level max: 0
+12-01 15:28:09.308  2402  2765 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.308, policy_scene_name=top-app-switched, policy_start_time=1321964584, policy_policy_name=hiber, policy_end_time=1321964584}] tid = 72
+12-01 15:28:09.309  2402  2772 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.308, policy_scene_name=top-app-switched, policy_start_time=1321964584, policy_policy_name=privacy, policy_end_time=1321964584}] tid = 79
+12-01 15:28:09.309  2402  2772 I mtkpower_client: perf_lock_rel, hdl:700035, pid: 2402, tid:2772
+12-01 15:28:09.309  2402  2501 I Usf_appStateManager: handleUpdateTaskOverLap uid: 10347    packageName:com.example.flutter_realtime_notification remove
+12-01 15:28:09.309  1139  1232 I libPowerHal: [perfLockAcq] idx:2 hdl:700040 hint:-1 pid:1875 tid:2092 duration:5000 lock_user:system_server => ret_hdl:700040
+12-01 15:28:09.309  2402  2771 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.309, policy_scene_name=activity-resume, policy_start_time=1321964585, policy_policy_name=fps-optimizer, policy_end_time=1321964585}] tid = 78
+12-01 15:28:09.310  1875  3991 I TranTp/TranTpSwitchManagerImpl: Set [com.example.flutter_realtime_notification] is tp rate as default.
+12-01 15:28:09.310  2402  2531 I Usf_Hiber/appStateMachine: uid:10284 enter RunningState
+12-01 15:28:09.311  2774  3112 W BoostModuleDispatcher: Not found identify scenario.
+12-01 15:28:09.311  1875  3991 W System.err: java.io.FileNotFoundException: /proc/report_rate_switch: open failed: ENOENT (No such file or directory)
+12-01 15:28:09.311  1875  3991 W System.err: 	at libcore.io.IoBridge.open(IoBridge.java:571)
+12-01 15:28:09.311  1875  3991 W System.err: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:259)
+12-01 15:28:09.311  1875  3991 W System.err: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:147)
+12-01 15:28:09.311  2774  3112 I ShellTransitions: Transition requested (#14382): android.os.BinderProxy@f120e79 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=7644 effectiveUid=10347 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.flutter_realtime_notification/.MainActivity } baseActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} topActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} origActivity=null realActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} numActivities=1 lastActiveTime=1321964579 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=110 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5af37be} topActivityType=1 pictureInPictureParams=PictureInPictureParams( aspectRatio=null expandedAspectRatio=null sourceRectHint=null hasSetActions=false hasSetCloseAction=false isAutoPipEnabled=false isSeamlessResizeEnabled=false title=null subtitle=null isLaunchIntoPip=false) shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 105 - 0, 0) topActivityInfo=ActivityInfo{98ad01f com.example.flutter_realtime_notification.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(288, 721 - 792, 1801) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2460) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 14382 }
+12-01 15:28:09.311  1875  3991 W System.err: 	at com.transsion.server.tpswitch.TranTpSwitchManagerImpl.sendCommand(TranTpSwitchManagerImpl.java:312)
+12-01 15:28:09.311  1875  3991 W System.err: 	at com.transsion.server.tpswitch.TranTpSwitchManagerImpl.setDefaultTpRate(TranTpSwitchManagerImpl.java:268)
+12-01 15:28:09.311  1875  3991 W System.err: 	at com.transsion.server.tpswitch.TranTpSwitchManagerImpl.setTpRate(TranTpSwitchManagerImpl.java:294)
+12-01 15:28:09.311  1875  3991 W System.err: 	at com.transsion.server.tpswitch.TranTpSwitchManagerImpl.-$$Nest$msetTpRate(TranTpSwitchManagerImpl.java:0)
+12-01 15:28:09.311  1875  3991 W System.err: 	at com.transsion.server.tpswitch.TranTpSwitchManagerImpl$1.onAppSwitch(TranTpSwitchManagerImpl.java:90)
+12-01 15:28:09.311  1875  3991 W System.err: 	at com.transsion.server.tpswitch.TranUsfAbilityHelper$ProcessHandler.handleAppSwitch(TranUsfAbilityHelper.java:182)
+12-01 15:28:09.311  1875  3991 W System.err: 	at com.transsion.server.tpswitch.TranUsfAbilityHelper$ProcessHandler.handleMessage(TranUsfAbilityHelper.java:170)
+12-01 15:28:09.311  2774  3238 W BoostModuleDispatcher: Not found identify scenario.
+12-01 15:28:09.311  1875  3991 W System.err: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-01 15:28:09.312  1875  3991 W System.err: 	at android.os.Looper.loopOnce(Looper.java:331)
+12-01 15:28:09.312  1875  3991 W System.err: 	at android.os.Looper.loop(Looper.java:440)
+12-01 15:28:09.312  1875  3991 W System.err: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-01 15:28:09.312  1875  3991 W System.err: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-01 15:28:09.312  1875  3991 W System.err: 	at libcore.io.Linux.open(Native Method)
+12-01 15:28:09.312  1875  3991 W System.err: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:412)
+12-01 15:28:09.312  1875  5980 I HS/TranUsfAppState: APP_SWITCH uid:10347 pkgName:com.example.flutter_realtime_notification prevUid:10284 prevPkgName:com.ss.android.ugc.trill
+12-01 15:28:09.313  1875  3991 W System.err: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:276)
+12-01 15:28:09.313  2402  2588 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateForegroundPackage, op=skip, vtShell=false, temp=40.767C, level=40, scene=defaultScene, fgPkg=com.example.flutter_realtime_notification, fgAct=com.example.flutter_realtime_notification.MainActivity, screenOn=true, backlight=31, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1800000,cluster1=2200000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-01 15:28:09.313  1875  3991 W System.err: 	at libcore.io.IoBridge.open(IoBridge.java:557)
+12-01 15:28:09.313  1875  3991 W System.err: 	... 13 more
+12-01 15:28:09.313  1875  2092 I mtkpower_client: ret_hdl:700040
+12-01 15:28:09.314  1139  1232 I libPowerHal: [perfLockRel] hdl:700035, idx:-1
+12-01 15:28:09.316  1875  2087 I WindowManager: shouldSkipFirstWindowDrawn is childwindow this=Window{8fd0cce u0 PopupWindow:3b01e39} mAttrs={(0,0)(0xfill) gr=TOP START CENTER sim={adjust=resize} ty=APPLICATION_ATTACHED_DIALOG fmt=TRANSPARENT surfaceInsets=Rect(0, 0 - 0, 0) (manual)
+12-01 15:28:09.316  1875  2087 I WindowManager:   fl=NOT_FOCUSABLE ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED FLAG_LAYOUT_ATTACHED_IN_DECOR
+12-01 15:28:09.316  1875  2087 I WindowManager:   pfl=LAYOUT_CHILD_WINDOW_IN_PARENT_FRAME
+12-01 15:28:09.316  1875  2087 I WindowManager:   bhv=DEFAULT
+12-01 15:28:09.316  1875  2087 I WindowManager:   fitTypes=STATUS_BARS NAVIGATION_BARS CAPTION_BAR IME
+12-01 15:28:09.316  1875  2087 I WindowManager:   frameRateBoostOnTouch=true
+12-01 15:28:09.316  1875  2087 I WindowManager:   dvrrWindowFrameRateHint=true}
+12-01 15:28:09.316  2774  3238 I ndroid.systemui: AssetManager2(0xb40000702ba83bf8) locale list changing from [] to [in-ID]
+12-01 15:28:09.319  2402  2772 I mtkpower_client: perf_lock_acq, hdl:700035, dur:5000, num:6, pid:2402, tid:2772
+12-01 15:28:09.319  2402  2772 I mtkpower_client: ret_hdl:700041
+12-01 15:28:09.319  2402  2772 I Usf_TranThermalService/MtkThermalEngineClient: apply thermal ux policy:[268435712, 3000000, 268435713, 3000000, 268435714, 3000000] duration:5000 newHandle:700041
+12-01 15:28:09.319  2402  2772 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.309, policy_scene_name=activity-resume, policy_start_time=1321964584, policy_policy_name=thermal-policy, policy_end_time=1321964595}] tid = 79
+12-01 15:28:09.320  1139  1232 I libPowerHal: [perfLockAcq] idx:3 hdl:700041 hint:-1 pid:2402 tid:2772 duration:5000 lock_user:m.transsion.usf => ret_hdl:700041
+12-01 15:28:09.320  1875  2086 I PowerHalWrapper: amsBoostProcessCreate package:com.example.flutter_realtime_notification 
+12-01 15:28:09.321  1139  1232 I libPowerHal: [perfLockRel] hdl:700037, idx:-1
+12-01 15:28:09.321  2774  3239 W BoostModuleDispatcher: Not found identify scenario.
+12-01 15:28:09.321  1139  1232 I libPowerHal: [perfLockAcq] idx:4 hdl:700042 hint:21 pid:1139 tid:1139 duration:10000 lock_user:vendor.mediatek => ret_hdl:700042
+12-01 15:28:09.321  1139  1232 I libPowerHal: [setClusterFreq] MTKPOWER_HINT_PROCESS_CREATE set cpufreq[0] min:2000000 max:-1 cpufreq[1] min:2500000 max:-1 
+12-01 15:28:09.321 31549  6166 I AudioTrack: pause(18213): 0x6fdc1ab480, prior state:STATE_ACTIVE, packageName: com.ss.android.ugc.trill
+12-01 15:28:09.323  1198 12858 E TranFlinger: setPareters is is 0
+12-01 15:28:09.323  1875  5887 I AppsFilter: interaction: PackageSetting{628cbec com.example.aplikasi_saya/10332} -> PackageSetting{57d0646 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:28:09.323  1875  5887 I AppsFilter: interaction: PackageSetting{89bb24a com.android.microdroid.empty_payload/10252} -> PackageSetting{57d0646 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:28:09.323  1875  5887 I AppsFilter: interaction: PackageSetting{9d9a5bb com.example.kerjain_tubes/10331} -> PackageSetting{57d0646 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:28:09.323  1875  5887 I AppsFilter: interaction: PackageSetting{bccbad8 com.example.latihan_ui/10329} -> PackageSetting{57d0646 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:28:09.323  1875  5887 I AppsFilter: interaction: PackageSetting{2298e31 com.example.lapar_app/10341} -> PackageSetting{57d0646 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:28:09.323  1875  5887 I AppsFilter: interaction: PackageSetting{feaa916 com.example.latihan_provider/10338} -> PackageSetting{57d0646 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:28:09.323  1875  5887 I AppsFilter: interaction: PackageSetting{372e297 com.example.latihan_shared_pref/10333} -> PackageSetting{57d0646 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:28:09.323  1875  5887 I AppsFilter: interaction: PackageSetting{beac84 com.example.app_produk/10339} -> PackageSetting{57d0646 com.example.flutter_realtime_notification/10347} BLOCKED
+12-01 15:28:09.324  1875  5887 I AppLockLice: onActivityResume: packageName = com.example.flutter_realtime_notification,mComeLockPkgList =[],mPreLockPkgList =[]
+12-01 15:28:09.324  1875  5887 I AppLockLice: onActivityResume:isAwake = true ,isKeyguardLocked = false
+12-01 15:28:09.324  1875  5887 I Transition:  syncId = -1, mSyncId = 14382, recentAnim = false, wc = ActivityRecord{102762931 u0 com.example.flutter_realtime_notification/.MainActivity t7644},wc.requestVisible = false, wc.visible = false
+12-01 15:28:09.324  1875  5887 I Transition:  syncId = -1, mSyncId = 14382, recentAnim = false, wc = ActivityRecord{162539137 u0 com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity t7638},wc.requestVisible = true, wc.visible = true
+12-01 15:28:09.325  1198 12858 E TranFlinger: setPareters is is 0
+12-01 15:28:09.325  1875  2086 I ITranUsageStatsService: reportEvent, pid = 32017, component = ComponentInfo{com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity}, userId = 0, eventType = 2, instanceId = 161024946, taskRoot = ComponentInfo{com.ss.android.ugc.trill/com.ss.android.ugc.aweme.main.MainActivity}
+12-01 15:28:09.325  1875  5980 E AppOps  : attributionTag  not declared in manifest of com.ss.android.ugc.trill
+12-01 15:28:09.326  1875  5980 E AppOps  : attributionTag  not declared in manifest of com.ss.android.ugc.trill
+12-01 15:28:09.327  1875  5887 I WindowManager: shouldSkipFirstWindowDrawn is childwindow this=Window{8fd0cce u0 PopupWindow:3b01e39} mAttrs={(0,0)(0xfill) gr=TOP START CENTER sim={adjust=resize} ty=APPLICATION_ATTACHED_DIALOG fmt=TRANSPARENT surfaceInsets=Rect(0, 0 - 0, 0) (manual)
+12-01 15:28:09.327  1875  5887 I WindowManager:   fl=NOT_FOCUSABLE ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED FLAG_LAYOUT_ATTACHED_IN_DECOR
+12-01 15:28:09.327  1875  5887 I WindowManager:   pfl=LAYOUT_CHILD_WINDOW_IN_PARENT_FRAME
+12-01 15:28:09.327  1875  5887 I WindowManager:   bhv=DEFAULT
+12-01 15:28:09.327  1875  5887 I WindowManager:   fitTypes=STATUS_BARS NAVIGATION_BARS CAPTION_BAR IME
+12-01 15:28:09.327  1875  5887 I WindowManager:   frameRateBoostOnTouch=true
+12-01 15:28:09.327  1875  5887 I WindowManager:   dvrrWindowFrameRateHint=true}
+12-01 15:28:09.327  2412  2500 E TraceUtils:  call instant
+12-01 15:28:09.328  1213  1213 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-01 15:28:09.330  5336 16423 I Kolun_AI.AiService: [16.03.00.018]type : event, name : ActivityEvent
+12-01 15:28:09.331  5336  6128 I SimpleEventAdapt: onActivityEvent get com.ss.android.ugc.trill, com.ss.android.ugc.aweme.detail.ui.DetailActivity,false
+12-01 15:28:09.331  5336  6128 I SimpleEventAdapt: notifyEvent2  activity_event
+12-01 15:28:09.331  5336  6128 I SimpleEventAdapt: notifyEvent  1
+12-01 15:28:09.331  5336 11412 I CacheManager:  save new data to cache activity_event
+12-01 15:28:09.331  5336 11412 I bsc     : notifyDataChange in activity_event, 1
+12-01 15:28:09.332  5336 11412 I DataServiceImplV2: StandardDataService notifyDataChange  in 
+12-01 15:28:09.332  2719  2837 I TranAuraController: onAudioPlayerChanged: uid=10284, pid=31549, playId=147311, playState=3, aPConfString=AudioPlaybackConfiguration piid:147311 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/31549 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:138761 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}
+12-01 15:28:09.332  5336 11413 I DataServiceImplV2: StandardDataService notifyDataChange  curServiceName StandardDataService type:activity_event
+12-01 15:28:09.333 31549  6154 W ttmn    : <PID--1><708bcda4c8,av_render_t_monitor.cpp,operator(),38>ERROR action, current: 4, move action: 2
+12-01 15:28:09.334  1875  2386 I rmsSS_AudioState: onPlaybackConfigChangedByAppState all configs = [[AudioPlaybackConfiguration piid:144807 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/31549 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:136257 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:106151 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:97865 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=48000}, AudioPlaybackConfiguration piid:71 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:144367 deviceIds:[3] type:android.media.AudioTrack u/pid:10345/22778 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0xA00 tags= bundle=null sessionId:135817 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}, AudioPlaybackConfiguration piid:146127 deviceIds:[] type:android.media.SoundPool u/pid:10284/31549 state:idle attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:147311 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/31549 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:138761 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:79 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:144791 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/31549 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:136241 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:55 deviceIds:[] type:android.media.SoundPool u/pid:1000/1875 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:87 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:1879 deviceIds:[] type:android.media.SoundPool u/pid:10137/2388 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:144383 deviceIds:[3] type:android.media.AudioTrack u/pid:10345/22778 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0xA00 tags= bundle=null sessionId:135833 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}, AudioPlaybackConfiguration piid:145855 deviceIds:[3] type:android.media.MediaPlayer u/pid:1000/1875 state:stopped attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flag
+12-01 15:28:09.335  2774  3239 W BoostModuleDispatcher: Not found identify scenario.
+12-01 15:28:09.332  5336 11413 I Kolun_AI.SystemEventSubscribe: [16.03.00.018] onPublishData {"type":"activity_event","time":1796113689331,"data":"{\"className\":\"com.ss.android.ugc.aweme.detail.ui.DetailActivity\",\"isResumed\":false,\"packageName\":\"com.ss.android.ugc.trill\"}","provider":"dc","user_id":0}
+12-01 15:28:09.336  5336 11413 I Kolun_AI.SystemEventSubscribe: [16.03.00.018] publisher.getMatcher() activity_event
+12-01 15:28:09.336  5336 11413 I ApiInvoke3.0.5: SubscribeManager: publishData success host DataCenter#StandardDataService matcher activity_event
+12-01 15:28:09.336  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData start ==>> publisher Publisher{channel='DataCenter', apiName='StandardDataService', label='activity_event'}
+12-01 15:28:09.337  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData, post publish data form DataCenter to {"pid": "5336","process": "com.transsion.kolun.aiservice","packageName": "com.transsion.kolun.aiservice","channels": ["APPService","AiEngine","DataCenter","com.transsion.kolun.aiservice"],"version": "3.0.5"} pid 5336 isPublishLocal true isInvalidPublisher false
+12-01 15:28:09.337  5336 11413 W ApiInvoke3.0.5: ApiRequest: do publishData to remote activity_event
+12-01 15:28:09.338  2388  2388 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=7644, baseIntent=Intent { flg=0x10000000 cmp=com.example.flutter_realtime_notification/.MainActivity }
+12-01 15:28:09.339  2332  2339 I WifiHAL : LLS RSP: data=0xb40000728e415060, len=3740
+12-01 15:28:09.339  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-01 15:28:09.339  2332  2339 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-01 15:28:09.339  2332  2339 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-01 15:28:09.341  1875  2965 I WindowManager: DisplayRotation updateRotationUnchecked id :0, rotation = 0, oldRotation = 0, lastOrientation = -1, mUserRotationMode = 1, mUserRotation = 0, mLastSensorRotation = -1
+12-01 15:28:09.341  1875  3832 I WifiStatistics:WifiNetworkCheck: Ping result: {success=true, time=7ms}
+12-01 15:28:09.342  1077  1135 I netd    : tetherGetStats() -> {[TetherStatsParcel{iface: ccmni2, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}, TetherStatsParcel{iface: ccmni3, rxBytes: 3563519, rxPackets: 6311, txBytes: 1382701, txPackets: 5950, ifIndex: 0}, TetherStatsParcel{iface: wlan0, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}]} <2.79ms>
+12-01 15:28:09.342  2774  3238 W BoostModuleDispatcher: Not found identify scenario.
+12-01 15:28:09.342  2774  3238 W BoostModuleDispatcher: Not found identify scenario.
+12-01 15:28:09.343  1875  3936 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.344  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-01 15:28:09.344  2402  2767 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.344, policy_scene_name=activity-resume, policy_start_time=1321964620, policy_policy_name=thermal-policy, policy_end_time=1321964620}] tid = 74
+12-01 15:28:09.345  2402  2767 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.344, policy_scene_name=activity-resume, policy_start_time=1321964620, policy_policy_name=fps-optimizer, policy_end_time=1321964620}] tid = 74
+12-01 15:28:09.348  1875  2099 I ActivityManager: Start proc 9605:com.example.flutter_realtime_notification/u0a347 for next-top-activity {com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity}
+12-01 15:28:09.348  1875  2099 I START_DEBUG: send START_TIMEOUT message    ProcessRecord :ProcessRecord{8236221 9605:com.example.flutter_realtime_notification/u0a347}
+12-01 15:28:09.348  1875  2099 I ActivityManager: ProcessObserver broadcast disabled
+12-01 15:28:09.350  2402  2770 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.350, policy_scene_name=add-process-record, policy_start_time=1321964625, policy_policy_name=hiber, policy_end_time=1321964625}] tid = 77
+12-01 15:28:09.350  2402  2768 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.350, policy_scene_name=add-process-record, policy_start_time=1321964625, policy_policy_name=privacy, policy_end_time=1321964625}] tid = 75
+12-01 15:28:09.351  2402  2765 I Radar/coulombReader: correctCoulumbData origin=1, current=1
+12-01 15:28:09.352  2402  2765 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.308, policy_scene_name=top-app-switched, policy_start_time=1321964584, policy_policy_name=poweradar-policy, policy_end_time=1321964628}] tid = 72
+12-01 15:28:09.353  1875  5661 I WindowManager: shouldSkipFirstWindowDrawn is childwindow this=Window{8fd0cce u0 PopupWindow:3b01e39} mAttrs={(0,0)(0xfill) gr=TOP START CENTER sim={adjust=resize} ty=APPLICATION_ATTACHED_DIALOG fmt=TRANSPARENT surfaceInsets=Rect(0, 0 - 0, 0) (manual)
+12-01 15:28:09.353  1875  5661 I WindowManager:   fl=NOT_FOCUSABLE ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED FLAG_LAYOUT_ATTACHED_IN_DECOR
+12-01 15:28:09.353  1875  5661 I WindowManager:   pfl=LAYOUT_CHILD_WINDOW_IN_PARENT_FRAME
+12-01 15:28:09.353  1875  5661 I WindowManager:   bhv=DEFAULT
+12-01 15:28:09.353  1875  5661 I WindowManager:   fitTypes=STATUS_BARS NAVIGATION_BARS CAPTION_BAR IME
+12-01 15:28:09.353  1875  5661 I WindowManager:   frameRateBoostOnTouch=true
+12-01 15:28:09.353  1875  5661 I WindowManager:   dvrrWindowFrameRateHint=true}
+12-01 15:28:09.355  1875  2086 W ProcessStats: Tracking association SourceState{8f8bd90 com.ss.android.ugc.trill/10284 BTop #1379048} whose proc state 2 is better than process ProcessState{6b22533 com.android.vending/10212 pkg=com.android.vending} proc state 8 (6 skipped)
+12-01 15:28:09.355  1875  5661 W WindowManager: Changing focus from Window{34cffb0 u0 com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity} to null displayId=0 Callers=com.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:532 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:7120 com.android.server.wm.WindowManagerService.relayoutWindow:3068 com.android.server.wm.Session.relayout:292 
+12-01 15:28:09.355  1875  2086 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.356  9605  9605 I me_notification: Late-enabling -Xcheck:jni
+12-01 15:28:09.361  1213  1213 I BufferQueueProducer: [com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity#268958](this:0xb400006eb14435a0,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=0.04 dur=23380.69 max=23380.69 min=23380.69
+12-01 15:28:09.364  1086  9576 I EffectsFactory: Effect_Command(): self = 0xb400006fb57c0490, cmdCode = 10
+12-01 15:28:09.370  1875  5661 I WindowManager: System monitor finishDrawingWindow w: Window{7ba182a u0 Splash Screen com.example.flutter_realtime_notification}; mDrawState = DRAW_PENDING
+12-01 15:28:09.373  1875  2087 I WindowManager: shouldSkipFirstWindowDrawn is childwindow this=Window{8fd0cce u0 PopupWindow:3b01e39} mAttrs={(0,0)(0xfill) gr=TOP START CENTER sim={adjust=resize} ty=APPLICATION_ATTACHED_DIALOG fmt=TRANSPARENT surfaceInsets=Rect(0, 0 - 0, 0) (manual)
+12-01 15:28:09.373  1875  2087 I WindowManager:   fl=NOT_FOCUSABLE ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED FLAG_LAYOUT_ATTACHED_IN_DECOR
+12-01 15:28:09.373  1875  2087 I WindowManager:   pfl=LAYOUT_CHILD_WINDOW_IN_PARENT_FRAME
+12-01 15:28:09.373  1875  2087 I WindowManager:   bhv=DEFAULT
+12-01 15:28:09.373  1875  2087 I WindowManager:   fitTypes=STATUS_BARS NAVIGATION_BARS CAPTION_BAR IME
+12-01 15:28:09.373  1875  2087 I WindowManager:   frameRateBoostOnTouch=true
+12-01 15:28:09.373  1875  2087 I WindowManager:   dvrrWindowFrameRateHint=true}
+12-01 15:28:09.373  1875  2087 I DreamAnimation:  hookAppTransitSuccess called,  mState=7 and doUnlockAnimation=0
+12-01 15:28:09.373  1875  2087 I WindowManager: real show surface Splash Screen com.example.flutter_realtime_notification sc: Surface(name=Splash Screen com.example.flutter_realtime_notification)/@0xefc4f00 win : Window{7ba182a u0 Splash Screen com.example.flutter_realtime_notification}
+12-01 15:28:09.373  1875  2087 I Transition: ignoreThunderbackTransition back= false change= false
+12-01 15:28:09.374  1875  2087 I TransitionHelper: updateFlagsFromDynamicIslandToWindow pkgName = com.example.flutter_realtime_notification flagsArr[0] = 0
+12-01 15:28:09.374  1875  2087 I TransitionHelper: updateFlagsFromDynamicIslandToWindow pkgName = com.ss.android.ugc.trill flagsArr[0] = 0
+12-01 15:28:09.376  2774  3112 I ShellTransitions: onTransitionReady (#14382) android.os.BinderProxy@f120e79: {id=14382 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+12-01 15:28:09.376  2774  3112 I ShellTransitions:         {m=OPEN f=NONE leash=Surface(name=Task=7644)/@0x76559ce sb=Rect(0, 0 - 1080, 2460) eb=Rect(0, 0 - 1080, 2460) mSimplifyStartAbsBounds=Rect(0, 0 - 0, 0) epz=Point(1080, 2460) d=0 taskParent=-1},
+12-01 15:28:09.376  2774  3112 I ShellTransitions:         {m=TO_BACK f=NONE leash=Surface(name=Task=7638)/@0xad830ef sb=Rect(0, 0 - 1080, 2460) eb=Rect(0, 0 - 1080, 2460) mSimplifyStartAbsBounds=Rect(0, 0 - 0, 0) epz=Point(1080, 2460) d=0 taskParent=-1}
+12-01 15:28:09.376  2774  3112 I ShellTransitions:     ]}
+12-01 15:28:09.376  1875  2086 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.378  2774  3112 I RemoteTransitionHandler:  Delegate animation for (#14382) to null
+12-01 15:28:09.378  2774  3112 I ShellTransitions: start default transition animation, info = {id=14382 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=NONE leash=Surface(name=Task=7644)/@0x76559ce sb=Rect(0, 0 - 1080, 2460) eb=Rect(0, 0 - 1080, 2460) mSimplifyStartAbsBounds=Rect(0, 0 - 0, 0) epz=Point(1080, 2460) d=0 taskParent=-1},{m=TO_BACK f=NONE leash=Surface(name=Task=7638)/@0xad830ef sb=Rect(0, 0 - 1080, 2460) eb=Rect(0, 0 - 1080, 2460) mSimplifyStartAbsBounds=Rect(0, 0 - 0, 0) epz=Point(1080, 2460) d=0 taskParent=-1}]}
+12-01 15:28:09.379  1092  1092 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:31.623505,dur:1011.91,max:36.10,min:15.98  
+12-01 15:28:09.382  9605  9605 I me_notification: Using generational CollectorTypeCMC GC.
+12-01 15:28:09.382  2774  3112 I ndroid.systemui: AssetManager2(0xb40000702b9b1fb8) locale list changing from [] to [in-ID]
+12-01 15:28:09.389  1875  2087 I WindowManager: updateSystemBarAttributes appearance:0, win appearance:0, opaqueAppearance:0, win:Window{7ba182a u0 Splash Screen com.example.flutter_realtime_notification}, appearanceRegions=[AppearanceRegion{ bounds=[0,0][1080,2460]}]
+12-01 15:28:09.389  1477  1522 I adbd    : jdwp connection from 9605
+12-01 15:28:09.392  1875  2087 I WindowManager: shouldSkipFirstWindowDrawn is childwindow this=Window{8fd0cce u0 PopupWindow:3b01e39} mAttrs={(0,0)(0xfill) gr=TOP START CENTER sim={adjust=resize} ty=APPLICATION_ATTACHED_DIALOG fmt=TRANSPARENT surfaceInsets=Rect(0, 0 - 0, 0) (manual)
+12-01 15:28:09.392  1875  2087 I WindowManager:   fl=NOT_FOCUSABLE ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED FLAG_LAYOUT_ATTACHED_IN_DECOR
+12-01 15:28:09.392  1875  2087 I WindowManager:   pfl=LAYOUT_CHILD_WINDOW_IN_PARENT_FRAME
+12-01 15:28:09.392  1875  2087 I WindowManager:   bhv=DEFAULT
+12-01 15:28:09.392  1875  2087 I WindowManager:   fitTypes=STATUS_BARS NAVIGATION_BARS CAPTION_BAR IME
+12-01 15:28:09.392  1875  2087 I WindowManager:   frameRateBoostOnTouch=true
+12-01 15:28:09.392  1875  2087 I WindowManager:   dvrrWindowFrameRateHint=true}
+12-01 15:28:09.394  1875  2965 I WindowManager: getUltraSmallAppMode, pkgName = com.android.systemui
+12-01 15:28:09.396  2774  3112 I ndroid.systemui: AssetManager2(0xb40000702b92e258) locale list changing from [] to [in-ID]
+12-01 15:28:09.397  2774  3112 I SysUI(260902)_IslandPluginManager: getIslandStartRect startRect Rect(0, 0 - 0, 0)
+12-01 15:28:09.399  2774  3112 I UASManager: startUASBoost tid =3119 type=ux_exact_wmshell.anim
+12-01 15:28:09.399  2774  3112 I ShellTransitions:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@79aa009
+12-01 15:28:09.399  2774  3112 I TranThreePointMenuManager: checkWindowStateDisplayInner task window mode:1
+12-01 15:28:09.400  2774  3112 I TranSplitScreen: TranThreePointMenuWindowLeftOrTop removeMenuWindow mViewHost:null stack:com.android.wm.shell.window.TranThreePointMenuManager.removeSplitScreenMenuWindow:2 com.android.wm.shell.window.TranThreePointMenuManager.checkWindowStateDisplayInner:280 com.android.wm.shell.window.TranThreePointMenuManager$3.run:6 
+12-01 15:28:09.400  2774  3112 I TranThreePointMenuWindow: [TranThreePointMenuWindowLeftOrTop] dismissDialog when removeMenuWindow
+12-01 15:28:09.400  2774  3112 I TranSplitScreen: TranThreePointMenuWindowRightOrBottom removeMenuWindow mViewHost:null stack:com.android.wm.shell.window.TranThreePointMenuManager.removeSplitScreenMenuWindow:7 com.android.wm.shell.window.TranThreePointMenuManager.checkWindowStateDisplayInner:280 com.android.wm.shell.window.TranThreePointMenuManager$3.run:6 
+12-01 15:28:09.400  2774  3112 I TranThreePointMenuWindow: [TranThreePointMenuWindowRightOrBottom] dismissDialog when removeMenuWindow
+12-01 15:28:09.406  1875  3936 I START_DEBUG: send BINDTIMEOUT    ProcessRecord :ProcessRecord{8236221 9605:com.example.flutter_realtime_notification/u0a347}
+12-01 15:28:09.406  1875  3936 I START_DEBUG: remove START_TIMEOUT finish    ProcessRecord :ProcessRecord{8236221 9605:com.example.flutter_realtime_notification/u0a347}
+12-01 15:28:09.407  1875  3936 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.413  1213  1301 I SurfaceFlinger: onHandleDestroyed: layerId=268976, name=Surface(name=d84d9c0 Taskbar)/@0xac53b5a - animation-leash of insets_animation#268976
+12-01 15:28:09.413  1213  5200 I SurfaceFlinger: onHandleDestroyed: layerId=268977, name=Surface(name=e13c49d StatusBar)/@0x1a829ec - animation-leash of insets_animation#268977
+12-01 15:28:09.416  1875  2164 W JobScheduler.Concurrency: Had fewer than 16 in existence
+12-01 15:28:09.418  1875  2164 I tranpm/ServicePolicy: isBlockHsB1 true
+12-01 15:28:09.418  1875  2164 I tranpm/ServicePolicy: limitBindServiceLocked by hs&job - cold: callingPackage = android, targetPkg = com.block.juggle
+12-01 15:28:09.419  1875  2164 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@f417830
+12-01 15:28:09.419  1875  2164 E JobScheduler.Concurrency: Error executing JobStatus{ba8c2d1 #u0a273/-1429068918 com.block.juggle/com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService u=0 s=10273 TIME=-3d19h56m53s905ms:none NET READY}
+12-01 15:28:09.420  1875  2164 I tranpm/ServicePolicy: isBlockHsB1 true
+12-01 15:28:09.420  1875  2164 I tranpm/ServicePolicy: limitBindServiceLocked by hs&job - cold: callingPackage = android, targetPkg = com.spotify.music
+12-01 15:28:09.421  1875  2164 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@69efca9
+12-01 15:28:09.421  1875  2164 E JobScheduler.Concurrency: Error executing JobStatus{6f1293f androidx.work.systemjobscheduler:u0a302/212574 @androidx.work.systemjobscheduler@com.spotify.music/androidx.work.impl.background.systemjob.SystemJobService u=0 s=10302 TIME=-2d11h39m17s441ms:none NET BATNOTLOW READY}
+12-01 15:28:09.423  1875  2164 I tranpm/ServicePolicy: isBlockHsB1 true
+12-01 15:28:09.423  1875  2164 I tranpm/ServicePolicy: limitBindServiceLocked by hs&job - cold: callingPackage = android, targetPkg = com.spotify.music
+12-01 15:28:09.424  1875  2164 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@663422e
+12-01 15:28:09.424  1875  2164 E JobScheduler.Concurrency: Error executing JobStatus{3c0bf0e androidx.work.systemjobscheduler:u0a302/212576 @androidx.work.systemjobscheduler@com.spotify.music/androidx.work.impl.background.systemjob.SystemJobService u=0 s=10302 TIME=-2d11h39m12s878ms:none NET BATNOTLOW READY}
+12-01 15:28:09.426  1875  2164 I tranpm/ServicePolicy: isBlockHsB1 true
+12-01 15:28:09.426  1875  2164 I tranpm/ServicePolicy: limitBindServiceLocked by hs&job - cold: callingPackage = android, targetPkg = com.gallery20
+12-01 15:28:09.426  1875  2164 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@40161cf
+12-01 15:28:09.428  1875  2164 E JobScheduler.Concurrency: Error executing JobStatus{bbf239c #u0a143/194 com.gallery20/androidx.work.impl.background.systemjob.SystemJobService u=0 s=10143 TIME=-3d5h37m56s260ms:none CHARGING BATNOTLOW STORENOTLOW READY}
+12-01 15:28:09.428  2733  2985 I TranDeviceObserver: Foreground app changed: com.example.flutter_realtime_notification, uid=10347
+12-01 15:28:09.431  1875  2164 I tranpm/ServicePolicy: isBlockHsB1 true
+12-01 15:28:09.431  1875  2164 I tranpm/ServicePolicy: limitBindServiceLocked by hs&job - cold: callingPackage = android, targetPkg = com.gallery20
+12-01 15:28:09.431  1875  2164 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@57de75c
+12-01 15:28:09.432  1875  2164 E JobScheduler.Concurrency: Error executing JobStatus{59f9714 #u0a143/185 com.gallery20/androidx.work.impl.background.systemjob.SystemJobService u=0 s=10143 TIME=-3d5h32m44s205ms:none CHARGING BATNOTLOW STORENOTLOW READY}
+12-01 15:28:09.434  1875  2164 I tranpm/ServicePolicy: isBlockHsB1 true
+12-01 15:28:09.434  1875  2164 I tranpm/ServicePolicy: limitBindServiceLocked by hs&job - cold: callingPackage = android, targetPkg = com.gallery20
+12-01 15:28:09.434  1875  2164 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@41ba65
+12-01 15:28:09.434  1875  2164 E JobScheduler.Concurrency: Error executing JobStatus{210c540 #u0a143/196 com.gallery20/androidx.work.impl.background.systemjob.SystemJobService u=0 s=10143 TIME=-3d2h42m17s582ms:none BATNOTLOW STORENOTLOW READY}
+12-01 15:28:09.457  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.456, policy_scene_name=board-temperature-changed, policy_start_time=1321964733, policy_policy_name=cpu-optimizer, policy_end_time=1321964733}] tid = 37
+12-01 15:28:09.459  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=40.717C, level=40, scene=defaultScene, fgPkg=com.example.flutter_realtime_notification, fgAct=com.example.flutter_realtime_notification.MainActivity, screenOn=true, backlight=31, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1800000,cluster1=2200000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-01 15:28:09.459  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-01 15:28:09.457, policy_scene_name=board-temperature-changed, policy_start_time=1321964733, policy_policy_name=thermal-policy, policy_end_time=1321964734}] tid = 37
+12-01 15:28:09.502  5891  7148 I ScenesManager: newScene ScenesInfo(isInSplitScreenMode=false, screenMode=0, oldTopPackage=, oldTopClass=, oldRelPackage=, oldRelClass=, topPackage=com.example.flutter_realtime_notification, topClass=com.example.flutter_realtime_notification.MainActivity, relPackage=com.example.flutter_realtime_notification, relClass=com.example.flutter_realtime_notification.MainActivity, taskId=7644, userId=0, isTwinApp=false, isActivityChange=true, isResume=false, killPackages=[], isPersonalizedFlipScreen=false, timeStamp=1796113689502)
+12-01 15:28:09.502  5891  7148 I ScenesManager: put createTaskId com.example.flutter_realtime_notification7644 status true
+12-01 15:28:09.503  5891  6880 I ScenesManager: ScenesInfo(isInSplitScreenMode=false, screenMode=0, oldTopPackage=, oldTopClass=, oldRelPackage=, oldRelClass=, topPackage=com.example.flutter_realtime_notification, topClass=com.example.flutter_realtime_notification.MainActivity, relPackage=com.example.flutter_realtime_notification, relClass=com.example.flutter_realtime_notification.MainActivity, taskId=7644, userId=0, isTwinApp=false, isActivityChange=true, isResume=false, killPackages=[], isPersonalizedFlipScreen=false, timeStamp=1796113689502)
+12-01 15:28:09.503  5891  6880 I GameSceneManager: currentPackage   it.isResume false top com.example.flutter_realtime_notification.MainActivity
+12-01 15:28:09.503  5891  6880 I GameSceneManager: handlerActivityStart isResume = false  pkgName = com.example.flutter_realtime_notification
+12-01 15:28:09.503  5891  6880 I GameSceneManager: exitSceneInMain false
+12-01 15:28:09.505  5891  6880 I VideoSceneManager: handlerVideoStart isResume = false  currentPackage = com.ss.android.ugc.trill  new pkgName = com.example.flutter_realtime_notification
+12-01 15:28:09.505  5891  6880 I TurboSceneManager: handlerActivityStart: pkg = com.example.flutter_realtime_notification
+12-01 15:28:09.505  5891  6880 I TurboSceneManager: handlerTurboStart  currentPackage = com.ss.android.ugc.trill  pkgName = com.example.flutter_realtime_notification  className = com.example.flutter_realtime_notification.MainActivity
+12-01 15:28:09.506  5891  5891 I GameSceneManager: checkAndHandleAPP cursor: count = 0
+12-01 15:28:09.506  5891  5891 I GameSceneManager: exitSceneInMain false
+12-01 15:28:09.507  5891  5891 I VideoDataRepository: checkVideoApp curosr: count = 0
+12-01 15:28:09.507  5891  5891 I PanelStateControlManager: checkCanShow: old canShow true sceneCanShow =true, panelStateControl not null :SmartPanelStateControl , modeCanShow=false
+12-01 15:28:09.508  5891  6880 I TurboSceneManager: checkTurboMode : currentPackage：com.example.flutter_realtime_notification--isTurboMode: false
+12-01 15:28:09.508  5891  6880 I TurboSceneManager: exitTurboMode false
+12-01 15:28:09.508  5891  5891 I HandleModeManager: releaseFloatingView  reason handler init
+12-01 15:28:09.509  1875  5661 I TranGestureEventDispatcher: registerTranGestureMonitorListener listener: com.transsion.hubsdk.view.ITranGestureListener$Stub$Proxy@a456906 listener.asBinder : android.os.BinderProxy@a9897e1 monitorName: com.transsion.smartpanel
+12-01 15:28:09.509  1875  5661 I TranGestureEventDispatcher: TranGestureMonitorConnection touchRegion is this.monitorName com.transsion.smartpanel region = SkRegion((-10800,-24360,10800,24360))
+12-01 15:28:09.509  1875  5661 I TranGestureEventDispatcher: TranGestureMonitorConnection com.transsion.smartpanel pointercount: 0 monitorType:null listener: android.os.BinderProxy@a9897e1
+12-01 15:28:09.509  5891  5891 I HandleModeManager: addFloatingView yPosition: 320 isRight: false
+12-01 15:28:09.512  5891  5891 I PanelStateControlManager: checkCanShow: old canShow false sceneCanShow =true, panelStateControl not null :SmartPanelStateControl , modeCanShow=true
+12-01 15:28:09.513  5891  5891 I FloatingEdgeView: canShow true needAnimator true
+12-01 15:28:09.513  5891  5891 I FloatingEdgeView: setState DEFAULT  needAnimate true 
+12-01 15:28:09.513  5891  5891 I HandleModeManager: addFloatingView isFirstShow false isRight: false x 0 y 320   window 1080 h 2460
+12-01 15:28:09.514  5891  5891 I TouchSliderConsumer: setRect : RectF(-2.9454546, 317.05453, 5.9454546, 481.94547)  false 
+12-01 15:28:09.514  5891  5891 I SystemInputManger: region SkRegion((-3,317,6,482))
+12-01 15:28:09.515  1875  3936 I TranGestureEventDispatcher: setTouchRegion listener: com.transsion.hubsdk.view.ITranGestureListener$Stub$Proxy@631bbc7 ,listener.asBinder : android.os.BinderProxy@a9897e1,monitorName: com.transsion.smartpanel,region: SkRegion((-3,317,6,482))
+12-01 15:28:09.515  5891  5891 I TouchSliderConsumer: setRect : RectF(-2.9454546, 317.05453, 46.945454, 481.94547)  false 
+12-01 15:28:09.515  5891  5891 I SystemInputManger: region SkRegion((-3,317,47,482))
+12-01 15:28:09.516  1875  3936 I TranGestureEventDispatcher: setTouchRegion listener: com.transsion.hubsdk.view.ITranGestureListener$Stub$Proxy@d4dc5f4 ,listener.asBinder : android.os.BinderProxy@a9897e1,monitorName: com.transsion.smartpanel,region: SkRegion((-3,317,47,482))
+12-01 15:28:09.517  5891  5891 I FloatingEdgeView: canShow true needAnimator false
+12-01 15:28:09.517  5891  5891 I FloatingEdgeView: setState DEFAULT  needAnimate true 
+12-01 15:28:09.517  5891  5891 I HandleModeManager: addFloatingView isFirstShow false isRight: false x 0 y 320   window 1080 h 2460
+12-01 15:28:09.517  5891  5891 I TouchSliderConsumer: setRect : RectF(-2.9454546, 317.05453, 5.9454546, 481.94547)  false 
+12-01 15:28:09.518  5891  5891 I SystemInputManger: region SkRegion((-3,317,6,482))
+12-01 15:28:09.518  1875  3936 I TranGestureEventDispatcher: setTouchRegion listener: com.transsion.hubsdk.view.ITranGestureListener$Stub$Proxy@b25d11d ,listener.asBinder : android.os.BinderProxy@a9897e1,monitorName: com.transsion.smartpanel,region: SkRegion((-3,317,6,482))
+12-01 15:28:09.519  5891  5891 I TouchSliderConsumer: setRect : RectF(-2.9454546, 317.05453, 46.945454, 481.94547)  false 
+12-01 15:28:09.519  5891  5891 I SystemInputManger: region SkRegion((-3,317,47,482))
+12-01 15:28:09.520  1875  5661 I TranGestureEventDispatcher: setTouchRegion listener: com.transsion.hubsdk.view.ITranGestureListener$Stub$Proxy@e3f0f92 ,listener.asBinder : android.os.BinderProxy@a9897e1,monitorName: com.transsion.smartpanel,region: SkRegion((-3,317,47,482))
+12-01 15:28:09.531  5891  5891 I SceneStateControlManager: defaultMode: true
+12-01 15:28:09.532  5891  5891 I VideoSceneManager: exitSceneInMain videoPackage com.ss.android.ugc.trill com.example.flutter_realtime_notification
+12-01 15:28:09.533  5891  5891 I SmartDispatch: stopSubProcess : class com.transsion.videomode.VideoModeService
+12-01 15:28:09.533  5891  5891 W SmartDispatch: send ACTION_EXIT clazz class com.transsion.videomode.VideoModeService
+12-01 15:28:09.533  5891  5891 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.startService:2106 android.content.ContextWrapper.startService:855 com.transsion.process.communication.f.i:144 com.transsion.videomode.scene.c.a:98 com.transsion.videomode.scene.c.k:108 
+12-01 15:28:09.536  1875  5661 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.536  1086  9576 I EffectsFactory: Effect_Command(): self = 0xb400006fb57584e0, cmdCode = 5
+12-01 15:28:09.537  5891  5891 I ScenesManager: MSG_ACTIVITY_CHECK
+12-01 15:28:09.538 11596 11596 I BaseService: onStartCommand action: -1
+12-01 15:28:09.538  1086  9576 I EffectsFactory: Effect_Command(): self = 0xb400006fb57c0490, cmdCode = 4
+12-01 15:28:09.539  1875  2175 I os.ThirdCallsBlockLice: onSettingChange mIsOs3rdCallsBlockEnabled: false, mIsInRepairMode: false
+12-01 15:28:09.539 11596 11596 I HandleModeManager: releaseFloatingView  reason exit mode handler release
+12-01 15:28:09.540  2402  2501 I Usf_appStateManager: handleUpdateAudioFocusState uid: 10284    packageName: remove
+12-01 15:28:09.541  2402  2501 I Usf_appStateManager: handleUpdateAudioFocusState uid: 10284    packageName: remove
+12-01 15:28:09.544  1086  9576 I EffectsFactory: EffectRelease(): 0xb400006fb57c0490
+12-01 15:28:09.545  1198  1409 W audioserver: Binder 0xb4000078ed2147e0 destroyed after setInheritRt before being parceled.
+12-01 15:28:09.545  1198  1409 W audioserver: Binder 0xb4000078ed2147e0 destroyed after setMinSchedulerPolicy before being parceled.
+12-01 15:28:09.546  1198  1409 W AudioPolicyManagerCustomImpl: [MTK_APM_Route]setOutputDevices() mIoHandle 21 mId 5 device (0x2)(0x1, 0x2, 0x4, 0x8, 0x10, 0x20, 0x40, 0x4000, 0x4000000) delayMs 256 force 0 size 5
+12-01 15:28:09.547  1875  3936 I WindowManager: shouldSkipFirstWindowDrawn is childwindow this=Window{8fd0cce u0 PopupWindow:3b01e39} mAttrs={(0,0)(0xfill) gr=TOP START CENTER sim={adjust=resize} ty=APPLICATION_ATTACHED_DIALOG fmt=TRANSPARENT surfaceInsets=Rect(0, 0 - 0, 0) (manual)
+12-01 15:28:09.547  1875  3936 I WindowManager:   fl=NOT_FOCUSABLE ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED FLAG_LAYOUT_ATTACHED_IN_DECOR
+12-01 15:28:09.547  1875  3936 I WindowManager:   pfl=LAYOUT_CHILD_WINDOW_IN_PARENT_FRAME
+12-01 15:28:09.547  1875  3936 I WindowManager:   bhv=DEFAULT
+12-01 15:28:09.547  1875  3936 I WindowManager:   fitTypes=STATUS_BARS NAVIGATION_BARS CAPTION_BAR IME
+12-01 15:28:09.547  1875  3936 I WindowManager:   frameRateBoostOnTouch=true
+12-01 15:28:09.547  1875  3936 I WindowManager:   dvrrWindowFrameRateHint=true}
+12-01 15:28:09.552  1875  3936 I TranGestureEventDispatcher: unregisterTranGestureMonitorListener listener: com.transsion.hubsdk.view.ITranGestureListener$Stub$Proxy@72f06d5 ,listener.asBinder : android.os.BinderProxy@f7fb283 ,monitorName: com.transsion.smartpanel:video ,callingPid = 11596
+12-01 15:28:09.553 11596 11596 I VideoAssistantManager: exitMode removeMessages
+12-01 15:28:09.553  1086  9576 I EffectsFactory: Effect_Command(): self = 0xb400006fb57584e0, cmdCode = 4
+12-01 15:28:09.556 11596 11596 I AIHDColorUtil: exitAiTips
+12-01 15:28:09.556 11596 11596 I VideoAssistantManager: unbindMusicService
+12-01 15:28:09.556  1086  9576 I EffectsFactory: Effect_Command(): self = 0xb400006fb57584e0, cmdCode = 1
+12-01 15:28:09.556  1086  2245 I EffectsFactory: Effect_Command(): self = 0xb400006fb57584e0, cmdCode = 1
+12-01 15:28:09.557  1086  2245 I EffectsFactory: Effect_Command(): self = 0xb400006fb57584e0, cmdCode = 9
+12-01 15:28:09.557  1086  2245 I EffectsFactory: Effect_Command(): self = 0xb400006fb57584e0, cmdCode = 11
+12-01 15:28:09.558  1086  2245 I EffectsFactory: Effect_Command(): self = 0xb400006fb57584e0, cmdCode = 5
+12-01 15:28:09.558  1086  2245 I EffectsFactory: Effect_Command(): self = 0xb400006fb57584e0, cmdCode = 3
+12-01 15:28:09.558  1077 11578 I resolv  : Disconnecting {185.113.30.30/dns.adguard.com}-netId(326)-configId(0), mark 0xf0146
+12-01 15:28:09.558 11596 11596 I VideoAssistantManager: exitVideoMode videoPackage  com.ss.android.ugc.trill
+12-01 15:28:09.560  1875  3936 I StatusBarManagerService: updateCloseHeadsUp  packagename = com.transsion.smartpanel headsUpEnable = false userId = 0 urlPath = content://com.transsion.gamemode.notice.provider/tb_notice_app mToken = android.os.Binder@ced8269
+12-01 15:28:09.560  2774  3270 I SysUI(260902)_SysUIModeController: action: updateCloseHeadsUp, packageName: com.transsion.smartpanel, enable: false
+12-01 15:28:09.560 11596 11596 W StatusBarHelper: updateCloseHeadUp enable: false, false, 62
+12-01 15:28:09.561  1875  3936 I StatusBarManagerService: onDestoryCallback  packagename = com.transsion.smartpanel userId = 0 mToken = android.os.Binder@ced8269
+12-01 15:28:09.563 11596 11596 I VideoModeStateObserver: observer isInVideoMode: false
+12-01 15:28:09.563  2774  3275 I SysUI(260902)_SysUIModeController: onDestroyCallBack packageName: com.transsion.smartpanel
+12-01 15:28:09.563  1875  3936 I WindowManager: System monitor finishDrawingWindow w: Window{3536219 u0 SmartPanel_handleView}; mDrawState = DRAW_PENDING
+12-01 15:28:09.563 11596 11596 I HandleModeManager: releaseFloatingView  reason mode change
+12-01 15:28:09.564 11596 11596 I PanelStateControlManager: checkCanShow: old canShow true sceneCanShow =true, panelStateControl not null :VideoPanelStateControl , modeCanShow=false
+12-01 15:28:09.564  1875  2087 I WindowManager:   isAnimating=false  okToAnimate=true  win=Window{3536219 u0 SmartPanel_handleView}
+12-01 15:28:09.565  1875  3054 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.565  1875  2087 I WindowManager: shouldSkipFirstWindowDrawn is childwindow this=Window{8fd0cce u0 PopupWindow:3b01e39} mAttrs={(0,0)(0xfill) gr=TOP START CENTER sim={adjust=resize} ty=APPLICATION_ATTACHED_DIALOG fmt=TRANSPARENT surfaceInsets=Rect(0, 0 - 0, 0) (manual)
+12-01 15:28:09.565  1875  2087 I WindowManager:   fl=NOT_FOCUSABLE ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED FLAG_LAYOUT_ATTACHED_IN_DECOR
+12-01 15:28:09.565  1875  2087 I WindowManager:   pfl=LAYOUT_CHILD_WINDOW_IN_PARENT_FRAME
+12-01 15:28:09.565  1875  2087 I WindowManager:   bhv=DEFAULT
+12-01 15:28:09.565  1875  2087 I WindowManager:   fitTypes=STATUS_BARS NAVIGATION_BARS CAPTION_BAR IME
+12-01 15:28:09.565  1875  2087 I WindowManager:   frameRateBoostOnTouch=true
+12-01 15:28:09.565  1875  2087 I WindowManager:   dvrrWindowFrameRateHint=true}
+12-01 15:28:09.567  1875  3054 I WindowManager:   isAnimating=false  okToAnimate=true  win=Window{78983f2 u0 SmartPanel_handleView}
+12-01 15:28:09.567  9605  9605 I me_notification: AssetManager2(0xb40000702b931a98) locale list changing from [] to [in-ID]
+12-01 15:28:09.570  1875  3054 I WindowManager: shouldSkipFirstWindowDrawn is childwindow this=Window{8fd0cce u0 PopupWindow:3b01e39} mAttrs={(0,0)(0xfill) gr=TOP START CENTER sim={adjust=resize} ty=APPLICATION_ATTACHED_DIALOG fmt=TRANSPARENT surfaceInsets=Rect(0, 0 - 0, 0) (manual)
+12-01 15:28:09.570  1875  3054 I WindowManager:   fl=NOT_FOCUSABLE ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED FLAG_LAYOUT_ATTACHED_IN_DECOR
+12-01 15:28:09.570  1875  3054 I WindowManager:   pfl=LAYOUT_CHILD_WINDOW_IN_PARENT_FRAME
+12-01 15:28:09.570  1875  3054 I WindowManager:   bhv=DEFAULT
+12-01 15:28:09.570  1875  3054 I WindowManager:   fitTypes=STATUS_BARS NAVIGATION_BARS CAPTION_BAR IME
+12-01 15:28:09.570  1875  3054 I WindowManager:   frameRateBoostOnTouch=true
+12-01 15:28:09.570  1875  3054 I WindowManager:   dvrrWindowFrameRateHint=true}
+12-01 15:28:09.577  1213  1213 I BufferQueueProducer: [SmartPanel_handleView#268986](this:0xb400006eb13653c0,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=0.62 dur=20802.74 max=20571.16 min=15.27
+12-01 15:28:09.578  2774  3112 I UASManager: stopUASBoost tid =3119 type=ux_exact_wmshell.anim stack=com.transsion.wm.shell.uas.UASManager.stopWmShellAnimUASBoost:39 com.android.wm.shell.transition.DefaultTransitionHandler.lambda$startAnimation$1:48 com.android.wm.shell.transition.DefaultTransitionHandler.$r8$lambda$P53TniseT0s7H7sGXTHM81Olagw:0 com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda6.run:14 
+12-01 15:28:09.578  1875  2087 I WindowManager: real show surface SmartPanel_handleView sc: Surface(name=SmartPanel_handleView)/@0x3e63b51 win : Window{3536219 u0 SmartPanel_handleView}
+12-01 15:28:09.578  2774  3112 I ShellTransitions: Transition animation finished (aborted=false), notifying core (#14382) android.os.BinderProxy@f120e79@0
+12-01 15:28:09.579  1092  1593 W hwcomposer: [DRMDEV] paramIsSame(), id 69961, w 41/41, h 159/159, pitch 64/48, format 0x1/0x1, secure 0/0  
+12-01 15:28:09.580  1875  2092 I mtkpower_client: perf_lock_rel, hdl:700039, pid: 1875, tid:2092
+12-01 15:28:09.580  1875  3054 I AnimBoostThreadLittleCoreFeature: AnimBoostThread = 2923
+12-01 15:28:09.581  1875  2086 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.581  1875  3054 I TransitionController: record.getSyncId() = 14382, mAtm.mRootWindowContainer.mRecentSyncId = -1, !inTransition() = true
+12-01 15:28:09.582  1139  1232 I libPowerHal: [perfLockRel] hdl:700039, idx:1
+12-01 15:28:09.582  1139  1232 I libPowerHal: [unsetGPUFreq] current min:0, max:0; scn_gpu_min:0, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-01 15:28:09.582  1139  1232 I libPowerHal: MTKPOWER_HINT_LAUNCHER_ANIMA: set gpu opp level: 35
+12-01 15:28:09.582  1139  1232 I libPowerHal: MTKPOWER_HINT_LAUNCHER_ANIMA: set gpu opp level max: 0
+12-01 15:28:09.582  1139  1232 I libPowerHal: [setGPUFreq] Soft min/max = (35, 0); Hard min/max = (35, 0)
+12-01 15:28:09.582  1139  1232 I libPowerHal: [setGPUFreq] final min/max = (35, 0)
+12-01 15:28:09.582  1139  1232 I libPowerHal: MTKPOWER_HINT_LAUNCHER_ANIMA: set gpu opp level: 35
+12-01 15:28:09.582  1139  1232 I libPowerHal: MTKPOWER_HINT_LAUNCHER_ANIMA: set gpu opp level max: 0
+12-01 15:28:09.582  2774  3112 I UASManager: stopUASBoost tid =3112 type=ux_exact_wmshell.main stack=com.transsion.wm.shell.uas.UASManager.stopWmShellMainUASBoost:10 com.transsion.wm.shell.uas.UASManager.stopWmShellMainUASBoost:1 com.android.wm.shell.transition.TranTransitions.stopWmShellMainUASBoostIfNeed:99 com.android.wm.shell.transition.TranTransitions.onFinishTransitionBinder:13 
+12-01 15:28:09.582  2774  3112 I ShellTransitions: All active transition animations finished
+12-01 15:28:09.582  1139  1232 I libPowerHal: [PD] MTKPOWER_HINT_LAUNCHER_ANIMA update cmd:1404300 param:0
+12-01 15:28:09.583  1139  1232 I libPowerHal: [PD] MTKPOWER_HINT_LAUNCHER_ANIMA update ONESHOT(unset) cmd:11000000 param:4
+12-01 15:28:09.587  2774  3112 I TranThreePointMenuManager: checkWindowStateDisplayInner task window mode:1
+12-01 15:28:09.587  2774  3112 I TranSplitScreen: TranThreePointMenuWindowLeftOrTop removeMenuWindow mViewHost:null stack:com.android.wm.shell.window.TranThreePointMenuManager.removeSplitScreenMenuWindow:2 com.android.wm.shell.window.TranThreePointMenuManager.checkWindowStateDisplayInner:280 com.android.wm.shell.window.TranThreePointMenuManager$3.run:6 
+12-01 15:28:09.587  2774  3112 I TranThreePointMenuWindow: [TranThreePointMenuWindowLeftOrTop] dismissDialog when removeMenuWindow
+12-01 15:28:09.587  2774  3112 I TranSplitScreen: TranThreePointMenuWindowRightOrBottom removeMenuWindow mViewHost:null stack:com.android.wm.shell.window.TranThreePointMenuManager.removeSplitScreenMenuWindow:7 com.android.wm.shell.window.TranThreePointMenuManager.checkWindowStateDisplayInner:280 com.android.wm.shell.window.TranThreePointMenuManager$3.run:6 
+12-01 15:28:09.587  2774  3112 I TranThreePointMenuWindow: [TranThreePointMenuWindowRightOrBottom] dismissDialog when removeMenuWindow
+12-01 15:28:09.588  1875  3936 I SensorService: disable: connectionUid = 10284; connectionPackage = cs.bd.o.y1; handle = 0x01000001; activate = false
+12-01 15:28:09.590  1875  3936 I SensorService: 	>>> actuating h/w activate handle=16777220 enabled=0
+12-01 15:28:09.590  9605  9605 I LoadedApk: No resource references to update in package com.transsion.thub.res
+12-01 15:28:09.590  1101  1101 I OriginChannel: activate: [4,0]
+12-01 15:28:09.591  9605  9605 I LoadedApk: No resource references to update in package com.transsion.theme.icon
+12-01 15:28:09.591  9605  9605 I LoadedApk: No resource references to update in package com.transsionui
+12-01 15:28:09.594  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268984, name=WindowToken{7b9dafd type=2024 android.os.BinderProxy@ba64b54}#268984
+12-01 15:28:09.594  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268985, name=78983f2 SmartPanel_handleView#268985
+12-01 15:28:09.594  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268986, name=SmartPanel_handleView#268986
+12-01 15:28:09.594  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268991, name=Transition Root: Task=7644#268991
+12-01 15:28:09.595  1875  3936 I SensorService: disable: connectionUid = 10284; connectionPackage = cs.bd.o.y1; handle = 0x01000004; activate = false
+12-01 15:28:09.596  1092  1092 I hwcomposer: [DBQ] (q2:0xb400006fb6835db0) Buffer queue is destroyed, m_id(69958)  
+12-01 15:28:09.596  1092  1092 I hwcomposer: [DBQ] (q2:0xb400006fb6835db0) ~DisplayBufferQueue(), m_id(69958), release buf  
+12-01 15:28:09.596  1092  1092 I hwcomposer: [DBQ] (q2:0xb400006fb6835db0) Free Slot(0), handle=0xb400006e8682a6d0, 5313600 -> 0  
+12-01 15:28:09.596  1092  1092 I hwcomposer: [DBQ] (q2:0xb400006fb6835db0) Free Slot(1), handle=0xb400006e868247f0, 5313600 -> 0  
+12-01 15:28:09.596  1092  1593 W hwcomposer: [DRMDEV] paramIsSame(), id 69962, w 1080/1080, h 2460/2460, pitch 1088/1088, format 0x1/0x2, secure 0/0  
+12-01 15:28:09.597  1092  1092 I hwcomposer: [DBQ] (q2:0xb400006fb6835db0) Free Slot(2), handle=0xb400006e86829d30, 5313600 -> 0  
+12-01 15:28:09.611  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268970, name=3e77b67 ActivityRecordInputSink com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity#268970
+12-01 15:28:09.611  1213  1301 I SurfaceFlinger: onHandleDestroyed: layerId=268959, name=Bounds for - com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity#268959
+12-01 15:28:09.615  1875  3936 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.615  1875  3936 I START_DEBUG: remove BIND_TIMEOUT finish    ProcessRecord :ProcessRecord{8236221 9605:com.example.flutter_realtime_notification/u0a347}
+12-01 15:28:09.616  1875  3936 I WindowManager: DisplayRotation updateRotationUnchecked id :0, rotation = 0, oldRotation = 0, lastOrientation = -1, mUserRotationMode = 1, mUserRotation = 0, mLastSensorRotation = -1
+12-01 15:28:09.616  5891 13855 I SmartPanelService: activityCheck pkgName: com.example.flutter_realtime_notification, className: com.example.flutter_realtime_notification.MainActivity isResume=false isDrawn = false
+12-01 15:28:09.616  5891 13855 I MultiWindowUtils: pkg in multi window
+12-01 15:28:09.617  2774  3112 W TranThreePointMenuManager: checkWindowStateDisplayInner params is null
+12-01 15:28:09.617  5891  7732 I SmartPanelService: onTaskFocusChanged taskId: 7638  focused: false
+12-01 15:28:09.617  5891  7732 I SmartPanelService: onTaskFocusChanged taskId: 7644  focused: true
+12-01 15:28:09.618  1875  3936 I PowerHalWrapper: amsBoostNotify pid:9605,activity:com.example.flutter_realtime_notification.MainActivity, package:com.example.flutter_realtime_notification, mProcessCreatePackcom.example.flutter_realtime_notification 
+12-01 15:28:09.618  1875  3936 I PowerHalWrapper: state: 1 
+12-01 15:28:09.618  1875  3936 I ScnModule: [GameDetection] requestedPermissions1/1:: com.example.flutter_realtime_notification:: [android.permission.INTERNET, android.permission.POST_NOTIFICATIONS, android.permission.VIBRATE, com.example.flutter_realtime_notification.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] 
+12-01 15:28:09.618  1875  3936 I ScnModule: [GameDetection] numOfPermissiom:: com.example.flutter_realtime_notification:: 4 
+12-01 15:28:09.618  1875  3936 I ScnModule: [GameDetection] inputPermissions:: com.example.flutter_realtime_notification:: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] 
+12-01 15:28:09.618  1875  3936 I ScnModule: [GameDetection] inputGameFeature:: com.example.flutter_realtime_notification:: [-1.5333768, 0.0, 0.0, 0.0] 
+12-01 15:28:09.619  1875  3936 I ScnModule: [GameDetection] GamePredictor:: com.example.flutter_realtime_notification:: nonGame:6,8800,isGame:-7,3892 
+12-01 15:28:09.619  1875  3936 I mtkpower_client: [PowerHal_Wrap_notifyAppState] com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity pid=9605 activityId:102762931 state:1
+12-01 15:28:09.619  1118  1118 I IPCThreadState: oneway function results for code 2 on binder at 0xb400006f2a1a8e60 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-01 15:28:09.619  1118  1118 I vendor.mediatek.hardware.mtkpower_applist-service.mediatek: packName: com.example.flutter_realtime_notification actName: com.example.flutter_realtime_notification.MainActivity pid: 9605 uid: 10347 state: 1
+12-01 15:28:09.619  1118  1118 I MTK_APPList: [notifyAPPstate] com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity, pid=9605, uid=10347, state:RESUMED, fps:-1, win:0
+12-01 15:28:09.619  1118  1118 I MTK_APPList: [notifyAPPstate] multi_resumed_app_count: 1
+12-01 15:28:09.619  1118  1118 I MTK_APPList: [notifyAPPstate] multi_resumed_app_info[0] com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity, pid:9605, fps:-1, isMultiWindow:0
+12-01 15:28:09.619  1118  1118 I MTK_APPList: [getForegroundAPPCount] 1
+12-01 15:28:09.619  1118  1118 I MTK_APPList: [notifyAPPstate] foreground:com.example.flutter_realtime_notification, pid:9605, uid:10347
+12-01 15:28:09.619  1118  1118 I MTK_APPList: [notifyNetdUID] 10347
+12-01 15:28:09.620  1875  3936 I PowerHalWrapper: amsBoostNotify AMS_BOOST_PROCESS_CREATE_BOOST:true 
+12-01 15:28:09.620  1118  1118 I MTK_APPList: [notifyPID] 9605
+12-01 15:28:09.620  1875  1875 E MBrainLocalService: notifyAppSwitch failed
+12-01 15:28:09.620  1139  1232 I libPowerHal: [perfSetSysInfo] pid type:24, 9605
+12-01 15:28:09.621  1118  1118 I MTK_APPList: [notifyAPPstate] pc:0, com.ss.android.ugc.trill => com.example.flutter_realtime_notification
+12-01 15:28:09.622  1875  2086 I TranSCSourceConnectManagerImpl: hookDisplayResumeComponent displayId: 0 componentName: ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity}
+12-01 15:28:09.622   537   537 I hwservicemanager: getTransport: Cannot find entry vendor.mediatek.hardware.pq@2.3::IPictureQuality/default in either framework or device VINTF manifest.
+12-01 15:28:09.622  1875  2084 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.623  5891 13855 I SmartPanelService: activityCheck pkgName: com.example.flutter_realtime_notification, className: com.example.flutter_realtime_notification.MainActivity isResume=true isDrawn = false
+12-01 15:28:09.624  5891 13855 I MultiWindowUtils: pkg in multi window
+12-01 15:28:09.627  1875  2086 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268967, name=401f6b6 SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity](BLAST)#268967
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268966, name=401f6b6 SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity]#268966
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268968, name=Background for 401f6b6 SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity]#268968
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268964, name=23bef65 SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity](BLAST)#268964
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268963, name=23bef65 SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity]#268963
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268965, name=Background for 23bef65 SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity]#268965
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268961, name=e67761f SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity](BLAST)#268961
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268960, name=e67761f SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity]#268960
+12-01 15:28:09.627  1213  1213 I SurfaceFlinger: onHandleDestroyed: layerId=268962, name=Background for e67761f SurfaceView[com.ss.android.ugc.trill/com.ss.android.ugc.aweme.detail.ui.DetailActivity]#268962
+12-01 15:28:09.627  1875  2086 I ITranUsageStatsService: reportEvent, pid = 32017, component = ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity}, userId = 0, eventType = 1, instanceId = 126324239, taskRoot = ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity}
+12-01 15:28:09.628 32017 32033 I TAB.AppSwitchDataProvider: dispatch event data, event type: AppForegroundEvent
+12-01 15:28:09.628 32017 32033 I TAB.AppSwitchDataProvider: dispatch event data, event type: AppForegroundEvent
+12-01 15:28:09.628  9605 11704 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-01 15:28:09.628 32017 32017 I TAB.AppPredictManager: onBusEvent com.ss.android.ugc.trill false
+12-01 15:28:09.629 32017 32017 I TAB.AIM_AppRecManager: new appEvent AppEvent{pkg=com.ss.android.ugc.trill startTime=2026-12-01 15:27:45.822 duration=23806}
+12-01 15:28:09.629 32017 32017 I TAB.AIM_AppServiceManager: updateLastOneHourApps: 17 com.ss.android.ugc.trill
+12-01 15:28:09.629 32017 32017 I TAB.AppPredictManager: onBusEvent com.example.flutter_realtime_notification true
+12-01 15:28:09.629  5336 16423 I Kolun_AI.AiService: [16.03.00.018]type : event, name : ActivityEvent
+12-01 15:28:09.629  5336 16423 I Kolun_AI.AiService: [16.03.00.018]type : event, name : AppForegroundEvent
+12-01 15:28:09.630  5336 16423 I Kolun_AI.AiService: [16.03.00.018]type : event, name : AppForegroundEvent
+12-01 15:28:09.630  5336  6128 I SimpleEventAdapt: onActivityEvent get com.example.flutter_realtime_notification, com.example.flutter_realtime_notification.MainActivity,true
+12-01 15:28:09.630  5336 16423 I Kolun_AI.AiService: [16.03.00.018]type : event, name : AppStartEvent
+12-01 15:28:09.630  5336  6128 I SimpleEventAdapt: notifyEvent2  activity_event
+12-01 15:28:09.630  5336  6128 I SimpleEventAdapt: notifyEvent  1
+12-01 15:28:09.630  5336  6128 I SimpleEventAdapt: onAppForegroundEvent get com.ss.android.ugc.trill, false
+12-01 15:28:09.630  5336  6128 I SimpleEventAdapt: notifyEvent2  app_foreground
+12-01 15:28:09.630  5336  6128 I SimpleEventAdapt: notifyEvent  1
+12-01 15:28:09.631  5336 11412 I CacheManager:  save new data to cache activity_event
+12-01 15:28:09.631  5336 11412 I bsc     : notifyDataChange in activity_event, 1
+12-01 15:28:09.631  5336 11412 I DataServiceImplV2: StandardDataService notifyDataChange  in 
+12-01 15:28:09.631  5336  6128 I SimpleEventAdapt: onAppForegroundEvent get com.example.flutter_realtime_notification, true
+12-01 15:28:09.631  5336 11413 I DataServiceImplV2: StandardDataService notifyDataChange  curServiceName StandardDataService type:activity_event
+12-01 15:28:09.631  5336  6128 I SimpleEventAdapt: notifyEvent2  app_foreground
+12-01 15:28:09.631  5336  6128 I SimpleEventAdapt: notifyEvent  1
+12-01 15:28:09.631  5336  6128 I SimpleEventAdapt: onAppStartEvent get com.example.flutter_realtime_notification,start true
+12-01 15:28:09.632  5336 11413 I Kolun_AI.SystemEventSubscribe: [16.03.00.018] onPublishData {"type":"activity_event","time":1796113689630,"data":"{\"className\":\"com.example.flutter_realtime_notification.MainActivity\",\"isResumed\":true,\"packageName\":\"com.example.flutter_realtime_notification\"}","provider":"dc","user_id":0}
+12-01 15:28:09.632  5336 11413 I Kolun_AI.SystemEventSubscribe: [16.03.00.018] publisher.getMatcher() activity_event
+12-01 15:28:09.632  5336 11413 I ApiInvoke3.0.5: SubscribeManager: publishData success host DataCenter#StandardDataService matcher activity_event
+12-01 15:28:09.632  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData start ==>> publisher Publisher{channel='DataCenter', apiName='StandardDataService', label='activity_event'}
+12-01 15:28:09.632  9605 11704 W QT      : qt_process_init() called
+12-01 15:28:09.632  9605 11704 E QT      : [QT]file does not exist
+12-01 15:28:09.633  9605 11704 W QT      : Support!!
+12-01 15:28:09.633  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData, post publish data form DataCenter to {"pid": "5336","process": "com.transsion.kolun.aiservice","packageName": "com.transsion.kolun.aiservice","channels": ["APPService","AiEngine","DataCenter","com.transsion.kolun.aiservice"],"version": "3.0.5"} pid 5336 isPublishLocal true isInvalidPublisher false
+12-01 15:28:09.633  9605  9605 I me_notification: AssetManager2(0xb40000702b92e578) locale list changing from [] to [in-ID]
+12-01 15:28:09.633  5336 11413 W ApiInvoke3.0.5: ApiRequest: do publishData to remote activity_event
+12-01 15:28:09.634  9605 11704 I libMEOW_gift: open /data/performance/gift/arc.ini
+12-01 15:28:09.634  9605 11704 E QT      : [QT]file does not exist
+12-01 15:28:09.637  1077  1095 E TcpSocketMonitor: TcpSocketMonitor.poll() error: tcpListener is nullptr
+12-01 15:28:09.638  5336 11412 I CacheManager:  save new data to cache app_foreground
+12-01 15:28:09.638  5336 11412 I bsc     : notifyDataChange in app_foreground, 1
+12-01 15:28:09.639  5336 11412 I DataServiceImplV2: StandardDataService notifyDataChange  in 
+12-01 15:28:09.639  5336 11412 I CacheManager:  save new data to cache app_foreground
+12-01 15:28:09.639  5336 11413 I DataServiceImplV2: StandardDataService notifyDataChange  curServiceName StandardDataService type:app_foreground
+12-01 15:28:09.640  5336 11413 I Kolun_AI.SystemEventSubscribe: [16.03.00.018] onPublishData {"type":"app_foreground","time":1796113689638,"data":"{\"isForeground\":false,\"packageName\":\"com.ss.android.ugc.trill\"}","provider":"dc","user_id":0}
+12-01 15:28:09.640  5336 11413 I Kolun_AI.SystemEventSubscribe: [16.03.00.018] publisher.getMatcher() app_foreground
+12-01 15:28:09.640  5336 11413 I Kolun_AI.SystemEventSubscribeheh: [16.03.00.018]SimpleEventBus post event AppForegroundEvent{mPackageName='com.ss.android.ugc.trill', mIsForeground=false} 1796113689638
+12-01 15:28:09.640  5336 11412 I bsc     : notifyDataChange in app_foreground, 1
+12-01 15:28:09.640  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]onBusEvent AppForegroundEvent   com.ss.android.ugc.trill, false, SceneIdentify
+12-01 15:28:09.640  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]checkShortVideo com.ss.android.ugc.trill false 
+12-01 15:28:09.640  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]isShortVideoPkg true
+12-01 15:28:09.640  5336 11412 I DataServiceImplV2: StandardDataService notifyDataChange  in 
+12-01 15:28:09.640  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]sendSceneOut reason video, from com.ss.android.ugc.trill
+12-01 15:28:09.640  5336  5724 I Kolun_AI.TipsSceneService: [16.03.00.018]onSceneEvent enable false
+12-01 15:28:09.640  5336 11413 I ApiInvoke3.0.5: SubscribeManager: publishData success host DataCenter#StandardDataService matcher app_foreground
+12-01 15:28:09.640  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData start ==>> publisher Publisher{channel='DataCenter', apiName='StandardDataService', label='app_foreground'}
+12-01 15:28:09.640  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData, post publish data form DataCenter to {"pid": "5216","process": "com.hoffnung.mobile.service","packageName": "com.hoffnung","channels": ["GlobalGuideChannel","com.hoffnung.mobile.service"],"version": "1.5.156"} pid 5336 isPublishLocal false isInvalidPublisher false
+12-01 15:28:09.640  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData, post publish data form DataCenter to {"pid": "5336","process": "com.transsion.kolun.aiservice","packageName": "com.transsion.kolun.aiservice","channels": ["APPService","AiEngine","DataCenter","com.transsion.kolun.aiservice"],"version": "3.0.5"} pid 5336 isPublishLocal true isInvalidPublisher false
+12-01 15:28:09.640  5336 11413 W ApiInvoke3.0.5: ApiRequest: do publishData to remote app_foreground
+12-01 15:28:09.640  5336 11413 I DataServiceImplV2: StandardDataService notifyDataChange  curServiceName StandardDataService type:app_foreground
+12-01 15:28:09.640  5336 11413 I Kolun_AI.SystemEventSubscribe: [16.03.00.018] onPublishData {"type":"app_foreground","time":1796113689639,"data":"{\"isForeground\":true,\"packageName\":\"com.example.flutter_realtime_notification\"}","provider":"dc","user_id":0}
+12-01 15:28:09.640  5336 11413 I Kolun_AI.SystemEventSubscribe: [16.03.00.018] publisher.getMatcher() app_foreground
+12-01 15:28:09.640  5336  5787 W Kolun_AI.Utils: [16.03.00.018]isSystemApp NameNotFoundException  com.hoffnung.mobile.service
+12-01 15:28:09.640  5336 11413 I Kolun_AI.SystemEventSubscribeheh: [16.03.00.018]SimpleEventBus post event AppForegroundEvent{mPackageName='com.example.flutter_realtime_notification', mIsForeground=true} 1796113689639
+12-01 15:28:09.640  5336 11413 I ApiInvoke3.0.5: SubscribeManager: publishData success host DataCenter#StandardDataService matcher app_foreground
+12-01 15:28:09.641  5336  5724 E CommonDataParser: getParser failed Attempt to invoke virtual method 'java.lang.reflect.Constructor java.lang.Class.getConstructor(java.lang.Class[])' on a null object reference
+12-01 15:28:09.641  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData start ==>> publisher Publisher{channel='DataCenter', apiName='StandardDataService', label='app_foreground'}
+12-01 15:28:09.641  5336  5724 W DC_ADS  : saveAdvanceDataWithIndex :alg_trans_scene_event, parser com.transsion.kolun.aidatacenter.collect.parser.CommonDataParser$DefParser@661ac8c index video
+12-01 15:28:09.641  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData, post publish data form DataCenter to {"pid": "5216","process": "com.hoffnung.mobile.service","packageName": "com.hoffnung","channels": ["GlobalGuideChannel","com.hoffnung.mobile.service"],"version": "1.5.156"} pid 5336 isPublishLocal false isInvalidPublisher false
+12-01 15:28:09.641  5336  5724 I CacheManager:  save new data to cache alg_trans_scene_event
+12-01 15:28:09.641  5336 11413 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData, post publish data form DataCenter to {"pid": "5336","process": "com.transsion.kolun.aiservice","packageName": "com.transsion.kolun.aiservice","channels": ["APPService","AiEngine","DataCenter","com.transsion.kolun.aiservice"],"version": "3.0.5"} pid 5336 isPublishLocal true isInvalidPublisher false
+12-01 15:28:09.641  5336  5724 I Kolun_AI.AIEngineUtils: [16.03.00.018]saveAdvanceData, success true resultCode 0 errorMsg success type alg_trans_scene_event data {"state":1,"reason":"video","from":"com.ss.android.ugc.trill","size":-1}
+12-01 15:28:09.641  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]checkGameOut  com.ss.android.ugc.trill, 
+12-01 15:28:09.641  5336 11413 W ApiInvoke3.0.5: ApiRequest: do publishData to remote app_foreground
+12-01 15:28:09.641  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]checkSocialOut  com.ss.android.ugc.trill, 
+12-01 15:28:09.641  5336 11412 I DC_ADS  : saveAdvanceData notifyDataChange :alg_trans_scene_event, collector alg_trans_scene_event
+12-01 15:28:09.641  5336 11412 I bsc     : notifyDataChange in alg_trans_scene_event, 1
+12-01 15:28:09.641  5336 11412 I DataServiceImplV2: AdvancedDataService notifyDataChange  in 
+12-01 15:28:09.641  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]onBusEvent AppForegroundEvent   com.example.flutter_realtime_notification, true, SceneIdentify
+12-01 15:28:09.641  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]checkShortVideo com.example.flutter_realtime_notification true 
+12-01 15:28:09.641  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]isShortVideoPkg false
+12-01 15:28:09.641  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]checkGameIn  com.example.flutter_realtime_notification, 
+12-01 15:28:09.642  5336  5724 I Kolun_AI.SceneIdentify: [16.03.00.018]checkSocialIn  com.example.flutter_realtime_notification, 
+12-01 15:28:09.642  9605  9605 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-01 15:28:09.642  5336  5724 I Kolun_AI.TipsSceneService: [16.03.00.018]event com.example.flutter_realtime_notification
+12-01 15:28:09.644  5216 31084 I GlobalGuide: BB13TEST onPublishData: Received APP-FORGROUND listening
+12-01 15:28:09.644  5336 11564 I DataServiceImplV2: AdvancedDataService notifyDataChange  curServiceName AdvancedDataService type:alg_trans_scene_event
+12-01 15:28:09.644  5216 31084 I GlobalGuide: onPublishData: event.getTime() = 1796113689638 isLaunchPkg = false
+12-01 15:28:09.644  5336 11564 I ApiInvoke3.0.5: SubscribeManager: publishData success host DataCenter#AdvancedDataService matcher alg_trans_scene_event
+12-01 15:28:09.645  5336 11564 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData start ==>> publisher Publisher{channel='DataCenter', apiName='AdvancedDataService', label='alg_trans_scene_event'}
+12-01 15:28:09.646  5216 31084 I GlobalGuide: onPublishData: The EventBus has been sent 
+12-01 15:28:09.646  5336 11564 W ApiInvoke3.0.5: SubscribeBusServerImpl: onSafePublishData, post publish data form DataCenter to {"pid": "2733","process": "com.transsion.tranradionet","packageName": "com.transsion.tranradionet","channels": ["com.transsion.tranradionet"],"version": "1.5.142"} pid 5336 isPublishLocal false isInvalidPublisher false
+12-01 15:28:09.646  5216 31084 I ApiInvoke1.5.156: SubscribeManager: publishData success host DataCenter#StandardDataService matcher app_foreground
+12-01 15:28:09.646  5336 11564 W ApiInvoke3.0.5: ApiRequest: do publishData to remote alg_trans_scene_event
+12-01 15:28:09.647  5336  5787 W Kolun_AI.Utils: [16.03.00.018]isSystemApp NameNotFoundException  com.hoffnung.mobile.service
+12-01 15:28:09.648   537   537 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device VINTF manifest.
+12-01 15:28:09.649  5216 31084 I GlobalGuide: BB13TEST onPublishData: Received APP-FORGROUND listening
+12-01 15:28:09.649  5216 31084 I GlobalGuide: onPublishData: event.getTime() = 1796113689639 isLaunchPkg = false
+12-01 15:28:09.650  5216 31084 I GlobalGuide: onPublishData: The EventBus has been sent 
+12-01 15:28:09.650  5216 31084 I ApiInvoke1.5.156: SubscribeManager: publishData success host DataCenter#StandardDataService matcher app_foreground
+12-01 15:28:09.651  5216  5216 I GlobalGuide: onSceneEvent enable false isEnable(currentTime) = true mIsEnableService = false
+12-01 15:28:09.651  5216  5216 I GlobalGuide: checkGameIn: 
+12-01 15:28:09.651  5216  5216 I GlobalGuide: event com.example.flutter_realtime_notification
+12-01 15:28:09.652  5216  5216 I GlobalGuide: onAppForegroundEvent enable false
+12-01 15:28:09.653  2733 19993 I ApiInvoke1.5.142: SubscribeManager: publishData success host DataCenter#AdvancedDataService matcher alg_trans_scene_event
+12-01 15:28:09.668  9605 11713 I ResourceExtractor: Found extracted resources res_timestamp-1-1796113501704
+12-01 15:28:09.744  9605  9605 I me_notification: AssetManager2(0xb40000702b937b78) locale list changing from [] to [in-ID]
+12-01 15:28:09.751  9605  9605 W me_notification: type=1400 audit(0.0:11468198): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=92525021 scontext=u:r:untrusted_app:s0:c91,c257,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.example.flutter_realtime_notification
+12-01 15:28:09.767  5891  5891 I ScenesManager: handlerTaskChange new TaskId com.example.flutter_realtime_notification7644 old TaskId com.example.flutter_realtime_notification7644
+12-01 15:28:09.825  5891  5891 I ScenesManager: MSG_ACTIVITY_CHECK
+12-01 15:28:09.844 11596 11596 I HandleModeManager: releaseFloatingView  reason changeFloatingMode runnable
+12-01 15:28:09.863  9605 11716 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-01 15:28:09.890  1477  1477 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color:export ANDROID_LOG_TAGS=''; exec logcat '-d''
+12-01 15:28:09.926  2774  3373 I Dy(260902)_IslandPluginService: onStateChange isFullscreen=false,userId=0,isExpanded=false, barState=0,isHeadsUpPinned=false,isScreenON=true,currentVisibleProcess=[com.example.flutter_realtime_notification]

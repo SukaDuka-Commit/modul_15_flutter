@@ -1,0 +1,1 @@
+DILEWATI - Langkah 14 (Test 1 kebalikan peran) dilewati: Test 1 sudah dilakukan manual oleh pengguna (Andi pengirim emulator, Budi penerima HP) dan log server sudah diverifikasi; kebalikan peran bersifat opsional, tidak diperlukan untuk praktikum.

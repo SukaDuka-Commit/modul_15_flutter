@@ -1,0 +1,103 @@
+--------- beginning of system
+12-01 15:27:51.871   542   959 I ActivityManager: Force stopping com.example.flutter_realtime_notification appid=10199 user=0: from pid 5788
+12-01 15:27:51.875   542   959 I AppsFilter: interaction: PackageSetting{ff4d82 com.example.kerjain_tubes/10195} -> PackageSetting{40a6708 com.example.flutter_realtime_notification/10199} BLOCKED
+12-01 15:27:51.877   542   959 I AppsFilter: interaction: PackageSetting{17714d0 com.example.wallet/10193} -> PackageSetting{40a6708 com.example.flutter_realtime_notification/10199} BLOCKED
+12-01 15:27:51.877   542   959 I AppsFilter: interaction: PackageSetting{eb6cc9 com.example.latihan_ui/10192} -> PackageSetting{40a6708 com.example.flutter_realtime_notification/10199} BLOCKED
+12-01 15:27:51.877   542   959 I AppsFilter: interaction: PackageSetting{bd8bfce com.example.kerjain/10196} -> PackageSetting{40a6708 com.example.flutter_realtime_notification/10199} BLOCKED
+12-01 15:27:51.878   542   959 I AppsFilter: interaction: PackageSetting{d0e9eef com.example.provider_easy/10197} -> PackageSetting{40a6708 com.example.flutter_realtime_notification/10199} BLOCKED
+12-01 15:27:51.878   542   959 I AppsFilter: interaction: PackageSetting{f80adfc com.example.counter_app/10194} -> PackageSetting{40a6708 com.example.flutter_realtime_notification/10199} BLOCKED
+--------- beginning of main
+12-01 15:27:51.896  2871  2871 D CarrierSvcBindHelper: onHandleForceStop: [com.example.flutter_realtime_notification]
+12-01 15:27:51.899  2871  2871 D CarrierSvcBindHelper: No carrier app for: 0
+12-01 15:27:52.986   753   753 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-01 15:27:54.631   767   767 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+--------- beginning of kernel
+12-01 15:27:55.363     0     0 I logd    : start watching /data/system/packages.list ...
+12-01 15:27:55.365     0     0 I logd    : ReadPackageList, total packages: 206
+12-01 15:27:55.477   542   627 D ActivityManager: freezing 2232 com.google.android.permissioncontroller
+12-01 15:27:55.479   542   627 D ActivityManager: freezing 1853 com.google.process.gservices
+12-01 15:28:00.013  3811  3933 I AiAiEcho: Predicting[0]: 
+12-01 15:28:00.014  3811  3933 I AiAiEcho: EchoTargets: 
+12-01 15:28:00.014  3811  3933 I AiAiEcho: Filtered by AiAi flag check: 
+12-01 15:28:00.015  3811  3933 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-01 15:28:00.018  3811  3933 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-01 15:28:00.024   767   767 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-01 15:28:00.053   767   856 D EGL_emulation: app_time_stats: avg=15390.55ms min=15390.55ms max=15390.55ms count=1
+12-01 15:28:00.922   753   753 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-01 15:28:04.629   767   767 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-01 15:28:08.856   753   753 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-01 15:28:09.105   542   959 W ActivityTaskManager: callingPackage for (uid=2000, pid=5793) has no WPC
+12-01 15:28:09.111   542   959 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10199; state: DISABLED
+12-01 15:28:09.111   542   959 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10199; state: DISABLED
+12-01 15:28:09.114   542   959 D CompatibilityChangeReporter: Compat change id reported: 197654537; UID 10199; state: ENABLED
+12-01 15:28:09.115   542   959 D CompatibilityChangeReporter: Compat change id reported: 205907456; UID 10199; state: ENABLED
+12-01 15:28:09.121   767   816 V WindowManagerShell: Transition requested: android.os.BinderProxy@f750b2d TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=56 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.flutter_realtime_notification/.MainActivity } baseActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} topActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} origActivity=null realActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} numActivities=1 lastActiveTime=1011176 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@ba862} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{10bdf3 com.example.flutter_realtime_notification.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-01 15:28:09.122   542   959 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.example.flutter_realtime_notification/.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-01 15:28:09.126   767   835 D SplashScreenView: Build android.window.SplashScreenView{6c42d29 V.E...... ......ID 0,0-0,0}
+12-01 15:28:09.126   767   835 D SplashScreenView: Icon: view: android.widget.ImageView{dffe8ae V.ED..... ......I. 0,0-0,0 #10204f0 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@36f464f size: 160
+12-01 15:28:09.126   767   835 D SplashScreenView: Branding: view: android.view.View{de731dc G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-01 15:28:09.132   542   565 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10199; state: DISABLED
+12-01 15:28:09.138   403   403 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-01 15:28:09.149   542   573 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10199; state: ENABLED
+12-01 15:28:09.165   542  2538 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10199; state: DISABLED
+12-01 15:28:09.165   542  2538 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10199; state: DISABLED
+12-01 15:28:09.169   542   565 W ProcessStats: Tracking association SourceState{17a38f7 com.google.android.apps.nexuslauncher/10169 BTop #4357} whose proc state 2 is better than process ProcessState{c817585 com.google.android.googlequicksearchbox:search/10132 pkg=com.google.android.googlequicksearchbox} proc state 5 (8 skipped)
+12-01 15:28:09.178   542   620 D CompatibilityChangeReporter: Compat change id reported: 265195908; UID 10199; state: ENABLED
+12-01 15:28:09.184   336   336 D Zygote  : Forked child process 5798
+12-01 15:28:09.189   542   758 D CoreBackPreview: Window{9eb68a0 u0 Splash Screen com.example.flutter_realtime_notification}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@79a401e, mPriority=0, mIsAnimationCallback=false}
+12-01 15:28:09.191   542   573 W ActivityManager: Slow operation: 60ms so far, now at startProcess: returned from zygote!
+12-01 15:28:09.193   542   573 W ActivityManager: Slow operation: 62ms so far, now at startProcess: done updating battery stats
+12-01 15:28:09.195   542   573 W ActivityManager: Slow operation: 64ms so far, now at startProcess: building log message
+12-01 15:28:09.197   542   573 I ActivityManager: Start proc 5798:com.example.flutter_realtime_notification/u0a199 for next-top-activity {com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity}
+12-01 15:28:09.198   542   573 W ActivityManager: Slow operation: 67ms so far, now at startProcess: starting to update pids map
+12-01 15:28:09.200  5798  5798 I me_notification: Late-enabling -Xcheck:jni
+12-01 15:28:09.229   542   573 W ActivityManager: Slow operation: 98ms so far, now at startProcess: done updating pids map
+12-01 15:28:09.254   542   562 V WindowManager: Sent Transition #12 createdAt=12-01 15:28:09.106 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=56 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.example.flutter_realtime_notification/.MainActivity } baseActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} topActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} origActivity=null realActivity=ComponentInfo{com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity} numActivities=1 lastActiveTime=1011176 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{226402a Task{cf6ad34 #56 type=standard I=com.example.flutter_realtime_notification/.MainActivity}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{c524e1b com.example.flutter_realtime_notification.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-01 15:28:09.254   542   562 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-01 15:28:09.256   542   562 V WindowManager:     info={id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{226402a Task{cf6ad34 #56 type=standard I=com.example.flutter_realtime_notification/.MainActivity}}} m=OPEN f=NONE leash=Surface(name=Task=56)/@0xbae6ecc sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{c5ed909 Task{91d948c #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x73de351 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-01 15:28:09.269   542  2538 W ActivityTaskManager: takeTaskSnapshot: taskId=40 not found or not visible
+12-01 15:28:09.289   767   816 V WindowManagerShell: onTransitionReady android.os.BinderProxy@f750b2d: {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b1a8fe0} m=OPEN f=NONE leash=Surface(name=Task=56)/@0xb45e074 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@965b299} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xdf2ee12 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-01 15:28:09.290   767   816 V WindowManagerShell: Playing animation for (#12)android.os.BinderProxy@f750b2d@0
+12-01 15:28:09.291  5798  5798 I me_notification: Using CollectorTypeCC GC.
+12-01 15:28:09.291   767   816 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@9771767
+12-01 15:28:09.293  5798  5798 W me_notification: Unexpected CPU variant for x86: x86_64.
+12-01 15:28:09.293  5798  5798 W me_notification: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-01 15:28:09.295   767   816 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@1808914
+12-01 15:28:09.297   767   816 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@6f6a5bd
+12-01 15:28:09.297   767   816 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@ab257b2
+12-01 15:28:09.297   767   816 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+12-01 15:28:09.297   767   816 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@a53c303
+12-01 15:28:09.297   767   816 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@16ce0b9
+12-01 15:28:09.298   767   816 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@fea3cfe
+12-01 15:28:09.300   767   816 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b1a8fe0} m=OPEN f=NONE leash=Surface(name=Task=56)/@0xb45e074 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@965b299} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xdf2ee12 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-01 15:28:09.301   767   816 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@c7b5a06, appThread = android.app.IApplicationThread$Stub$Proxy@c9758c7, debugName = LauncherToDream }}
+12-01 15:28:09.302   767   816 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a679ef4, appThread = android.app.IApplicationThread$Stub$Proxy@545361d, debugName = QuickstepLaunchHome }}
+12-01 15:28:09.303   767   816 V WindowManagerShell:  Delegate animation for #12 to null
+12-01 15:28:09.304   767   816 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@fc58c5f
+12-01 15:28:09.305   767   816 V WindowManagerShell: start default transition animation, info = {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b1a8fe0} m=OPEN f=NONE leash=Surface(name=Task=56)/@0xb45e074 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@965b299} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xdf2ee12 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-01 15:28:09.307   767   816 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@2d4613f animAttr=0x13 type=OPEN isEntrance=false
+12-01 15:28:09.309   767   816 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@c37d25b animAttr=0x12 type=OPEN isEntrance=true
+12-01 15:28:09.311   767   816 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@fc58c5f
+12-01 15:28:09.334   419   435 I adbd    : jdwp connection from 5798
+12-01 15:28:09.363  5798  5798 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10199; state: ENABLED
+12-01 15:28:09.363  5798  5798 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10199; state: ENABLED
+12-01 15:28:09.383   542   959 D CompatibilityChangeReporter: Compat change id reported: 170503758; UID 10199; state: ENABLED
+12-01 15:28:09.398  5798  5798 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-01 15:28:09.399  5798  5798 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-01 15:28:09.399  5798  5798 W ziparchive: Unable to open '/data/app/~~9aekZ-C5RFL_IZQbLIpJQA==/com.example.flutter_realtime_notification-WEZ_zm8i7kKxH58KW5x5fw==/base.dm': No such file or directory
+12-01 15:28:09.400  5798  5798 W ziparchive: Unable to open '/data/app/~~9aekZ-C5RFL_IZQbLIpJQA==/com.example.flutter_realtime_notification-WEZ_zm8i7kKxH58KW5x5fw==/base.dm': No such file or directory
+12-01 15:28:09.402   767   816 W Looper  : Slow delivery took 38ms wmshell.main h=android.os.Handler c=com.android.wm.shell.pip.phone.PipController$$ExternalSyntheticLambda1@f973937 m=0
+12-01 15:28:09.603   767   816 W Looper  : Drained
+12-01 15:28:09.604   767   816 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#12)android.os.BinderProxy@f750b2d@0
+12-01 15:28:09.606   542   562 V WindowManager: Finish Transition #12: created at 12-01 15:28:09.106 collect-started=0.212ms request-sent=13.662ms started=23.775ms ready=144.395ms sent=146.505ms finished=499.163ms
+12-01 15:28:09.609   767   816 V WindowManagerShell: Track 0 became idle
+12-01 15:28:09.610   767   816 V WindowManagerShell: All active transition animations finished
+12-01 15:28:09.636  5798  5798 D nativeloader: Configuring clns-6 for other apk /data/app/~~9aekZ-C5RFL_IZQbLIpJQA==/com.example.flutter_realtime_notification-WEZ_zm8i7kKxH58KW5x5fw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~9aekZ-C5RFL_IZQbLIpJQA==/com.example.flutter_realtime_notification-WEZ_zm8i7kKxH58KW5x5fw==/lib/x86_64:/data/app/~~9aekZ-C5RFL_IZQbLIpJQA==/com.example.flutter_realtime_notification-WEZ_zm8i7kKxH58KW5x5fw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.flutter_realtime_notification
+12-01 15:28:09.660  5798  5798 V GraphicsEnvironment: Currently set values for:
+12-01 15:28:09.661  5798  5798 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-01 15:28:09.662  5798  5798 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-01 15:28:09.663  5798  5798 V GraphicsEnvironment: ANGLE GameManagerService for com.example.flutter_realtime_notification: false
+12-01 15:28:09.663  5798  5798 V GraphicsEnvironment: com.example.flutter_realtime_notification is not listed in per-application setting
+12-01 15:28:09.664  5798  5798 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-01 15:28:09.741   542   758 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10199. pid: 5798
+12-01 15:28:09.771  5798  5819 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so

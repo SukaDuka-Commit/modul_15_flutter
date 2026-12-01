@@ -1,0 +1,1 @@
+﻿type bukti\04-jalankan-server\server.log

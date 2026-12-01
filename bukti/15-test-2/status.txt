@@ -1,0 +1,1 @@
+DILEWATI - Langkah 15 (Test 2) dilewati: keterbatasan perangkat (hanya 1 HP + 1 emulator); skenario Test 2 modul bersifat tambahan. Tidak difalsifikasi dengan client virtual.

@@ -1,0 +1,12 @@
+﻿[2026-12-01 15:33:14]
+
+D:\flutterprojects\real_time>bukti\12-run-aplikasi\login-hp5.bat
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 shell input tap 540 594 
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 shell input text Budi 
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 shell input tap 540 1026 
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 shell input tap 540 1512 
+

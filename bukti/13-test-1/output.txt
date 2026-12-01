@@ -1,0 +1,11 @@
+﻿[2026-12-01 16:00:05]
+
+D:\flutterprojects\real_time>type bukti\04-jalankan-server\server.log 
+Server listening on port 3000
+Client connected: Bz_Ru-v8G2lM7bkyAAAA
+Client connected: IztOtIk5XAByOdIBAAAB
+New announcement from Andi : Oi
+New announcement from Andi : tes
+New announcement from Andi : tes2
+New announcement from Andi : Kuliah hari ini dimundurkan 15 menit.
+
