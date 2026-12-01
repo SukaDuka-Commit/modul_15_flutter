@@ -1,0 +1,1 @@
+BERHASIL - ipconfig dijalankan; IPv4 Wi-Fi laptop = 192.168.100.7/24. HP (TECNO LJ7) wlan0 = 192.168.100.14/24, sama subnet (192.168.100.0/24), sehingga dipilih 192.168.100.7 sebagai alamat server. Detail disimpan di bukti\05-ip-server\ip.txt.

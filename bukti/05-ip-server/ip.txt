@@ -1,0 +1,7 @@
+192.168.100.7
+
+Alasan pemilihan:
+- Adapter Wi-Fi laptop: 192.168.100.7/24 (gateway 192.168.100.1).
+- HP (Device B, TECNO LJ7) wlan0: 192.168.100.14/24.
+- Keduanya berada pada subnet yang sama (192.168.100.0/24), sehingga HP dapat mengakses server di laptop melalui 192.168.100.7:3000.
+- Adapter lain tidak dipakai: Ethernet media disconnected, WSL (Hyper-V) 172.21.240.1/20 bukan jaringan LAN fisik yang bersama HP.
