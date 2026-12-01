@@ -1,0 +1,14 @@
+﻿[2026-12-01 15:07:41]
+
+D:\flutterprojects\real_time>bukti\07b-pin-versi\check-deps.bat
+
+D:\flutterprojects\real_time>cd /d flutter_realtime_notification 
+
+D:\flutterprojects\real_time\flutter_realtime_notification>flutter pub deps   | findstr flutter_local_notifications 
+├── flutter_local_notifications 19.0.0
+│   ├── flutter_local_notifications_linux 6.0.0
+│   │   ├── flutter_local_notifications_platform_interface...
+│   ├── flutter_local_notifications_platform_interface 9.1.0
+│   ├── flutter_local_notifications_windows 1.0.3
+│   │   ├── flutter_local_notifications_platform_interface...
+

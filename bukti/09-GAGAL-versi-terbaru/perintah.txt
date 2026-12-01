@@ -1,0 +1,1 @@
+﻿cd flutter_realtime_notification & flutter pub get & flutter analyze

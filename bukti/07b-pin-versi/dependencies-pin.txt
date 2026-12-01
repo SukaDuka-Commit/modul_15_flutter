@@ -1,0 +1,9 @@
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the Cupertino Icons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  socket_io_client: ^3.1.6
+  flutter_local_notifications: 19.0.0
