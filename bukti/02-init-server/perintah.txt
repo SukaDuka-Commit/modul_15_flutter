@@ -1,0 +1,1 @@
+﻿mkdir flutter-realtime-server & cd flutter-realtime-server & npm init -y & npm install express socket.io

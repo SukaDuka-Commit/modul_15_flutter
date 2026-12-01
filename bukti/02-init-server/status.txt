@@ -1,0 +1,1 @@
+BERHASIL - npm init -y dan npm install express socket.io berjalan tanpa error; package.json berisi express dan socket.io di dependencies (express ^5.3.0, socket.io ^4.8.4). Isi dependencies disimpan di bukti\02-init-server\dependencies.txt.
