@@ -1,0 +1,22 @@
+﻿[2026-12-01 14:51:16]
+
+D:\flutterprojects\real_time>node -v   & npm -v   & flutter --version   & adb devices   & flutter devices 
+v26.13.0
+11.20.0
+Flutter 3.47.2 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision d3b14c8769 (3 months ago) • 2026-08-26 16:07:51 -0700
+Engine • hash 1cf1c4773fb941c4c74a7f8bb144a8837596c0f4 (revision a804b26164) (3 months ago) • 2026-08-26 18:46:13.000Z
+Tools • Dart 3.13.2 • DevTools 2.60.0
+List of devices attached
+144042556J011948	device
+
+Found 4 connected devices:
+  TECNO LJ7 (mobile) • 144042556J011948 • android-arm64  • Android 16 (API 36)
+  Windows (desktop)  • windows          • windows-x64    • Microsoft Windows [Version 10.0.26300.9974]
+  Chrome (web)       • chrome           • web-javascript • Google Chrome 158.0.8127.37
+  Edge (web)         • edge             • web-javascript • Microsoft Edge 158.0.4370.45
+
+Run "flutter emulators" to list and start any available device emulators.
+
+If you expected another device to be detected, please run "flutter doctor" to diagnose potential issues. You may also try increasing the time to wait for connected devices with the "--device-timeout" flag. Visit https://flutter.dev/setup/ for troubleshooting tips.
+

@@ -1,0 +1,1 @@
+﻿node -v & npm -v & flutter --version & adb devices & flutter devices
