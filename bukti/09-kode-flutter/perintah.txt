@@ -1,0 +1,3 @@
+﻿cd flutter_realtime_notification & flutter pub get & flutter analyze lib
+# (tambahan informasi) flutter analyze penuh:
+cmd /c "bukti\09-kode-flutter\run-analyze-full.bat"
