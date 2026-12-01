@@ -1,0 +1,4 @@
+Edit android/app/build.gradle.kts (Kotlin DSL):
+1. Di blok android { compileOptions { ... } }: tambahkan `isCoreLibraryDesugaringEnabled = true`.
+2. Di level paling bawah file: tambahkan blok `dependencies { coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4") }`.
+(dilakukan melalui edit tool, bukan shell; output asli = git diff di atas)
