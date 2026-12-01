@@ -1,0 +1,22 @@
+﻿[2026-12-01 14:54:55]
+
+D:\flutterprojects\real_time>flutter create flutter_realtime_notification 
+Creating project flutter_realtime_notification...
+Resolving dependencies in `flutter_realtime_notification`...
+Downloading packages...
+Got dependencies in `flutter_realtime_notification`.
+Wrote 131 files.
+
+All done!
+You can find general documentation for Flutter at: https://docs.flutter.dev/
+Detailed API documentation is available at: https://api.flutter.dev/
+If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
+In order to run your application, type:
+
+  $ cd flutter_realtime_notification
+  $ flutter run
+
+Your application code is in flutter_realtime_notification\lib\main.dart.
+
+

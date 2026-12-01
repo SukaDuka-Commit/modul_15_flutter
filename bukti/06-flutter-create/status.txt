@@ -1,0 +1,1 @@
+BERHASIL - flutter create flutter_realtime_notification di root repo selesai; output diakhiri dengan "All done!". Proyek flutter_realtime_notification telah dibuat.

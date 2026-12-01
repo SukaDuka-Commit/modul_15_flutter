@@ -1,0 +1,1 @@
+BERHASIL - flutter pub add socket_io_client (versi ^3.1.6) dan flutter pub add flutter_local_notifications (versi ^23.0.4) berhasil; kedua paket muncul di dependencies pubspec.yaml. Isi dependencies disimpan di bukti\07-dependency\dependencies.txt.
