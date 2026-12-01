@@ -1,0 +1,138 @@
+﻿
+    NotificationRecord(0x045a7b53: pkg=com.example.flutter_realtime_notification user=UserHandle{0} id=0 
+tag=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection importance=4 key=0|com.example.flutter_real
+time_notification|0|0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection|10347|0|com.example.flutter
+_realtime_notification|g:Aggregate_AlertingSection: Notification(channel=realtime_announcement_channel shortcut=null 
+contentView=null vibrate=null sound=null defaults=0 flags=AUTO_CANCEL|LOCAL_ONLY|GROUP_SUMMARY|AUTOGROUP_SUMMARY 
+color=0x00000000 groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection vis=PRIVATE))
+      opPkg=com.example.flutter_realtime_notification
+      icon=Icon(typ=RESOURCE pkg=com.example.flutter_realtime_notification id=0x7f0a0000)
+      key=0|com.example.flutter_realtime_notification|0|0|com.example.flutter_realtime_notification|g:Aggregate_Alertin
+gSection|10347|0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+      groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            contentIntent=PendingIntent{14bfc90: PendingIntentRecord{4e103a6 com.example.flutter_realtime_notification 
+startActivity}}
+                android.appInfo=ApplicationInfo (ApplicationInfo{bae9989 com.example.flutter_realtime_notification})
+    NotificationRecord(0x06ce8671: pkg=com.example.flutter_realtime_notification user=UserHandle{0} id=1796116716 
+tag=null importance=4 key=0|com.example.flutter_realtime_notification|1796116716|null|10347: 
+Notification(channel=realtime_announcement_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 
+flags=AUTO_CANCEL color=0x00000000 vis=PRIVATE))
+      opPkg=com.example.flutter_realtime_notification
+      icon=Icon(typ=RESOURCE pkg=com.example.flutter_realtime_notification id=0x7f0a0000)
+      key=0|com.example.flutter_realtime_notification|1796116716|null|10347
+      groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            contentIntent=PendingIntent{5154d8e: PendingIntentRecord{92d53fb com.example.flutter_realtime_notification 
+startActivity (allowlist: 882eb7:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                android.appInfo=ApplicationInfo (ApplicationInfo{18779af com.example.flutter_realtime_notification})
+    NotificationRecord(0x0b908238: pkg=com.example.flutter_realtime_notification user=UserHandle{0} id=1796116635 
+tag=null importance=4 key=0|com.example.flutter_realtime_notification|1796116635|null|10347: 
+Notification(channel=realtime_announcement_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 
+flags=AUTO_CANCEL color=0x00000000 vis=PRIVATE))
+      opPkg=com.example.flutter_realtime_notification
+      icon=Icon(typ=RESOURCE pkg=com.example.flutter_realtime_notification id=0x7f0a0000)
+      key=0|com.example.flutter_realtime_notification|1796116635|null|10347
+      groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            contentIntent=PendingIntent{a1c51bc: PendingIntentRecord{51a92aa com.example.flutter_realtime_notification 
+startActivity (allowlist: 882eb7:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                android.appInfo=ApplicationInfo (ApplicationInfo{25e4545 com.example.flutter_realtime_notification})
+    NotificationRecord(0x0681a2e0: pkg=com.example.flutter_realtime_notification user=UserHandle{0} id=1796116582 
+tag=null importance=4 key=0|com.example.flutter_realtime_notification|1796116582|null|10347: 
+Notification(channel=realtime_announcement_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 
+flags=AUTO_CANCEL color=0x00000000 vis=PRIVATE))
+      opPkg=com.example.flutter_realtime_notification
+      icon=Icon(typ=RESOURCE pkg=com.example.flutter_realtime_notification id=0x7f0a0000)
+      key=0|com.example.flutter_realtime_notification|1796116582|null|10347
+      groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            contentIntent=PendingIntent{39cb49a: PendingIntentRecord{a610912 com.example.flutter_realtime_notification 
+startActivity (allowlist: 882eb7:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                android.appInfo=ApplicationInfo (ApplicationInfo{1dc01cb com.example.flutter_realtime_notification})
+    NotificationRecord(0x08f140c6: pkg=com.example.flutter_realtime_notification user=UserHandle{0} id=1796115304 
+tag=null importance=4 key=0|com.example.flutter_realtime_notification|1796115304|null|10347: 
+Notification(channel=realtime_announcement_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 
+flags=AUTO_CANCEL color=0x00000000 vis=PRIVATE))
+      opPkg=com.example.flutter_realtime_notification
+      icon=Icon(typ=RESOURCE pkg=com.example.flutter_realtime_notification id=0x7f0a0000)
+      key=0|com.example.flutter_realtime_notification|1796115304|null|10347
+      groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            contentIntent=PendingIntent{13acda8: PendingIntentRecord{6ecbf08 com.example.flutter_realtime_notification 
+startActivity (allowlist: 882eb7:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                android.appInfo=ApplicationInfo (ApplicationInfo{8a2f0c1 com.example.flutter_realtime_notification})
+    NotificationRecord(0x0136ffba: pkg=com.example.flutter_realtime_notification user=UserHandle{0} id=1796114802 
+tag=null importance=4 key=0|com.example.flutter_realtime_notification|1796114802|null|10347: 
+Notification(channel=realtime_announcement_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 
+flags=AUTO_CANCEL color=0x00000000 vis=PRIVATE))
+      opPkg=com.example.flutter_realtime_notification
+      icon=Icon(typ=RESOURCE pkg=com.example.flutter_realtime_notification id=0x7f0a0000)
+      key=0|com.example.flutter_realtime_notification|1796114802|null|10347
+      groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            contentIntent=PendingIntent{9018066: PendingIntentRecord{11f9fdc com.example.flutter_realtime_notification 
+startActivity (allowlist: 882eb7:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                android.appInfo=ApplicationInfo (ApplicationInfo{fa6efa7 com.example.flutter_realtime_notification})
+    NotificationRecord(0x07ef4407: pkg=com.example.flutter_realtime_notification user=UserHandle{0} id=1796114755 
+tag=null importance=4 key=0|com.example.flutter_realtime_notification|1796114755|null|10347: 
+Notification(channel=realtime_announcement_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 
+flags=AUTO_CANCEL color=0x00000000 vis=PRIVATE))
+      opPkg=com.example.flutter_realtime_notification
+      icon=Icon(typ=RESOURCE pkg=com.example.flutter_realtime_notification id=0x7f0a0000)
+      key=0|com.example.flutter_realtime_notification|1796114755|null|10347
+      groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            contentIntent=PendingIntent{9431c54: PendingIntentRecord{f8e5621 com.example.flutter_realtime_notification 
+startActivity (allowlist: 882eb7:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                android.appInfo=ApplicationInfo (ApplicationInfo{bae9989 com.example.flutter_realtime_notification})
+    NotificationRecord(0x07c8e027: pkg=com.example.flutter_realtime_notification user=UserHandle{0} id=1796114284 
+tag=null importance=4 key=0|com.example.flutter_realtime_notification|1796114284|null|10347: 
+Notification(channel=realtime_announcement_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 
+flags=AUTO_CANCEL color=0x00000000 vis=PRIVATE))
+      opPkg=com.example.flutter_realtime_notification
+      icon=Icon(typ=RESOURCE pkg=com.example.flutter_realtime_notification id=0x7f0a0000)
+      key=0|com.example.flutter_realtime_notification|1796114284|null|10347
+      groupKey=0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            contentIntent=PendingIntent{12cd7fd: PendingIntentRecord{623cc28 com.example.flutter_realtime_notification 
+startActivity (allowlist: 882eb7:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                android.appInfo=ApplicationInfo (ApplicationInfo{4953cf2 com.example.flutter_realtime_notification})
+      mSoundNotificationKey=0|com.example.flutter_realtime_notification|1796116716|null|10347
+      mVibrateNotificationKey=0|com.example.flutter_realtime_notification|1796116716|null|10347
+      AppSettings: com.example.flutter_realtime_notification (10347) importance=DEFAULT userSet=false
+    2026-12-01T15:13:45.418014 - config: com.example.flutter_realtime_notification|removeAutomaticZenRules 
+(ORIGIN_SYSTEM) no changes
+    2026-12-01T15:13:45.444859 - set_zen_mode: off,com.example.flutter_realtime_notification|removeAutomaticZenRules
+    0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection -> 0|com.example.flutter_realtime_notificat
+ion|0|0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection|10347|0|com.example.flutter_realtime_noti
+fication|g:Aggregate_AlertingSection
+      key='com.example.flutter_realtime_notification',
+    mKeys [Pair{1496660542 0|com.ss.android.ugc.trill|1898029914|app_notify_ame|10284}, Pair{1575949702 
+0|com.auralyst.app|888|null|10345}, Pair{1578875921 -1|android|32|null|1000}, Pair{1578875928 
+-1|android|26|null|1000}, Pair{1579420442 0|com.shopee.id|815615293|null|10301}, Pair{1579420448 
+0|com.shopee.id|99900417|null|10301}, Pair{1579507907 
+0|com.transsion.smartmessage|0|com.transsion.smartmessage:sms::4|10113}, Pair{1579614201 
+0|com.shopee.id|815809124|null|10301}, Pair{1580870601 0|com.tokopedia.tkpd|2015443632|app_notify_ame|10189}, 
+Pair{1581047975 0|com.discord|0|MESSAGE_CREATE1513885106492936343|10305}, Pair{1581760039 
+0|com.example.flutter_realtime_notification|1796114284|null|10347}, Pair{1582230957 
+0|com.example.flutter_realtime_notification|1796114755|null|10347}, Pair{1582278043 
+0|com.example.flutter_realtime_notification|1796114802|null|10347}, Pair{1582780227 
+0|com.example.flutter_realtime_notification|1796115304|null|10347}, Pair{1582940489 
+0|com.google.android.googlequicksearchbox|0|-1216292020::SUMMARY::wx|10215}, Pair{1582940520 
+0|com.google.android.googlequicksearchbox|0|-1216292020::a:snotification:[0x394,wx.f,NOTIFICATION]|10215}, 
+Pair{1582965804 
+0|com.instagram.android|64278|newstab|66098286797_story_daily_digest&6618e12216dafHf63c3d0cdH6618e5bb77081H5e|10275}, 
+Pair{1583348092 0|com.whatsapp|1|XaJ8P0qYe+C0LwqUL7JE46MdDnGXVHjHIANcpFeBMMQ=
+|10293}, Pair{1583348106 0|com.whatsapp|1|null|10293}, Pair{1583431495 0|com.shopee.id|819625740|null|10301}, 
+Pair{1583431515 0|com.shopee.id|99900000|null|10301}, Pair{1583724019 0|com.shopeepay.id|819918982|null|10318}, 
+Pair{1583724027 0|com.shopeepay.id|99900000|null|10318}, Pair{1583993673 
+0|com.discord|0|MESSAGE_CREATE977407233493205082|10305}, Pair{1584057471 
+0|com.example.flutter_realtime_notification|1796116582|null|10347}, Pair{1584111316 
+0|com.example.flutter_realtime_notification|1796116635|null|10347}, Pair{1584178884 
+0|com.twitter.android|0|notification://com.twitter.android?user_id=1518018783407140864|10312}, Pair{1584178908 
+0|com.twitter.android|0|notification://com.twitter.android?user_id=1518018783407140864&group=notifications|10312}, 
+Pair{1584192037 0|com.example.flutter_realtime_notification|1796116716|null|10347}]
+        0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection
+            0|com.example.flutter_realtime_notification|1796114284|null|10347
+            0|com.example.flutter_realtime_notification|1796116582|null|10347
+            0|com.example.flutter_realtime_notification|1796116635|null|10347
+            0|com.example.flutter_realtime_notification|1796114755|null|10347
+            0|com.example.flutter_realtime_notification|1796116716|null|10347
+            0|com.example.flutter_realtime_notification|1796115304|null|10347
+            0|com.example.flutter_realtime_notification|1796114802|null|10347
+      pkg=com.example.flutter_realtime_notification uid=10347
+
+

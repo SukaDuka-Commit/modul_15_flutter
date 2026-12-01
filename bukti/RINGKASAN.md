@@ -18,9 +18,9 @@
 | 10 | ganti-ip (192.168.100.7:3000) | BERHASIL | m-10-ganti-ip | bukti\10-ganti-ip\ |
 | 11 | devices | BERHASIL | m-11-devices | bukti\11-devices\ |
 | 11b | tes-konek-hp (browser) | BERHASIL *(isi visual tidak diverifikasi agen)* | m-11b-tes-konek-hp | bukti\11b-tes-konek-hp\ |
-| 12 | run-aplikasi | PERLU MANUAL *(12e belum lengkap)* | — *(belum di-commit)* | bukti\12-run-aplikasi\ |
+| 12 | run-aplikasi | BERHASIL | m-12-run-aplikasi *(dibuat pada commit 12-run-aplikasi)* | bukti\12-run-aplikasi\ |
 | 12a | desugaring (build.gradle.kts) | BERHASIL *(deviasi)* | m-12a-desugaring | bukti\12-GAGAL-desugaring\ |
-| 13 | test-1 | PERLU MANUAL *(file sumber manual belum tersedia)* | — *(belum di-commit)* | bukti\13-test-1\ |
+| 13 | test-1 | BERHASIL (penuh) | m-13-test-1 | bukti\13-test-1\ |
 | 14 | test-1-kebalikan | DILEWATI | — | bukti\14-test-1-kebalikan\ |
 | 15 | test-2 | DILEWATI | — | bukti\15-test-2\ |
 | 99 | selesai-fase-a | — | m-99-selesai-fase-a | — |
@@ -62,5 +62,5 @@ Dialog izin notifikasi pada emulator tidak sempat diambil (System UI not respond
 ### Fallback build-install karena file lock pada flutter run bersamaan (Langkah 12b)
 `flutter run -d` untuk kedua device secara concurrent menyebabkan build emulator gagal (`Cannot create a file when that file already exists, errno = 183`) dan HP menunggu startup lock. Fallback yang diizinkan modul: `flutter build apk --debug` lalu `adb install -r` pada kedua device dan launch via `am start`. Catat sebagai fallback, bukan modifikasi kode modul.
 
-## Catatan bukti manual (belum tersedia di sistem)
-Berkas yang berada di `bukti_dari-pengguna\` (13-emulator-login.png, 13-emulator-halaman.png, 13-emulator-terkirim.png, 13-hp-notifikasi.png, dumpsys-emulator.txt, dumpsys-hp.txt, serta screenshot shade emulator dan HP) **belum tersedia di sistem saat ini**. Langkah 12e dan 13 tidak dapat di-commit dengan lengkap (tag m-12-run-aplikasi dan m-13-test-1 belum dibuat) sampai berkas tersebut ditempatkan. Tidak difalsifikasi.
+## Catatan bukti manual
+Berkas manual dari pengguna (bukti\dari-pengguna\: andi-login-emulator.png, emulator-halaman.png, hp-notif-pengumuman.jpeg, emulator-terkirim.png, dumpsys-emulator.txt, dumpsys-hp.txt, emulator-hasil.png) telah tersedia dan disalin ke bukti\12-run-aplikasi\ (12e-*.png) dan bukti\13-test-1\ (13-*.png, dumpsys-*.txt, emulator-hasil.png) dengan nama yang sama. Isi tidak diedit; agen tidak menilai isi gambar.

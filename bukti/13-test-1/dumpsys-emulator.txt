@@ -1,0 +1,11 @@
+﻿
+      AppSettings: com.example.flutter_realtime_notification (10199) importance=DEFAULT userSet=false
+    12-01 15:13:46.197 config: com.example.flutter_realtime_notification|removeAutomaticZenRules no changes
+    12-01 15:13:46.198 set_zen_mode: off,com.example.flutter_realtime_notification|removeAutomaticZenRules
+      userId=0 value={com.google.android.apps.diagnosticstool, com.google.android.as/com.google.android.apps.miphone.ai
+ai.common.notification.service.AiAiNotificationAssistantService, com.example.flutter_realtime_notification, 
+com.google.android.apps.safetyhub, com.google.android.as, com.google.intelligence.sense, 
+com.google.android.apps.wellbeing, com.google.android.dialer, com.google.android.gms, 
+com.google.android.apps.nexuslauncher, com.google.android.settings.intelligence, com.google.android.GoogleCamera}
+
+
