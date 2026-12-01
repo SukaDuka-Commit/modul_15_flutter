@@ -1,0 +1,5 @@
+﻿[2026-12-01 14:52:22]
+
+D:\flutterprojects\real_time>cd flutter-realtime-server   & node --check server.js   && echo CEK_OK 
+CEK_OK
+
