@@ -1,0 +1,1 @@
+BERHASIL - node server.js dijalankan di background (Start-Process, tersembunyi), output dialihkan ke bukti\04-jalankan-server\server.log. Log berisi "Server listening on port 3000". curl.exe http://localhost:3000 mengembalikan "Realtime Announcement Server is running.". Server tetap hidup untuk lanjutan praktikum.

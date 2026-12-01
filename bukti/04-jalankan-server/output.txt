@@ -1,0 +1,7 @@
+﻿[2026-12-01 14:54:04]
+
+D:\flutterprojects\real_time>curl.exe http://localhost:3000 
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     40 100     40   0      0  10280      0                              0100     40 100     40   0      0   8591      0                              0100     40 100     40   0      0   7494      0                              0
+Realtime Announcement Server is running.
