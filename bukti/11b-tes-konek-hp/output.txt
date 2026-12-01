@@ -1,0 +1,5 @@
+﻿[2026-12-01 15:13:08]
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 shell am start -a android.intent.action.VIEW -d http://192.168.100.7:3000 
+Starting: Intent { act=android.intent.action.VIEW dat=http://192.168.100.7:3000/... }
+
