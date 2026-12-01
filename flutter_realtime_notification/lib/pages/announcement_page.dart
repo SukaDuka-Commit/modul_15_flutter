@@ -24,7 +24,7 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
 
   bool _isConnected = false;
   static const String _serverUrl =
-      'http://10.0.143.104:3000'; // sesuaikan IP Anda
+      'http://192.168.100.7:3000'; // sesuaikan IP Anda
 
   @override
   void initState() {

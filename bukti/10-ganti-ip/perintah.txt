@@ -1,0 +1,1 @@
+﻿bukti\10-ganti-ip\check-ip.bat

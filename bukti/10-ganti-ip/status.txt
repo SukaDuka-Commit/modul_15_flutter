@@ -1,0 +1,1 @@
+BERHASIL - _serverUrl di announcement_page.dart diubah dari http://10.0.143.104:3000 ke http://192.168.100.7:3000 (IPv4 laptop dari langkah 05). Select-String menemukan '192.168.100.7' pada baris 27. git diff disimpan di bukti\10-ganti-ip\git-diff.txt.

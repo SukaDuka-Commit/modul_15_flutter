@@ -1,0 +1,12 @@
+﻿[2026-12-01 15:10:13]
+
+D:\flutterprojects\real_time>bukti\10-ganti-ip\check-ip.bat
+
+D:\flutterprojects\real_time>cd /d flutter_realtime_notification 
+
+D:\flutterprojects\real_time\flutter_realtime_notification>powershell -NoProfile -Command "Select-String -Path 'lib\pages\announcement_page.dart' -Pattern '192.168.100.7'" 
+
+lib\pages\announcement_page.dart:27:      'http://192.168.100.7:3000'; // sesuaikan IP Anda
+
+
+
