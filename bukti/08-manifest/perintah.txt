@@ -1,0 +1,1 @@
+﻿bukti\08-manifest\check-permission.bat

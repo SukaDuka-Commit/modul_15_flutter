@@ -1,0 +1,1 @@
+BERHASIL - Ditambahkan <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> di dalam <manifest>, tepat di atas <application>. Select-String POST_NOTIFICATIONS menemukan baris tersebut (AndroidManifest.xml baris 2). Potongan disimpan di bukti\08-manifest\manifest-permission.txt.

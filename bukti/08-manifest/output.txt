@@ -1,0 +1,11 @@
+﻿[2026-12-01 14:58:13]
+
+D:\flutterprojects\real_time>bukti\08-manifest\check-permission.bat
+
+D:\flutterprojects\real_time>powershell -NoProfile -Command "Select-String -Path 'flutter_realtime_notification\android\app\src\main\AndroidManifest.xml' -Pattern 'POST_NOTIFICATIONS'" 
+
+flutter_realtime_notification\android\app\src\main\AndroidManifest.xml:2:    <uses-permission 
+android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+
