@@ -1,0 +1,1 @@
+﻿flutter devices & adb devices & adb -s emulator-5554 shell getprop ro.build.version.release & adb -s emulator-5554 shell getprop ro.build.version.sdk & adb -s 144042556J011948 shell getprop ro.build.version.release & adb -s 144042556J011948 shell getprop ro.build.version.sdk

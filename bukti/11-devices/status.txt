@@ -1,0 +1,1 @@
+BERHASIL - flutter devices dan adb devices: 1 emulator (emulator-5554, Android 14 / API 34, >=33 OK) dan 1 HP fisik (144042556J011948 TECNO LJ7, Android 16 / API 36) terdeteksi. Serial dan label disimpan di bukti\11-devices\serial.txt. Emulator telah dihidupkan (flutter emulators --launch Emulator34) karena awalnya belum terdeteksi.

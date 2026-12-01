@@ -1,0 +1,3 @@
+Device A = emulator-5554 (sdk gphone64 x86 64), Android 14 / API 34 (emulator), label: PENGIRIM "Andi".
+Device B = 144042556J011948 (TECNO LJ7), Android 16 / API 36 (HP fisik via USB), label: PENERIMA "Budi".
+Server IP: 192.168.100.7:3000.

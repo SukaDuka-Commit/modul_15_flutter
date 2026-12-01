@@ -1,0 +1,22 @@
+﻿[2026-12-01 15:12:43]
+
+D:\flutterprojects\real_time>flutter devices   & adb devices   & adb -s emulator-5554 shell getprop ro.build.version.release   & adb -s emulator-5554 shell getprop ro.build.version.sdk   & adb -s 144042556J011948 shell getprop ro.build.version.release   & adb -s 144042556J011948 shell getprop ro.build.version.sdk 
+Found 5 connected devices:
+  TECNO LJ7 (mobile)           • 144042556J011948 • android-arm64  • Android 16 (API 36)
+  sdk gphone64 x86 64 (mobile) • emulator-5554    • android-x64    • Android 14 (API 34) (emulator)
+  Windows (desktop)            • windows          • windows-x64    • Microsoft Windows [Version 10.0.26300.9974]
+  Chrome (web)                 • chrome           • web-javascript • Google Chrome 158.0.8127.37
+  Edge (web)                   • edge             • web-javascript • Microsoft Edge 158.0.4370.45
+
+Run "flutter emulators" to list and start any available device emulators.
+
+If you expected another device to be detected, please run "flutter doctor" to diagnose potential issues. You may also try increasing the time to wait for connected devices with the "--device-timeout" flag. Visit https://flutter.dev/setup/ for troubleshooting tips.
+List of devices attached
+144042556J011948	device
+emulator-5554	device
+
+14
+34
+16
+36
+
