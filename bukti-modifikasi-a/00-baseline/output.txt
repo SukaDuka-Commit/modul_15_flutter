@@ -1,0 +1,12 @@
+﻿[2026-12-02 14:17:45]
+
+D:\flutterprojects\real_time>cd flutter_realtime_notification   & flutter analyze lib 
+
+┌─────────────────────────────────────────────────────────┐
+│ A new version of Flutter is available!                  │
+│                                                         │
+│ To update to the latest version, run "flutter upgrade". │
+└─────────────────────────────────────────────────────────┘
+Analyzing lib...                                                
+No issues found! (ran in 150.9s)
+

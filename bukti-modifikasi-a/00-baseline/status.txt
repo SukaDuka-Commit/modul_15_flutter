@@ -1,0 +1,1 @@
+BERHASIL - flutter analyze lib = "No issues found!". Struktur sebelum refactor: lib/main.dart (9), lib/my_app.dart (16), lib/pages/announcement_page.dart (193), lib/pages/login_page.dart (86), lib/services/notification_service.dart (50), lib/services/socket_service.dart (136). Detail di bukti-modifikasi-a\00-baseline\baris-sebelum.txt dan struktur-sebelum.txt.
