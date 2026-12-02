@@ -1,0 +1,30 @@
+﻿[2026-12-02 15:53:16]
+
+D:\flutterprojects\real_time>mkdir tools   & cd tools   & npm init -y   & npm install socket.io-client 
+Wrote to D:\flutterprojects\real_time\tools\package.json:
+
+{
+  "name": "tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
+
+
+
+added 9 packages, and audited 10 packages in 11s
+
+3 high severity vulnerabilities
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+
