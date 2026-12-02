@@ -1,0 +1,1 @@
+BERHASIL - Widget HistoryHeader dibuat di lib\features\announcement\widgets\history_header.dart (potong-tempel dari subtree header riwayat di build()). build() AnnouncementPage diperbarui memakai const HistoryHeader(). Import ditambahkan. flutter analyze lib = "No issues found!".

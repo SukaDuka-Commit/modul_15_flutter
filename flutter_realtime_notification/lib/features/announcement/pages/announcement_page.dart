@@ -6,6 +6,7 @@ import 'package:flutter_realtime_notification/features/announcement/widgets/anno
 import 'package:flutter_realtime_notification/features/announcement/widgets/connection_banner.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_form.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/receiver_info.dart';
+import 'package:flutter_realtime_notification/features/announcement/widgets/history_header.dart';
 
 class AnnouncementPage extends StatefulWidget {
   final String userName;
@@ -117,16 +118,7 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
           else
             const ReceiverInfo(),
           const Divider(),
-          const Padding(
-            padding: EdgeInsets.all(8.0),
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: Text(
-                'Riwayat Pengumuman:',
-                style: TextStyle(fontWeight: FontWeight.bold),
-              ),
-            ),
-          ),
+          const HistoryHeader(),
           Expanded(
             child: _announcements.isEmpty
                 ? const Center(child: Text('Belum ada pengumuman.'))
