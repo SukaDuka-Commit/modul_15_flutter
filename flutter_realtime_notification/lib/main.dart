@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'services/notification_service.dart';
-import 'my_app.dart';
+import 'package:flutter_realtime_notification/core/services/notification_service.dart';
+import 'package:flutter_realtime_notification/my_app.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

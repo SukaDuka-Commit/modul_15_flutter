@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_realtime_notification/services/notification_service.dart';
-import 'package:flutter_realtime_notification/services/socket_service.dart';
-import 'login_page.dart';
+import 'package:flutter_realtime_notification/core/services/notification_service.dart';
+import 'package:flutter_realtime_notification/core/services/socket_service.dart';
+import 'package:flutter_realtime_notification/pages/login_page.dart';
 
 class AnnouncementPage extends StatefulWidget {
   final String userName;
