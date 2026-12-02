@@ -3,6 +3,7 @@ import 'package:flutter_realtime_notification/core/models/user_role.dart';
 import 'package:flutter_realtime_notification/core/services/notification_service.dart';
 import 'package:flutter_realtime_notification/core/services/socket_service.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_app_bar_title.dart';
+import 'package:flutter_realtime_notification/features/announcement/widgets/connection_banner.dart';
 
 class AnnouncementPage extends StatefulWidget {
   final String userName;
@@ -104,25 +105,7 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
       ),
       body: Column(
         children: [
-          Container(
-            color: _isConnected ? Colors.green.shade100 : Colors.red.shade100,
-            padding: const EdgeInsets.all(8.0),
-            width: double.infinity,
-            child: Row(
-              children: [
-                Icon(
-                  _isConnected ? Icons.check_circle : Icons.error,
-                  color: _isConnected ? Colors.green : Colors.red,
-                ),
-                const SizedBox(width: 8),
-                Text(
-                  _isConnected
-                      ? 'Terhubung ke server'
-                      : 'Tidak terhubung ke server',
-                ),
-              ],
-            ),
-          ),
+          ConnectionBanner(isConnected: _isConnected),
           if (isSender)
             Padding(
               padding: const EdgeInsets.all(8.0),
