@@ -1,0 +1,1 @@
+BERHASIL - Widget AnnouncementAppBarTitle dibuat di lib\features\announcement\widgets\announcement_app_bar_title.dart (potong-tempel dari subtree judul AppBar di build()). build() AnnouncementPage diperbarui memakainya. Import ditambahkan. flutter analyze lib = "No issues found!".

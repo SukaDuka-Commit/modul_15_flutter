@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_realtime_notification/core/models/user_role.dart';
 import 'package:flutter_realtime_notification/core/services/notification_service.dart';
 import 'package:flutter_realtime_notification/core/services/socket_service.dart';
+import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_app_bar_title.dart';
 
 class AnnouncementPage extends StatefulWidget {
   final String userName;
@@ -96,15 +97,9 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            const Text('Pengumuman Realtime'),
-            Text(
-              'Anda: ${widget.userName} (${isSender ? 'Pengirim' : 'Penerima'})',
-              style: Theme.of(context).textTheme.bodySmall,
-            ),
-          ],
+        title: AnnouncementAppBarTitle(
+          userName: widget.userName,
+          isSender: isSender,
         ),
       ),
       body: Column(
