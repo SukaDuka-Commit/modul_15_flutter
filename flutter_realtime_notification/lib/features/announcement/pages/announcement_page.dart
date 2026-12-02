@@ -7,6 +7,7 @@ import 'package:flutter_realtime_notification/features/announcement/widgets/conn
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_form.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/receiver_info.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/history_header.dart';
+import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_list.dart';
 
 class AnnouncementPage extends StatefulWidget {
   final String userName;
@@ -120,27 +121,7 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
           const Divider(),
           const HistoryHeader(),
           Expanded(
-            child: _announcements.isEmpty
-                ? const Center(child: Text('Belum ada pengumuman.'))
-                : ListView.builder(
-                    itemCount: _announcements.length,
-                    itemBuilder: (context, index) {
-                      final item = _announcements[index];
-                      final senderName = item['senderName'] ?? '';
-                      final message = item['message'] ?? '';
-                      final timestamp = item['timestamp'] ?? '';
-
-                      return ListTile(
-                        leading: const Icon(Icons.notifications),
-                        title: Text(message),
-                        subtitle: Text(
-                          'Dari: $senderName\n$timestamp',
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                        ),
-                      );
-                    },
-                  ),
+            child: AnnouncementList(items: _announcements),
           ),
         ],
       ),
