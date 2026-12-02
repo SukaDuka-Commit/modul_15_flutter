@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_realtime_notification/core/models/user_role.dart';
 import 'package:flutter_realtime_notification/features/announcement/pages/announcement_page.dart';
 import 'package:flutter_realtime_notification/features/auth/widgets/name_field.dart';
+import 'package:flutter_realtime_notification/features/auth/widgets/role_selector.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -53,24 +54,12 @@ class _LoginPageState extends State<LoginPage> {
                 style: TextStyle(fontWeight: FontWeight.bold),
               ),
             ),
-            RadioGroup<UserRole>(
-              groupValue: _role,
+            RoleSelector(
+              value: _role,
               onChanged: (UserRole? value) {
                 if (value == null) return;
                 setState(() => _role = value);
               },
-              child: const Column(
-                children: [
-                  RadioListTile<UserRole>(
-                    title: Text('Sebagai Pengirim (Sender)'),
-                    value: UserRole.sender,
-                  ),
-                  RadioListTile<UserRole>(
-                    title: Text('Sebagai Penerima (Receiver)'),
-                    value: UserRole.receiver,
-                  ),
-                ],
-              ),
             ),
             const SizedBox(height: 16),
             SizedBox(

@@ -1,0 +1,1 @@
+BERHASIL - Widget RoleSelector dibuat di lib\features\auth\widgets\role_selector.dart (potong-tempel dari blok RadioGroup<UserRole> di build() login_page.dart). build() LoginPage diperbarui memakai RoleSelector(value: _role, onChanged: ...); logika setState tetap di LoginPage. Import ditambahkan. flutter analyze lib = "No issues found!".
