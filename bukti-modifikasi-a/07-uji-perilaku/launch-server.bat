@@ -1,0 +1,1 @@
+powershell -NoProfile -Command "Start-Process node -ArgumentList 'server.js' -WorkingDirectory 'D:\flutterprojects\real_time\flutter-realtime-server' -RedirectStandardOutput 'D:\flutterprojects\real_time\bukti-modifikasi-a\07-uji-perilaku\server.log' -RedirectStandardError 'D:\flutterprojects\real_time\bukti-modifikasi-a\07-uji-perilaku\server.err.log' -WindowStyle Hidden"

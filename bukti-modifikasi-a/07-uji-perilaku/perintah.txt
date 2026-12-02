@@ -1,0 +1,1 @@
+﻿adb -s 144042556J011948 install -r flutter_realtime_notification\build\app\outputs\flutter-apk\app-debug.apk & adb -s 144042556J011948 shell am force-stop com.example.flutter_realtime_notification & adb -s 144042556J011948 shell am start -n com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity
