@@ -5,6 +5,7 @@ import 'package:flutter_realtime_notification/core/services/socket_service.dart'
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_app_bar_title.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/connection_banner.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_form.dart';
+import 'package:flutter_realtime_notification/features/announcement/widgets/receiver_info.dart';
 
 class AnnouncementPage extends StatefulWidget {
   final String userName;
@@ -114,13 +115,7 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
               onSend: _sendAnnouncement,
             )
           else
-            const Padding(
-              padding: EdgeInsets.all(8.0),
-              child: Text(
-                'Mode Penerima: Anda akan menerima notifikasi ketika ada pengumuman baru.',
-                style: TextStyle(fontStyle: FontStyle.italic),
-              ),
-            ),
+            const ReceiverInfo(),
           const Divider(),
           const Padding(
             padding: EdgeInsets.all(8.0),

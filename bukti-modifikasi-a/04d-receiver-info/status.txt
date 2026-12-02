@@ -1,0 +1,1 @@
+BERHASIL - Widget ReceiverInfo dibuat di lib\features\announcement\widgets\receiver_info.dart (potong-tempel dari subtree teks mode penerima di build()). build() AnnouncementPage diperbarui memakai const ReceiverInfo() di cabang else. Import ditambahkan. flutter analyze lib = "No issues found!".
