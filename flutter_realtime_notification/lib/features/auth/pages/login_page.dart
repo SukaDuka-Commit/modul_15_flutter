@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_realtime_notification/core/models/user_role.dart';
-import 'package:flutter_realtime_notification/pages/announcement_page.dart';
+import 'package:flutter_realtime_notification/features/announcement/pages/announcement_page.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
