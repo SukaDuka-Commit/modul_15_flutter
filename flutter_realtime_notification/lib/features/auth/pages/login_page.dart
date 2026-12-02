@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_realtime_notification/core/models/user_role.dart';
 import 'package:flutter_realtime_notification/features/announcement/pages/announcement_page.dart';
+import 'package:flutter_realtime_notification/features/auth/widgets/name_field.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -43,13 +44,7 @@ class _LoginPageState extends State<LoginPage> {
         padding: const EdgeInsets.all(16.0),
         child: Column(
           children: [
-            TextField(
-              controller: _nameController,
-              decoration: const InputDecoration(
-                labelText: 'Nama Anda',
-                border: OutlineInputBorder(),
-              ),
-            ),
+            NameField(controller: _nameController),
             const SizedBox(height: 16),
             const Align(
               alignment: Alignment.centerLeft,

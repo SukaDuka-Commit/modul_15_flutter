@@ -1,0 +1,1 @@
+BERHASIL - Widget NameField dibuat di lib\features\auth\widgets\name_field.dart (potong-tempel dari TextField 'Nama Anda' di build() login_page.dart). build() LoginPage diperbarui memakai NameField(controller: _nameController). Import ditambahkan. flutter analyze lib = "No issues found!".
