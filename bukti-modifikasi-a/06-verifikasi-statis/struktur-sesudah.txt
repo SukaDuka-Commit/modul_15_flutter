@@ -1,0 +1,37 @@
+Folder PATH listing
+Volume serial number is 9E6E-7240
+D:\FLUTTERPROJECTS\REAL_TIME\FLUTTER_REALTIME_NOTIFICATION\LIB
+¦   main.dart
+¦   my_app.dart
+¦   
++---core
+¦   +---models
+¦   ¦       user_role.dart
+¦   ¦       
+¦   +---services
+¦           notification_service.dart
+¦           socket_service.dart
+¦           
++---features
+¦   +---announcement
+¦   ¦   +---pages
+¦   ¦   ¦       announcement_page.dart
+¦   ¦   ¦       
+¦   ¦   +---widgets
+¦   ¦           announcement_app_bar_title.dart
+¦   ¦           announcement_form.dart
+¦   ¦           announcement_list.dart
+¦   ¦           announcement_tile.dart
+¦   ¦           connection_banner.dart
+¦   ¦           history_header.dart
+¦   ¦           receiver_info.dart
+¦   ¦           
+¦   +---auth
+¦       +---pages
+¦       ¦       login_page.dart
+¦       ¦       
+¦       +---widgets
+¦               name_field.dart
+¦               role_selector.dart
+¦               
++---services
