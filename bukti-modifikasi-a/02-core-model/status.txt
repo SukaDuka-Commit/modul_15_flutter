@@ -1,0 +1,1 @@
+BERHASIL - lib\core\models\user_role.dart dibuat berisi 'enum UserRole { sender, receiver }' (persis). Enum dihapus dari login_page.dart. Import diperbarui: login_page.dart dan announcement_page.dart impor user_role.dart via package:; import login_page.dart yang tidak terpakai di announcement_page.dart dihapus (akibat pemindahan). flutter analyze lib = "No issues found!".

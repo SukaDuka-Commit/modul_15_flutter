@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'announcement_page.dart';
-
-enum UserRole { sender, receiver }
+import 'package:flutter_realtime_notification/core/models/user_role.dart';
+import 'package:flutter_realtime_notification/pages/announcement_page.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
