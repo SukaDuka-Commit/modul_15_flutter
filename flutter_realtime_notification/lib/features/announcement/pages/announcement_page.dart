@@ -4,6 +4,7 @@ import 'package:flutter_realtime_notification/core/services/notification_service
 import 'package:flutter_realtime_notification/core/services/socket_service.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_app_bar_title.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/connection_banner.dart';
+import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_form.dart';
 
 class AnnouncementPage extends StatefulWidget {
   final String userName;
@@ -107,38 +108,10 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
         children: [
           ConnectionBanner(isConnected: _isConnected),
           if (isSender)
-            Padding(
-              padding: const EdgeInsets.all(8.0),
-              child: Column(
-                children: [
-                  const Align(
-                    alignment: Alignment.centerLeft,
-                    child: Text(
-                      'Kirim Pengumuman:',
-                      style: TextStyle(fontWeight: FontWeight.bold),
-                    ),
-                  ),
-                  const SizedBox(height: 8),
-                  TextField(
-                    controller: _messageController,
-                    decoration: const InputDecoration(
-                      labelText: 'Tulis pengumuman...',
-                      border: OutlineInputBorder(),
-                    ),
-                    minLines: 1,
-                    maxLines: 3,
-                  ),
-                  const SizedBox(height: 8),
-                  SizedBox(
-                    width: double.infinity,
-                    child: ElevatedButton.icon(
-                      onPressed: _isConnected ? _sendAnnouncement : null,
-                      icon: const Icon(Icons.send),
-                      label: const Text('Kirim Pengumuman'),
-                    ),
-                  ),
-                ],
-              ),
+            AnnouncementForm(
+              controller: _messageController,
+              isConnected: _isConnected,
+              onSend: _sendAnnouncement,
             )
           else
             const Padding(
