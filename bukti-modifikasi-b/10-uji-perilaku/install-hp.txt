@@ -1,0 +1,8 @@
+﻿[2026-12-05 12:48:07]
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 uninstall com.example.flutter_realtime_notification   & adb -s 144042556J011948 install -r flutter_realtime_notification\build\app\outputs\flutter-apk\app-debug.apk   & adb -s 144042556J011948 shell pm grant com.example.flutter_realtime_notification android.permission.POST_NOTIFICATIONS   & adb -s 144042556J011948 shell am start -n com.example.flutter_realtime_notification/.MainActivity 
+Success
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.example.flutter_realtime_notification/.MainActivity }
+

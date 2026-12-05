@@ -1,0 +1,616 @@
+--------- beginning of main
+12-05 12:53:29.997  2412 19978 I rms_NormalReclaimer: doReclaim gap: 289548
+12-05 12:53:30.004  2412 19978 I rms_PrunnerPolicy:  kill info -- AppPruner: Reclaimed 0KB while requirement is 289548KB effective:false count:11 costTime:1
+12-05 12:53:30.005  2412 19978 E TraceUtils:  call instant
+12-05 12:53:30.005  2412 19978 I rms_NormalReclaimer:  gap = 289548, targetReclaimSize = 282,8MB, prunerReclaimSize=0,0MB
+12-05 12:53:30.009  2412 19978 I rms_RecentReclaimPolicy: Final candidate bg apps size 8 while expect size 8,isCritical:true
+--------- beginning of system
+12-05 12:53:30.013  1875  5754 E rmsSS_ProcState: killProcess skipped: pid 20259, app is vis
+12-05 12:53:30.013  2412 19978 I rms_ProcessReclaimPolicy: Kill process: com.lemon.lvoverseas, pid: 20259, adj: 935, releaseSize: 46998
+12-05 12:53:30.029  1077  1095 E TcpSocketMonitor: TcpSocketMonitor.poll() error: tcpListener is nullptr
+12-05 12:53:30.030  2412 19978 I rms_ProcessReclaimPolicy: kill info -- processReclaim:  request: 289548 releaseSize: 46998 killTaskCount: 1 exemptCount: 30 effective: false
+12-05 12:53:30.030  2412 19978 I rms_NormalReclaimer: gap = 242550, processReclaimSize=45,9MB, recentReclaimSize=0,0MB
+12-05 12:53:30.091  1477  1477 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:dumpsys notification --noredact'
+12-05 12:53:30.105  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:30.107  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:30.136 16031 16031 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: notification
+12-05 12:53:30.284  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-05 12:53:30.284, policy_scene_name=board-temperature-changed, policy_start_time=1658285560, policy_policy_name=cpu-optimizer, policy_end_time=1658285560}] tid = 37
+12-05 12:53:30.289  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=38.511C, level=38, scene=defaultScene, fgPkg=com.example.flutter_realtime_notification, fgAct=com.example.flutter_realtime_notification.MainActivity, screenOn=true, backlight=14, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1900000,cluster1=2300000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-05 12:53:30.290  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-05 12:53:30.285, policy_scene_name=board-temperature-changed, policy_start_time=1658285560, policy_policy_name=thermal-policy, policy_end_time=1658285565}] tid = 37
+12-05 12:53:30.356  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-05 12:53:30.383  1213  1213 I BufferQueueProducer: [781e063 SurfaceView[com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity](BLAST)#321240](this:0xb400006eb142c920,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=2.02 dur=1484.24 max=502.25 min=484.39
+12-05 12:53:30.388  1213  1213 I BufferQueueProducer: [VDS-scrcpy SINK](this:0xb400006dd1267e90,id:-1,api:1,p:1213,c:1213) queueBuffer: fps=2.03 dur=1475.98 max=499.49 min=479.10
+12-05 12:53:30.391  1092  1121 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:2.030981,dur:1477.12,max:499.67,min:478.07  
+12-05 12:53:30.446  1875  2061 I system_server: Background young concurrent mark compact GC freed 39MB AllocSpace bytes, 376(7484KB) LOS objects, 25% free, 133MB/178MB, paused 2.074ms,14.170ms total 164.067ms
+12-05 12:53:30.450  1875  2062 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-05 12:53:30.497  2332  2340 I WifiHAL : LLS RSP: data=0xb40000728e413040, len=3740
+12-05 12:53:30.497  2332  2340 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-05 12:53:30.497  2332  2340 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-05 12:53:30.497  2332  2340 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-05 12:53:30.504  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-05 12:53:30.505  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-05 12:53:30.505  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-05 12:53:30.535  1213  1213 I BufferQueueProducer: [StatusBar#92](this:0xb400006eb133a850,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=0.17 dur=6054.08 max=6054.08 min=6054.08
+12-05 12:53:31.007  1477  1477 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:dumpsys notification --noredact'
+12-05 12:53:31.043 16034 16034 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: notification
+12-05 12:53:31.066  1875  5852 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-05 12:53:31.105  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:31.105  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:31.398  1213  1213 I BufferQueueProducer: [781e063 SurfaceView[com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity](BLAST)#321240](this:0xb400006eb142c920,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=1.97 dur=1014.70 max=514.27 min=500.43
+12-05 12:53:31.414  1213  1213 I BufferQueueProducer: [VDS-scrcpy SINK](this:0xb400006dd1267e90,id:-1,api:1,p:1213,c:1213) queueBuffer: fps=2.92 dur=1026.01 max=518.07 min=161.22
+12-05 12:53:31.416  1092  1121 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:2.924622,dur:1025.77,max:519.06,min:163.38  
+12-05 12:53:31.596   691   700 E memoryleak_detector: [memoryleak_detector] Writer Thread : rawMap reading lines loop x/y: 1219/1047
+12-05 12:53:31.596   691   700 E memoryleak_detector: [memoryleak_detector] Writer Thread : collect rawMap size:220
+12-05 12:53:31.596   691   700 E memoryleak_detector: [memoryleak_detector] Writer Thread : loop
+12-05 12:53:32.000  2412 19978 I rms_NormalReclaimer: doReclaim gap: 260892
+12-05 12:53:32.009  2412 19978 I rms_PrunnerPolicy:  kill info -- AppPruner: Reclaimed 0KB while requirement is 260892KB effective:false count:11 costTime:6
+12-05 12:53:32.010  2412 19978 E TraceUtils:  call instant
+12-05 12:53:32.010  2412 19978 I rms_NormalReclaimer:  gap = 260892, targetReclaimSize = 254,8MB, prunerReclaimSize=0,0MB
+12-05 12:53:32.016  2412 19978 I rms_RecentReclaimPolicy: Final candidate bg apps size 8 while expect size 8,isCritical:true
+12-05 12:53:32.021  1875  5852 E rmsSS_ProcState: killProcess skipped: pid 20259, app is vis
+12-05 12:53:32.022  2412 19978 I rms_ProcessReclaimPolicy: Kill process: com.lemon.lvoverseas, pid: 20259, adj: 935, releaseSize: 46998
+12-05 12:53:32.046  2412 19978 I rms_ProcessReclaimPolicy: kill info -- processReclaim:  request: 260892 releaseSize: 46998 killTaskCount: 1 exemptCount: 30 effective: false
+12-05 12:53:32.046  2412 19978 I rms_NormalReclaimer: gap = 213894, processReclaimSize=45,9MB, recentReclaimSize=0,0MB
+12-05 12:53:32.106  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:32.106  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:32.152  1875  5852 I UsfSystemServer/appSceneHooker: duplicate service bind status, skip
+12-05 12:53:32.154  1875  5852 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-05 12:53:32.295  2733  3416 I TranVoDataController: isVoDataCloudEnabled : true
+12-05 12:53:32.502  2402  2531 I Usf_Hiber/importantScene: isTrafficActive uid:10169 speed :0
+12-05 12:53:32.503  2402  2531 I Usf_Hiber/appStateMachine: uid:10169 enter FrozenState
+12-05 12:53:32.511  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-05 12:53:32.512  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-05 12:53:32.512  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :380 SSID :"NAWAF"
+12-05 12:53:32.512  2402  2531 I Usf_Hiber/stateManager: freeze uid: 10169 com.transsion.camera costTime=8ms ,last unfreeze 5s ago
+12-05 12:53:32.512  1875  3839 I WifiNetworkQuality: 0.00/0.00
+12-05 12:53:32.512  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-05 12:53:32.512  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 4
+12-05 12:53:32.512  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-40
+12-05 12:53:32.513  2402  2536 I Usf_Hiber/hiber: checkExecutingCmp: transPkg.getUid()=10169
+12-05 12:53:32.514  2402  2536 I Usf_Hiber/hiber: tryProxyWakeLock: transPkg.getUid()=10169
+12-05 12:53:32.515  2402  2532 I Usf_Hiber/hiber: msg for start proxy frozen state
+12-05 12:53:32.516  2402  2532 I Usf_Hiber/hiber: idleUids: uid=10169, pkgName=com.transsion.camera
+12-05 12:53:32.516  2402  2532 I Usf_Hiber/proxyManager: p_service: 10169
+12-05 12:53:32.516  2402  2532 I Usf_Hiber/hiber: proxy alarm (uid=10169, pkgName=com.transsion.camera)
+12-05 12:53:32.516  2402  2532 I Usf_Hiber/proxyManager: p_alarm: uid=10169, pkgName=com.transsion.camera
+12-05 12:53:32.517  2402  2532 I Usf_Hiber/proxyManager: p_sensor: uid=10169, pkgName=com.transsion.camera
+12-05 12:53:32.640  1875  2965 I os.notification: tranImportance = 14,muteTime = 9223372036854775807 ,currentTime = 1796450012640 ,pkg -> com.example.flutter_realtime_notification currentImportance =4 ,appGroup=0
+12-05 12:53:32.642  2719  2837 I TranAuraController: onNotification: pkg=com.example.flutter_realtime_notification, uid=10349, channel=NotificationChannel{mId='realtime_announcement_channel', mName=Realtime Announcement, mDescription=hasDescription , mImportance=4, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibrationPattern=null, mVibrationEffect=null, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=false, mOriginalImp=4, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false, mLastNotificationUpdateTimeMs=0}
+12-05 12:53:32.647  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync SmartNotificationApi#notificationClassification livingTime false
+12-05 12:53:32.649  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync start
+12-05 12:53:32.649  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: previousSize, 0
+12-05 12:53:32.649  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: tryAsyncConnectApiInterface start:
+12-05 12:53:32.649  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync, onConnected AiEngine
+12-05 12:53:32.649  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: dispatchRequestConnecte apiInvokeBuilderList size: 1
+12-05 12:53:32.652  5336 24087 I Kolun_AI.SN_SmartNotificationApi: [16.03.00.018]notificationClassification: pkg com.example.flutter_realtime_notification, ch realtime_announcement_channel, null
+12-05 12:53:32.653  5336  8247 I Kolun_AI.SN_SmartNotificationManager: [16.03.00.018]NC not in en or fr sysLang=id
+12-05 12:53:32.655  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: Found 1 valid callbacks
+12-05 12:53:32.656  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: dispatchRequestConnected executeCallbacks run in main: false callback size:1
+12-05 12:53:32.666  1875  5852 I os.notification: tranImportance = 14,muteTime = 9223372036854775807 ,currentTime = 1796450012666 ,pkg -> com.example.flutter_realtime_notification currentImportance =4 ,appGroup=0
+12-05 12:53:32.667  1875  5852 I os.notification: cloud notification effect controller success
+12-05 12:53:32.667  1875  5852 I os.notification: set NotificationRecord 0|com.example.flutter_realtime_notification|1153682876|null|10349 silent flag
+12-05 12:53:32.668  2719  2837 I TranAuraController: onNotification: pkg=com.example.flutter_realtime_notification, uid=10349, channel=NotificationChannel{mId='realtime_announcement_channel', mName=Realtime Announcement, mDescription=hasDescription , mImportance=4, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibrationPattern=null, mVibrationEffect=null, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=false, mOriginalImp=4, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false, mLastNotificationUpdateTimeMs=0}
+12-05 12:53:32.678  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync SmartNotificationApi#notificationClassification livingTime false
+12-05 12:53:32.679  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync start
+12-05 12:53:32.679  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: previousSize, 0
+12-05 12:53:32.679  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: tryAsyncConnectApiInterface start:
+12-05 12:53:32.679  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync, onConnected AiEngine
+12-05 12:53:32.679  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: dispatchRequestConnecte apiInvokeBuilderList size: 1
+12-05 12:53:32.684  5336 24087 I Kolun_AI.SN_SmartNotificationApi: [16.03.00.018]notificationClassification: pkg com.example.flutter_realtime_notification, ch realtime_announcement_channel, null
+12-05 12:53:32.686  5336  8247 I Kolun_AI.SN_SmartNotificationManager: [16.03.00.018]NC not in en or fr sysLang=id
+12-05 12:53:32.688  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: Found 1 valid callbacks
+12-05 12:53:32.688  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: dispatchRequestConnected executeCallbacks run in main: false callback size:1
+12-05 12:53:32.707  1213  1213 I BufferQueueProducer: [781e063 SurfaceView[com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity](BLAST)#321240](this:0xb400006eb142c920,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=2.29 dur=1309.48 max=501.95 min=309.99
+12-05 12:53:32.711  1875  2965 I os.notification: tranImportance = 14,muteTime = 9223372036854775807 ,currentTime = 1796450012711 ,pkg -> com.example.flutter_realtime_notification currentImportance =4 ,appGroup=0
+12-05 12:53:32.711  1875  2965 I os.notification: cloud notification effect controller success
+12-05 12:53:32.711  1875  2965 I os.notification: set NotificationRecord 0|com.example.flutter_realtime_notification|1153682877|null|10349 silent flag
+12-05 12:53:32.712  2402  2533 I Usf_Hiber/hiber: unfreeze syncBinder (type=1,callerPid=1362,callerUid=1047,targetPid=27415,targetUid=10169), rpcName: SYNC_BINDER, code: -1
+12-05 12:53:32.715  2719  2837 I TranAuraController: onNotification: pkg=com.example.flutter_realtime_notification, uid=10349, channel=NotificationChannel{mId='realtime_announcement_channel', mName=Realtime Announcement, mDescription=hasDescription , mImportance=4, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibrationPattern=null, mVibrationEffect=null, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=false, mOriginalImp=4, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false, mLastNotificationUpdateTimeMs=0}
+12-05 12:53:32.718  1213  1213 I BufferQueueProducer: [VDS-scrcpy SINK](this:0xb400006dd1267e90,id:-1,api:1,p:1213,c:1213) queueBuffer: fps=2.30 dur=1304.35 max=505.69 min=306.98
+12-05 12:53:32.718  2402  2533 I Usf_Hiber/stateManager: unfreeze uid: 10169 com.transsion.camera pids:[27415]  reason:syncBinder   cpninfo:TRANSACTION_-1 costTime=6ms ,last freeze 0s ago
+12-05 12:53:32.718  2402  2531 I Usf_Hiber/appStateMachine: uid=10169, pkg=com.transsion.camera, transition from Frozen to Running, reason=syncBinder
+12-05 12:53:32.719  2402  2531 I Usf_Hiber/appStateMachine: uid:10169 exit FrozenState
+12-05 12:53:32.719  1092  1121 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:2.302532,dur:1302.91,max:505.89,min:306.31  
+12-05 12:53:32.720  2402  2532 I Usf_Hiber/proxyManager: up_service: 10169
+12-05 12:53:32.720  2402  2532 I Usf_Hiber/proxyManager: up_sensor: uid=10169, pkgName=com.transsion.camera
+12-05 12:53:32.721  2402  2536 I Usf_Hiber/hiber: unPorxyWakeLock: uid=10169
+12-05 12:53:32.722  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync SmartNotificationApi#notificationClassification livingTime false
+12-05 12:53:32.723  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync start
+12-05 12:53:32.723  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: previousSize, 0
+12-05 12:53:32.724  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: tryAsyncConnectApiInterface start:
+12-05 12:53:32.724  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: invokeApiAsync, onConnected AiEngine
+12-05 12:53:32.724  5216 16005 W ApiInvoke1.5.156: KolunIPCChannel: dispatchRequestConnecte apiInvokeBuilderList size: 1
+12-05 12:53:32.728  5336 24087 I Kolun_AI.SN_SmartNotificationApi: [16.03.00.018]notificationClassification: pkg com.example.flutter_realtime_notification, ch realtime_announcement_channel, null
+12-05 12:53:32.729  5336  8247 I Kolun_AI.SN_SmartNotificationManager: [16.03.00.018]NC not in en or fr sysLang=id
+12-05 12:53:32.729  1875  5985 I Hiber/proxyWakeLock: remove uid: 10169 wiht all pids from wakelockUidInfo list
+12-05 12:53:32.730  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: Found 1 valid callbacks
+12-05 12:53:32.731  5216 24721 W ApiInvoke1.5.156: KolunIPCChannel: dispatchRequestConnected executeCallbacks run in main: false callback size:1
+12-05 12:53:32.885  1875  2240 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-05 12:53:32.885  1875  2240 I NotifAttentionHelper: buzzBeepBlinkLocked , NotificationRecord key=0|com.example.flutter_realtime_notification|1153682850|null|10349, shouldMuteReason=0x0, canPlaySound=true, canPlayVibration=true, beep=true, buzz=true, hasValidSound=true, hasValidVibrate=true, vibrateOnly=false
+12-05 12:53:32.893  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f010000.
+12-05 12:53:32.893  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f020000.
+12-05 12:53:32.893  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f030000.
+12-05 12:53:32.893  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f040000.
+12-05 12:53:32.893  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f050000.
+12-05 12:53:32.894  1875  2240 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-05 12:53:32.897  2719  3028 I TranLockScreenNotification: onNotificationPosted  isPowerSaveMode =false enable=true
+12-05 12:53:32.902  2402  3772 I Usf_appStateManager: Record progress start time: uid=10349, time=1796450012902
+12-05 12:53:32.902  2402  2501 I Usf_appStateManager: uid: 10349    packageName:com.example.flutter_realtime_notification ,isProgressing:true
+12-05 12:53:32.902  2402  3772 I Usf_appStateManager: Clear progress start time: uid=10349
+12-05 12:53:32.902  2402  2501 I Usf_appStateManager: uid: 10349    packageName:com.example.flutter_realtime_notification ,isProgressing:false
+12-05 12:53:32.903  2719  2837 I TranAuraController: onNotification: pkg=com.example.flutter_realtime_notification, uid=10349, channel=NotificationChannel{mId='realtime_announcement_channel', mName=Realtime Announcement, mDescription=hasDescription , mImportance=4, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=0, mVibrationPattern=null, mVibrationEffect=null, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=false, mOriginalImp=4, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false, mLastNotificationUpdateTimeMs=0}
+12-05 12:53:32.904  1875  2240 I NotifAttentionHelper: buzzBeepBlinkLocked , NotificationRecord key=0|com.example.flutter_realtime_notification|1153682876|null|10349, shouldMuteReason=0x800, canPlaySound=true, canPlayVibration=true, beep=false, buzz=false, hasValidSound=true, hasValidVibrate=true, vibrateOnly=false
+12-05 12:53:32.906  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f010000.
+12-05 12:53:32.906  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f020000.
+12-05 12:53:32.907  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f030000.
+12-05 12:53:32.907  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f040000.
+12-05 12:53:32.907  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f050000.
+12-05 12:53:32.907  1875  2240 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-05 12:53:32.911  2402  3772 I Usf_appStateManager: Record progress start time: uid=10349, time=1796450012911
+12-05 12:53:32.911  2402  2501 I Usf_appStateManager: uid: 10349    packageName:com.example.flutter_realtime_notification ,isProgressing:true
+12-05 12:53:32.911  2719  3028 I TranLockScreenNotification: onNotificationPosted  isPowerSaveMode =false enable=true
+12-05 12:53:32.911  2402  3772 I Usf_appStateManager: Clear progress start time: uid=10349
+12-05 12:53:32.913  2402  2501 I Usf_appStateManager: uid: 10349    packageName:com.example.flutter_realtime_notification ,isProgressing:false
+12-05 12:53:32.919  3985  3985 I id.ext.services: AssetManager2(0xb40000702b94adb8) locale list changing from [] to [in-ID]
+12-05 12:53:32.924  1362  1864 I TranCam/TZService: TranCam/TZService(1864)[shouldProcessTask] mIsLowBattery  pauseDetect   02!
+12-05 12:53:32.924  1362  1864 I TranCam/TZService: TranCam/TZService(1864)[pauseDetect] Detect paused.
+12-05 12:53:32.924  1362  1864 I TranCam/TZService: TranCam/TZService(1864)[shouldProcessTask] <><><> mCapProcCondition mForceStart = 0, mProcDurationValid = 1, mIsLowBattery = 1, mTemp_Mem_PackageNameOk = 0, mTaskQueueEmpty = 0, mUnProcTaskEmpty = 0, mAbortTaskRunning = 0, previewing = 0
+12-05 12:53:32.935  2774 16040 I TranRingtoneManager: getActualDefaultRingtoneUri type:2 before put0 GET_COUNTRY_NULL:0
+12-05 12:53:32.937  1875  2240 I NotifAttentionHelper: buzzBeepBlinkLocked , NotificationRecord key=0|com.example.flutter_realtime_notification|1153682877|null|10349, shouldMuteReason=0x800, canPlaySound=true, canPlayVibration=true, beep=false, buzz=false, hasValidSound=true, hasValidVibrate=true, vibrateOnly=false
+12-05 12:53:32.939  1875  2386 I rmsSS_AudioState: onPlaybackConfigChangedByAppState all configs = [[AudioPlaybackConfiguration piid:172679 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:164177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=48000}, AudioPlaybackConfiguration piid:178439 deviceIds:[3] type:android.media.MediaPlayer u/pid:1000/1875 state:stopped attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:169961 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179271 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170561 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179815 deviceIds:[22330] type:android.media.AudioTrack u/pid:10345/15969 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0xA00 tags= bundle=null sessionId:171097 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}, AudioPlaybackConfiguration piid:71 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179759 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:171049 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:79 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179287 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170577 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179831 deviceIds:[] type:android.media.MediaPlayer u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:55 deviceIds:[] type:android.media.SoundPool u/pid:1000/1875 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:87 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:1879 deviceIds:[] type:android.media.SoundPool u/pid:10137/2388 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179231 deviceIds:[] type:android.media.SoundPool u/pid:10169/27415 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION 
+12-05 12:53:32.940  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f010000.
+12-05 12:53:32.940  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f020000.
+12-05 12:53:32.940  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f030000.
+12-05 12:53:32.940  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f040000.
+12-05 12:53:32.940  1875  2240 E system_server: No package ID 7f found for resource ID 0x7f050000.
+12-05 12:53:32.941  1875  2240 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-05 12:53:32.943  2402  3772 I Usf_appStateManager: Record progress start time: uid=10349, time=1796450012943
+12-05 12:53:32.943  2402  3772 I Usf_appStateManager: Clear progress start time: uid=10349
+12-05 12:53:32.943  2402  2501 I Usf_appStateManager: uid: 10349    packageName:com.example.flutter_realtime_notification ,isProgressing:true
+12-05 12:53:32.943  2402  2501 I Usf_appStateManager: uid: 10349    packageName:com.example.flutter_realtime_notification ,isProgressing:false
+12-05 12:53:32.943  2719  3028 I TranLockScreenNotification: onNotificationPosted  isPowerSaveMode =false enable=true
+12-05 12:53:32.960  5252 11363 W SQLiteQueryBuilder: Allowing abusive custom column: null as oem_metadata
+12-05 12:53:32.973  5252 11363 W SQLiteQueryBuilder: Allowing abusive custom column: null as oem_metadata
+12-05 12:53:32.994  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:32.997  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.001  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.004  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.018   537   537 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-05 12:53:33.019  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.019  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.031  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.031  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.047  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.048  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.065  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.066  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.081  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.082  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.097  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.103  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.104  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.106  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:33.106  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:33.108  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.110  1875  2240 I NotifAttentionHelper: buzzBeepBlinkLocked , NotificationRecord key=0|com.example.flutter_realtime_notification|0|0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection|10349|0|com.example.flutter_realtime_notification|g:Aggregate_AlertingSection, shouldMuteReason=0x400, canPlaySound=true, canPlayVibration=true, beep=false, buzz=false, hasValidSound=true, hasValidVibrate=true, vibrateOnly=false
+12-05 12:53:33.112  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.113  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.121  2719  3028 I TranLockScreenNotification: onNotificationPosted  isPowerSaveMode =false enable=true
+12-05 12:53:33.123  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.143  2774  2774 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-05 12:53:33.144  2774  2774 I SysUI(260902)_StatusBarWindowController: setForceStatusBarVisible: true
+12-05 12:53:33.144  1875  2965 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-05 12:53:33.151  1875  2965 W ProcessStats: Tracking association SourceState{63c8157 com.android.systemui/10138 BFgs #1767143} whose proc state 4 is better than process ProcessState{e8714cd com.transsion.launcher3/10137 pkg=com.transsion.launcher3} proc state 5 (8 skipped)
+12-05 12:53:33.151  1875  2965 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-05 12:53:33.155  1875  5852 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-05 12:53:33.161  1077 26345 I netd    : tetherGetStats() -> {[TetherStatsParcel{iface: ccmni2, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}, TetherStatsParcel{iface: ccmni3, rxBytes: 3563519, rxPackets: 6311, txBytes: 1382701, txPackets: 5950, ifIndex: 0}, TetherStatsParcel{iface: wlan0, rxBytes: 0, rxPackets: 0, txBytes: 0, txPackets: 0, ifIndex: 0}]} <3.34ms>
+12-05 12:53:33.201  1875  2965 I MediaFocusControl: requestAudioFocus() from uid/pid 10138/2774 AA=USAGE_NOTIFICATION/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@1feef70 callingPack=com.android.systemui req=3 flags=0x0 sdk=36
+12-05 12:53:33.204  1875  2965 I AS.FadeOutManager: unfadeOutUid() uid:10138
+12-05 12:53:33.209  1875  5852 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-05 12:53:33.210  2774  3248 W Looper  : Slow delivery took 99130ms SysUiBg app=com.android.systemui main=false h=android.os.Handler c=com.android.systemui.statusbar.notification.NotificationSeen$$ExternalSyntheticLambda0@9133f6f m=0
+12-05 12:53:33.220  2774  3373 I Dy(260902)_IslandPluginService: onStateChange isFullscreen=false,userId=0,isExpanded=false, barState=0,isHeadsUpPinned=true,isScreenON=true,currentVisibleProcess=[com.example.flutter_realtime_notification]
+12-05 12:53:33.221  2774  3373 I Dy(260902)_StatusDataDispatcher: processList:[com.example.flutter_realtime_notification], newList=[com.example.flutter_realtime_notification]
+12-05 12:53:33.221  2774  3373 I Dy(260902)_ActiveInfosProcessor: isHeadsUpPinnedFlow -> isHeadsUpPinned=true
+12-05 12:53:33.224  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.226  2774  3248 W Looper  : Drained
+12-05 12:53:33.227  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.243  2774  2774 I mtkpower_client: perf_lock_acq, hdl:861915, dur:1000, num:12, pid:2774, tid:2774
+12-05 12:53:33.239  1139  1139 W vendor.mediatek: type=1400 audit(0.0:13972023): avc:  denied  { getattr } for  path="/proc/2774" dev="proc" ino=117956345 scontext=u:r:mtk_hal_power:s0 tcontext=u:r:platform_app:s0:c512,c768 tclass=dir permissive=0
+12-05 12:53:33.239  1139  1139 W vendor.mediatek: type=1400 audit(0.0:13972024): avc:  denied  { search } for  name="2774" dev="proc" ino=117956345 scontext=u:r:mtk_hal_power:s0 tcontext=u:r:platform_app:s0:c512,c768 tclass=dir permissive=0
+12-05 12:53:33.243  1139  1165 E libPowerHal: Could not open '/proc/2774/comm'
+12-05 12:53:33.244  2774  2774 I mtkpower_client: ret_hdl:861940
+12-05 12:53:33.244  1139  1232 I libPowerHal: [perfLockAcq] idx:0 hdl:861940 hint:-1 pid:2774 tid:2774 duration:1000 lock_user: => ret_hdl:861940
+12-05 12:53:33.245  1139  1232 I libPowerHal: [setClusterFreq]  set cpufreq[0] min:2000000 max:-1 cpufreq[1] min:2500000 max:-1 
+12-05 12:53:33.245  1139  1232 I libPowerHal: [setGPUFreq]  user set gpu freq min:0, max:-1
+12-05 12:53:33.245  1139  1232 I libPowerHal: : set gpu opp level: 0
+12-05 12:53:33.245  1139  1232 I libPowerHal: : set gpu opp level max: 0
+12-05 12:53:33.245  1139  1232 I libPowerHal: [setGPUFreq] Soft min/max = (0, 0); Hard min/max = (35, 0)
+12-05 12:53:33.245  1139  1232 I libPowerHal: [setGPUFreq] final min/max = (0, 0)
+12-05 12:53:33.245  1139  1232 I libPowerHal: : set gpu opp level: 0
+12-05 12:53:33.245  1139  1232 I libPowerHal: : set gpu opp level max: 0
+12-05 12:53:33.246  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 0, maxToSet value: 1900000
+12-05 12:53:33.246  1139  1232 I libPowerHal: [tran_thermal_engine] cluster2 = 0, freqToSet value: 1900000
+12-05 12:53:33.246  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 1, maxToSet value: 2300000
+12-05 12:53:33.246  1139  1232 I libPowerHal: [tran_thermal_engine] cluster2 = 1, freqToSet value: 2300000
+12-05 12:53:33.246  1139  1232 I libPowerHal: [thermal ux] update cluster1 to freqToSet:2500000 maxToSet:2500000
+12-05 12:53:33.246  2774  2774 I SysUI(260902)_TrNotificationShadeWindowView: onWindowVisibilityChanged  visibility 0
+12-05 12:53:33.246  1139  1232 I libPowerHal: [setClusterFreq]  set cpu_ctrl cpufreq: 1900000 1900000 2500000 -1 
+12-05 12:53:33.246  1139  1232 I libPowerHal: [setClusterHardFreq] : hard userlimit set cpu freq: -1 -1 -1 -1
+12-05 12:53:33.246  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 0, maxToSet value: 1900000
+12-05 12:53:33.246  1139  1232 I libPowerHal: [tran_thermal_engine] cluster2 = 0, freqToSet value: 1900000
+12-05 12:53:33.246  2774  2774 I TrQSCustomizer: onWindowVisibilityChanged: 0
+12-05 12:53:33.246  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 1, maxToSet value: 2300000
+12-05 12:53:33.246  1139  1232 I libPowerHal: [tran_thermal_engine] cluster2 = 1, freqToSet value: 2300000
+12-05 12:53:33.247  1139  1232 I libPowerHal: [thermal ux] update cluster1 to freqToSet:2500000 maxToSet:2500000
+12-05 12:53:33.247  1139  1232 I libPowerHal: [setClusterFreq]  set cpu_ctrl cpufreq: 1900000 1900000 2500000 -1 
+12-05 12:53:33.253  1875  5754 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-05 12:53:33.259  2774  1790 I MobileIconViewModel: isVsim: false subscriptionId:3
+12-05 12:53:33.262  1875  2965 I WindowManager: Relayout Window{3dac8dc u0 NotificationShade}: oldVis=4 newVis=0 focusMayChange = true requestedWidth = 1080 requestedHeight = 2460 outFrames = ClientWindowFrames{frame=[0,0][1080,2460] display=[0,0][1080,2460] parentFrame=[0,0][0,0]} outSurfaceControl = Surface(name=NotificationShade)/@0xda04c90
+12-05 12:53:33.272  1875  2965 I WindowManager: System monitor finishDrawingWindow w: Window{3dac8dc u0 NotificationShade}; mDrawState = DRAW_PENDING
+12-05 12:53:33.273  2774  2774 I SysUI(260902)_KWController: isKeyguardWallpaperMszEnable isMagazineServiceSwipeEnabled is false
+12-05 12:53:33.273  2774  2774 I MobileIconNewInteractor: isThreeMobileVSim: false
+12-05 12:53:33.273  2774  2774 I MobileIconNewInteractor: hasVSim: false
+12-05 12:53:33.273  2774  2774 I MobileIconViewModelNew: new mobile icon roaming: false
+12-05 12:53:33.273  2774  2774 I MobileIconNewInteractor: hasVSim: false
+12-05 12:53:33.273  2774  2774 I MobileIconViewModelNew: hasVSim: false
+12-05 12:53:33.273  2774  2774 I MobileIconNewInteractor: isThreeMobileVSim: false
+12-05 12:53:33.273  2774  2774 I MobileIconNewInteractor: isThreeMobileVSim: false
+12-05 12:53:33.279  2774  2774 I MobileIconNewInteractor: hasVSim: false
+12-05 12:53:33.279  2774  2774 I MobileIconViewModelNew: new mobile icon roaming: false
+12-05 12:53:33.279  2774  2774 I MobileIconNewInteractor: hasVSim: false
+12-05 12:53:33.279  2774  2774 I MobileIconViewModelNew: hasVSim: false
+12-05 12:53:33.279  2774  2774 I MobileIconNewInteractor: isThreeMobileVSim: false
+12-05 12:53:33.281  1875  2087 I WindowManager:   isAnimating=false  okToAnimate=true  win=Window{3dac8dc u0 NotificationShade}
+12-05 12:53:33.285  1875  2087 I WindowManager: real show surface NotificationShade sc: Surface(name=NotificationShade)/@0xf65a1bc win : Window{3dac8dc u0 NotificationShade}
+12-05 12:53:33.291  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-05 12:53:33.291, policy_scene_name=board-temperature-changed, policy_start_time=1658288567, policy_policy_name=cpu-optimizer, policy_end_time=1658288567}] tid = 37
+12-05 12:53:33.293  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=38.535C, level=38, scene=defaultScene, fgPkg=com.example.flutter_realtime_notification, fgAct=com.example.flutter_realtime_notification.MainActivity, screenOn=true, backlight=14, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1900000,cluster1=2300000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-05 12:53:33.293  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-05 12:53:33.291, policy_scene_name=board-temperature-changed, policy_start_time=1658288567, policy_policy_name=thermal-policy, policy_end_time=1658288569}] tid = 37
+12-05 12:53:33.294  1213  1213 I BufferQueueProducer: [StatusBar#92](this:0xb400006eb133a850,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=0.36 dur=2759.16 max=2759.16 min=2759.16
+12-05 12:53:33.296  1875  2087 I ImeTracker: system_server:a6a6dfc7: onRequestShow at ORIGIN_SERVER reason CONTROLS_CHANGED fromUser false
+12-05 12:53:33.298  1213  5200 I SurfaceFlinger: onHandleDestroyed: layerId=321237, name=Surface(name=e13c49d StatusBar)/@0x1a829ec - animation-leash of insets_animation#321237
+12-05 12:53:33.298 11298 11298 I ImeTracker: system_server:a6a6dfc7: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-05 12:53:33.327  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.328  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.359  1320  1338 E thermal_core: node_read:"Failed to open /sys/kernel/thermal/abnormal_temp: No such file or directory\n"
+12-05 12:53:33.362  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-05 12:53:33.380  1875 16037 I VibratorManager: [SystemVibratorManager vibrate] going to service.vibrate for pkg: android
+12-05 12:53:33.384  1875 16037 I VibratorManager: vibrate for android, debugCall=android.os.SystemVibrator.vibrate:239 com.android.server.notification.VibratorHelper.vibrate:160 com.android.server.notification.NotificationAttentionHelper.vibrate:915 com.android.server.notification.NotificationAttentionHelper.lambda$playVibration$2:882 com.android.server.notification.NotificationAttentionHelper.$r8$lambda$5Nu20XY6rJFYF_iVI639OcBJ3oY:0 com.android.server.notification.NotificationAttentionHelper$$ExternalSyntheticLambda1.run:0 java.lang.Thread.run:1571 <bottom of call stack> <bottom of call stack> <bottom of call stack> 
+12-05 12:53:33.385  1177  1177 I Vibrator: Vibrator on for timeoutMs: 350
+12-05 12:53:33.406  2774  2802 I ndroid.systemui: CollectorTransition concurrent mark compact GC freed 13MB AllocSpace bytes, 33(656KB) LOS objects, 50% free, 37MB/75MB, paused 1.097ms,12.391ms total 197.758ms
+12-05 12:53:33.413  2774  2804 W System  : A resource failed to call release. 
+12-05 12:53:33.415  2774  2804 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-05 12:53:33.421  2774  2804 W System  : A resource failed to call release. 
+12-05 12:53:33.421  2774  2804 W System  : A resource failed to call release. 
+12-05 12:53:33.421  2774  2804 W System  : A resource failed to call release. 
+12-05 12:53:33.450  2774  2774 I StackViewState: isTranHighOngoing: false
+12-05 12:53:33.469  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.469  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.475  2774  2774 I mtkpower_client: perf_lock_rel, hdl:861940, pid: 2774, tid:2774
+12-05 12:53:33.477  1139  1232 I libPowerHal: [perfLockRel] hdl:861940, idx:0
+12-05 12:53:33.477  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 0, maxToSet value: 1900000
+12-05 12:53:33.478  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 1, maxToSet value: 2300000
+12-05 12:53:33.478  1139  1232 I libPowerHal: [setClusterFreq]  set cpu_ctrl cpufreq: -1 1900000 -1 2300000 
+12-05 12:53:33.479  1139  1232 I libPowerHal: [setClusterHardFreq] : hard userlimit set cpu freq: -1 -1 -1 -1
+12-05 12:53:33.479  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 0, maxToSet value: 1900000
+12-05 12:53:33.479  1139  1232 I libPowerHal: [tran_thermal_engine] cluster1 = 1, maxToSet value: 2300000
+12-05 12:53:33.479  1139  1232 I libPowerHal: [setClusterFreq]  set cpu_ctrl cpufreq: -1 1900000 -1 2300000 
+12-05 12:53:33.479  1139  1232 I libPowerHal: [unsetGPUFreq] current min:0, max:0; scn_gpu_min:0, scn_gpu_max:-1; scn_gpu_min(HL):-1, scn_gpu_max(HL):-1
+12-05 12:53:33.479  1139  1232 I libPowerHal: : set gpu opp level: 35
+12-05 12:53:33.479  1139  1232 I libPowerHal: : set gpu opp level max: 0
+12-05 12:53:33.480  1139  1232 I libPowerHal: [setGPUFreq] Soft min/max = (35, 0); Hard min/max = (35, 0)
+12-05 12:53:33.480  1139  1232 I libPowerHal: [setGPUFreq] final min/max = (35, 0)
+12-05 12:53:33.481  1139  1232 I libPowerHal: : set gpu opp level: 35
+12-05 12:53:33.481  1139  1232 I libPowerHal: : set gpu opp level max: 0
+12-05 12:53:33.501  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.501  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.513  2402  2534 I Usf_Hiber/nativeServiceClient: check sync_binder uid=10169
+12-05 12:53:33.518  2332  2340 I WifiHAL : LLS RSP: data=0xb40000728e413040, len=3740
+12-05 12:53:33.518  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.518  2332  2340 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-05 12:53:33.518  2332  2340 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-05 12:53:33.518  2332  2340 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-05 12:53:33.528  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.532  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-05 12:53:33.532  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-05 12:53:33.532  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-05 12:53:33.542  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.548  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.550  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.552  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.564  2774  2774 I SysUI(260902)_KWController: isKeyguardWallpaperMszEnable isMagazineServiceSwipeEnabled is false
+12-05 12:53:33.566  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.568  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.574  2774  2774 I SysUI(260902)_KWController: isKeyguardWallpaperMszEnable isMagazineServiceSwipeEnabled is false
+12-05 12:53:33.605  1875  3832 I WifiStatistics:WifiNetworkCheck: Ping result: {success=true, time=10ms}
+12-05 12:53:33.692  2774  2774 I SysUI(260902)_SysUIModeController: canFilterCall: modeStates is null
+12-05 12:53:33.708  2719  2837 I TranAuraController: onAudioPlayerChanged: uid=10138, pid=2774, playId=179831, playState=2, aPConfString=AudioPlaybackConfiguration piid:179831 deviceIds:[] type:android.media.MediaPlayer u/pid:10138/2774 state:started attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}
+12-05 12:53:33.711  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.714  1875  2386 I rmsSS_AudioState: onPlaybackConfigChangedByAppState all configs = [[AudioPlaybackConfiguration piid:172679 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:164177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=48000}, AudioPlaybackConfiguration piid:178439 deviceIds:[3] type:android.media.MediaPlayer u/pid:1000/1875 state:stopped attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:169961 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179271 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170561 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179815 deviceIds:[22330] type:android.media.AudioTrack u/pid:10345/15969 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0xA00 tags= bundle=null sessionId:171097 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}, AudioPlaybackConfiguration piid:71 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179759 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:171049 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:79 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179287 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170577 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179831 deviceIds:[] type:android.media.MediaPlayer u/pid:10138/2774 state:started attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:55 deviceIds:[] type:android.media.SoundPool u/pid:1000/1875 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:87 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:1879 deviceIds:[] type:android.media.SoundPool u/pid:10137/2388 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179231 deviceIds:[] type:android.media.SoundPool u/pid:10169/27415 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATI
+12-05 12:53:33.715  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.718  1356 16042 I GenericSource: start
+12-05 12:53:33.728  2774  2774 I SysUI(260902)_KWController: isKeyguardWallpaperMszEnable isMagazineServiceSwipeEnabled is false
+12-05 12:53:33.735  1356 16048 I MediaCodec: CreateByType: mime audio/vorbis, encoder 0 pid 2774
+12-05 12:53:33.735  1356 16048 I MediaCodecList: processName: /system/bin/mediaserver , mime: audio/vorbis
+12-05 12:53:33.736  1213  1213 I BufferQueueProducer: [VDS-scrcpy SINK](this:0xb400006dd1267e90,id:-1,api:1,p:1213,c:1213) queueBuffer: fps=21.60 dur=1018.33 max=381.40 min=13.97
+12-05 12:53:33.737  1177  1177 I Vibrator: Vibrator off
+12-05 12:53:33.737  1092  1121 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:21.613201,dur:1017.90,max:380.87,min:13.82  
+12-05 12:53:33.743  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 1
+12-05 12:53:33.744  1356 16049 I CCodec  : allocate(c2.android.vorbis.decoder)
+12-05 12:53:33.746  1356 16049 I CCodec  : setting up 'default' as default (vendor) store
+12-05 12:53:33.759  1412  2070 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-05 12:53:33.762  1356 16049 I CCodec  : Created component [c2.android.vorbis.decoder] for [c2.android.vorbis.decoder]
+12-05 12:53:33.773  1356 16049 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+12-05 12:53:33.773  1356 16049 I CCodecConfig: c2 config diff is Dict {
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   c2::u32 input.delay.value = 0
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   string output.media-type.value = "audio/raw"
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-05 12:53:33.773  1356 16049 I CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-05 12:53:33.773  1356 16049 I CCodecConfig: }
+12-05 12:53:33.773  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 2
+12-05 12:53:33.776  1356 16048 I MediaCodec: MediaCodec::init,name:c2.android.vorbis.decoder
+12-05 12:53:33.784  1356 16048 W ServiceManagerCppClient: Failed to get isDeclared for media_quality: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+12-05 12:53:33.784  1356 16048 E MediaCodec: Media Quality Service not found.
+12-05 12:53:33.785  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 3
+12-05 12:53:33.785  1356 16049 I CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-05 12:53:33.785  1356 16049 I CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 239920
+12-05 12:53:33.785  1356 16049 I CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+12-05 12:53:33.787  1356 16049 W Codec2Client: query -- param skipped: index = 1107298332.
+12-05 12:53:33.787  1356 16049 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+12-05 12:53:33.787  1356 16049 E mediaserver: Failed to query component interface for required system resources: 6
+12-05 12:53:33.787  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 4
+12-05 12:53:33.789  1356 16048 E NuPlayerDecoder: cannto get UX server
+12-05 12:53:33.790  1356 16049 I MediaCodec: MediaCodec will operate in async mode
+12-05 12:53:33.790  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 5
+12-05 12:53:33.790  1356 16049 W Codec2Client: query -- param skipped: index = 1342179345.
+12-05 12:53:33.791  1356 16049 W Codec2Client: query -- param skipped: index = 2415921170.
+12-05 12:53:33.792  1356 16049 I CCodecBufferChannel: [c2.android.vorbis.decoder#3] Created input block pool with allocatorID 16 => poolID 6251 - OK (0)
+12-05 12:53:33.794  1356 16049 I CCodecBufferChannel: [c2.android.vorbis.decoder#3] Created output block pool with allocatorID 16 => poolID 21304 - OK
+12-05 12:53:33.794  1356 16049 I CCodecBufferChannel: [0xb400007a7542f3f0] [c2.android.vorbis.decoder#3] start: output->outputDelay 0, output->numSlots 4
+12-05 12:53:33.794  1412 20277 E Codec2-ComponentInterface: We have a failed config
+12-05 12:53:33.799  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 6
+12-05 12:53:33.800  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.800  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.807  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.815  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.827  2774  3436 W Paint   : The elegant text height cannot be turned off.
+12-05 12:53:33.834  2774  2774 I SysUI(260902)_OverviewSysUiProxyService:  isEnabled mIsEnabled false mIsFoldExpanded true
+12-05 12:53:33.837  1356 16047 I AudioTrack: INSP: type=audio,case=1,set=0xb400007a7543dbb0,stream_type=5,sample_rate=44100,format=0x1,channel_mask=0x1,frame_count=22560,flags=0x0,notification_frames=0,session_id=171113,transfer_type=0,uid=10138,pid=2774,packageName=com.android.systemui
+12-05 12:53:33.838  1356 16047 I AudioTrack: INSP: type=audio,case=1,attributes=1,content_type=0,usage=5,source=-1,flags=0x800
+12-05 12:53:33.839  2774  2774 W NotifRow: cancelAppearDrawing childKey: 0|com.example.flutter_realtime_notification|1153682877|null|10349 wasDrawing:false
+12-05 12:53:33.841  2774  2774 W NotifRow: cancelAppearDrawing childKey: 0|com.example.flutter_realtime_notification|1153682876|null|10349 wasDrawing:false
+12-05 12:53:33.842  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.842  2774  2774 I TranNotificationExpandButton: Call setExpandedVisibility
+12-05 12:53:33.850  2774  2774 I SysUI(260902)_KWController: isKeyguardWallpaperMszEnable isMagazineServiceSwipeEnabled is false
+12-05 12:53:33.882  1213  1213 I BufferQueueProducer: [781e063 SurfaceView[com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity](BLAST)#321240](this:0xb400006eb142c920,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=2.55 dur=1174.28 max=510.22 min=165.77
+12-05 12:53:33.901  1198 13269 I AF::PthrPatchRecord: creating track with enforcement level 0
+12-05 12:53:33.925  1198 13269 W libc    : Access denied finding property "persist.vendor.tran_zero_sound_detect.support"
+12-05 12:53:33.919  1198  1198 W binder:1198_F: type=1400 audit(0.0:13972025): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=607 scontext=u:r:audioserver:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-05 12:53:33.936  1198 13269 I AF::Track: Track, track(0xb400007a4d211010): mFastIndex -1, mStreamType 5, mId 22119, mFrameCount 22560, mSampleRate 44100, mFormat 1, mChannelCount 1, mTrackCount 22064, thread 0xb400007b89ddeff0, sessionId 171113, AudioOut_D, primary-2
+12-05 12:53:33.947  1356 16047 I AudioTrack: createTrack_l(22338): 0xb400007a7543dbb0, mCblk = 0x7cbb63b000, mLatency = 553, mAfLatency = 42, frameCount = 22560, mSampleRate = 44100, mFlags = 0, mReqFrameCount = 22560, mNotificationFramesAct = 7520
+12-05 12:53:33.949  1356 16047 I AudioTrack: setVolume(22338): 0xb400007a7543dbb0, left = 1.000000, right = 1.000000
+12-05 12:53:33.952  1356 16047 I AudioTrack: setVolume(22338): 0xb400007a7543dbb0, left = 1.000000, right = 1.000000
+12-05 12:53:33.953  1356 16047 I AudioTrack: start(22338): 0xb400007a7543dbb0, prior state:STATE_STOPPED, packageName: com.android.systemui
+12-05 12:53:33.985  1177  1177 I Vibrator: Vibrator on for timeoutMs: 350
+12-05 12:53:34.004  2412 19978 I rms_NormalReclaimer: doReclaim gap: 323160
+12-05 12:53:34.008  2412 19978 I rms_PrunnerPolicy:  kill info -- AppPruner: Reclaimed 0KB while requirement is 323160KB effective:false count:11 costTime:1
+12-05 12:53:34.008  2412 19978 E TraceUtils:  call instant
+12-05 12:53:34.009  2412 19978 I rms_NormalReclaimer:  gap = 323160, targetReclaimSize = 315,6MB, prunerReclaimSize=0,0MB
+12-05 12:53:34.012  1198 13269 E TranFlinger: setPareters is is 0
+12-05 12:53:34.066  1086  1086 I EffectsFactory: EffectCreate() UUID: 1F0091E3-6AD8-40FE-9B09-5948F9A26E7E
+12-05 12:53:34.066  1086  1086 I EffectsFactory: EffectCreate() create_effect
+12-05 12:53:34.069  1086  1086 I DlbVolumeListener: create() Created effect Notification Listener
+12-05 12:53:34.069  1086  1086 I DlbVolumeListener: effectGetDescriptor() Returning descriptor for Notification Listener
+12-05 12:53:34.073  1086  1086 I DlbVolumeListener: effectGetDescriptor() Returning descriptor for Notification Listener
+12-05 12:53:34.074  1086  1086 I EffectsFactory: Effect_Command(): self = 0xb400006fb5782840, cmdCode = 0
+12-05 12:53:34.075  1086  1086 I EffectsFactory: Effect_Command(): self = 0xb400006fb5782840, cmdCode = 20
+12-05 12:53:34.085  1086  1086 I EffectsFactory: Effect_Command(): self = 0xb400006fb5782840, cmdCode = 1
+12-05 12:53:34.086  1086  1086 I EffectsFactory: Effect_Command(): self = 0xb400006fb5782840, cmdCode = 1
+12-05 12:53:34.087  1086  1086 I EffectsFactory: Effect_Command(): self = 0xb400006fb5782840, cmdCode = 9
+12-05 12:53:34.087  2412 19978 I rms_RecentReclaimPolicy: Final candidate bg apps size 8 while expect size 8,isCritical:true
+12-05 12:53:34.101  1875  5754 E rmsSS_ProcState: killProcess skipped: pid 20259, app is vis
+12-05 12:53:34.101  2412 19978 I rms_ProcessReclaimPolicy: Kill process: com.lemon.lvoverseas, pid: 20259, adj: 935, releaseSize: 47002
+12-05 12:53:34.105  2402  2501 I Usf_appStateManager: handleUpdateAudioFocusState uid: 10138    packageName: add
+12-05 12:53:34.107  1118  1223 I libPerfCtl: xgfGetFPS pid:1213 fps:-1
+12-05 12:53:34.107  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:34.107  2402  2501 I Usf_appStateManager: handleUpdateAudioFocusState uid: 10138    packageName: add
+12-05 12:53:34.107  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:34.120  1327  2030 E uas-service: ioclt error: fd=4 cmd=1075336211 ux_data->pid=16047 ux_data->ux_tags=0x100480
+12-05 12:53:34.120  1198 13269 E TranFlinger_Threads: add UX fail
+12-05 12:53:34.121  1875  5852 E AppOps  : attributionTag  not declared in manifest of com.android.systemui
+12-05 12:53:34.122  1875  5754 E AppOps  : attributionTag  not declared in manifest of com.android.systemui
+12-05 12:53:34.130  1875  2386 I rmsSS_AudioState: onPlaybackConfigChangedByAppState all configs = [[AudioPlaybackConfiguration piid:172679 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:164177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=48000}, AudioPlaybackConfiguration piid:178439 deviceIds:[3] type:android.media.MediaPlayer u/pid:1000/1875 state:stopped attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:169961 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179271 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170561 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179815 deviceIds:[22330] type:android.media.AudioTrack u/pid:10345/15969 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0xA00 tags= bundle=null sessionId:171097 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}, AudioPlaybackConfiguration piid:71 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179759 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:171049 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:79 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179287 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170577 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179831 deviceIds:[] type:android.media.MediaPlayer u/pid:10138/2774 state:started attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=44100}, AudioPlaybackConfiguration piid:55 deviceIds:[] type:android.media.SoundPool u/pid:1000/1875 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:87 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:1879 deviceIds:[] type:android.media.SoundPool u/pid:10137/2388 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179231 deviceIds:[] type:android.media.SoundPool u/pid:10169/27415 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFI
+12-05 12:53:34.134  1086  1086 I EffectsFactory: Effect_Command(): self = 0xb400006fb5782840, cmdCode = 3
+12-05 12:53:34.143  2412 19978 I rms_ProcessReclaimPolicy: kill info -- processReclaim:  request: 323160 releaseSize: 47002 killTaskCount: 1 exemptCount: 30 effective: false
+12-05 12:53:34.143  2719  2837 I TranAuraController: onAudioPlayerChanged: uid=10138, pid=2774, playId=179831, playState=2, aPConfString=AudioPlaybackConfiguration piid:179831 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:started attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=44100}
+12-05 12:53:34.143  2412 19978 I rms_NormalReclaimer: gap = 276158, processReclaimSize=45,9MB, recentReclaimSize=0,0MB
+12-05 12:53:34.145  1875  2386 I rmsSS_AudioState: onPlaybackConfigChangedByAppState all configs = [[AudioPlaybackConfiguration piid:172679 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:164177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=48000}, AudioPlaybackConfiguration piid:178439 deviceIds:[3] type:android.media.MediaPlayer u/pid:1000/1875 state:stopped attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:169961 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179271 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170561 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179815 deviceIds:[22330] type:android.media.AudioTrack u/pid:10345/15969 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0xA00 tags= bundle=null sessionId:171097 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}, AudioPlaybackConfiguration piid:71 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179759 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:171049 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:79 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179287 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170577 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179831 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:started attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=44100}, AudioPlaybackConfiguration piid:55 deviceIds:[] type:android.media.SoundPool u/pid:1000/1875 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:87 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:1879 deviceIds:[] type:android.media.SoundPool u/pid:10137/2388 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179231 deviceIds:[] type:android.media.SoundPool u/pid:10169/27415 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIF
+12-05 12:53:34.257  1086  4948 I [Awinic]: aw_skt_arsi_query_param_buf_size_by_custom_info:reserve2 [0] cust_scene[0] ---> aw_scene[0], reserve2_addr[0xb4000070956e0e9e]
+12-05 12:53:34.258  1086  4948 I [Awinic]: find [Music] scene_block with id 0
+12-05 12:53:34.258  1086  4948 I [Awinic]: aw_skt_arsi_query_param_buf_size_by_custom_info:aw_scene[Music] params len is 14444
+12-05 12:53:34.259  1086  4948 I [Awinic]: aw_skt_arsi_parsing_param_file_by_custom_info:reserve2 [0] cust_scene[0] ---> aw_scene[0], reserve2_addr[0xb4000070956e0e9e]
+12-05 12:53:34.259  1086  4948 I [Awinic]: find [Music] scene_block with id 0
+12-05 12:53:34.259  1086  4948 E [Awinic]: open awinic params file [vendor/etc/demo//AW_SPIN_MODE.bin] failed
+12-05 12:53:34.259  1086  4948 I [Awinic]: aw_skt_arsi_parsing_param_file_by_custom_info:load aw_scene[Music] params done
+12-05 12:53:34.264  1086  4948 I [Awinic]: module_info already init
+12-05 12:53:34.274  1086  4948 I [Awinic]: get total delay size[45568]!
+12-05 12:53:34.276  1086  4948 I [Awinic]: get total delay size[45568]!
+12-05 12:53:34.277  1086  4948 I [Awinic]: SKTune version is SKTune_V7_v2.4.2
+12-05 12:53:34.277  1086  4948 I [Awinic]: API version is SKTune_api_v0.0.30
+12-05 12:53:34.277  1086  4948 I [Awinic]: get total delay size[45568]!
+12-05 12:53:34.277  1086  4948 I [Awinic]: get soft boost interface success!
+12-05 12:53:34.277  1086  4948 I [Awinic]: get total delay size[45568]!
+12-05 12:53:34.277  1086  4948 I [Awinic]: init cfg[0] with module[0x0xb400006f4d7c24e8] module_cfg[0x0xb400006f4d7c2718] params_cfg[0x0xb400006f4d864c08]!
+12-05 12:53:34.279  1086  4948 I [Awinic]: set params to cfg[0] with cfg_addr[0x0xb400006f4d7b8838] params[0x0xb4000070756e9c50] params_size[14420]!
+12-05 12:53:34.279  1086  4948 I [Awinic]: AW_UI_PRESET set done!
+12-05 12:53:34.280  1086  4948 I [Awinic]: get total delay time[0, 0] except MEC module!
+12-05 12:53:34.280  1086  4948 I [Awinic]: params data random code is 0xe8a!
+12-05 12:53:34.282  1086  4948 I [Awinic]: Create kctl monitor update pThread success!
+12-05 12:53:34.282  1086  4948 I [Awinic]: enter!
+12-05 12:53:34.283  1086  4948 E [Awinic]: open /dev/awinic_ctl node failed!
+12-05 12:53:34.284  1086  4948 I [Awinic]: open aw_algo_auth kcontrol success!
+12-05 12:53:34.284  1086  4948 I [Awinic]: preapre to set authentication data to driver with[0x0 0x0 0x2006 0x0 0x1]!
+12-05 12:53:34.284  1086  4948 I [Awinic]: set authentication data to kcontrol done, ret: 0!
+12-05 12:53:34.284  1086  4948 I [Awinic]: enter!
+12-05 12:53:34.284  1086  4948 I [Awinic]: get authentication data from kcontrol done, ret: 0!
+12-05 12:53:34.284  1086  4948 I [Awinic]: get authentication data from driver with[0x0 0x0 0x2006 0x4157 0x1]!
+12-05 12:53:34.296  1086  4948 E AudioDspStreamManager: startTasks_l() but size 0
+12-05 12:53:34.303  1086  4948 E AudioALSAPlaybackHandlerBase: getQueuedFramesInfo(), pcm_get_htimestamp or trylock fail, ret -1, pcm_get_error 
+12-05 12:53:34.304  1086  1086 I EffectsFactory: Effect_Command(): self = 0xb400006fb5782840, cmdCode = 10
+12-05 12:53:34.329  1086  4948 W audio_sw_mixer: sw_mixer_mix_fp_direct_write(-),   MIXER_PLAYBACK  , path T_PRIMARY=>T_PRIMARY, size_out  8192, rb     0, latency/total: 21.333/27.740 (24.592+0.003+3.145) ms
+12-05 12:53:34.340  1177  1177 I Vibrator: Vibrator off
+12-05 12:53:34.399  1086  4948 W audio_sw_mixer: sw_mixer_mix_fp_direct_write(-),   MIXER_PLAYBACK  , path T_PRIMARY=>T_PRIMARY, size_out  8192, rb     0, latency/total: 21.333/26.484 (4.083+0.003+22.398) ms
+12-05 12:53:34.510  1356 16047 I AudioTrack: stop(22338): 0xb400007a7543dbb0, prior state:STATE_ACTIVE, packageName: com.android.systemui
+12-05 12:53:34.519  1875  5985 E AppOps  : attributionTag  not declared in manifest of com.android.systemui
+12-05 12:53:34.520  1875  4703 E AppOps  : attributionTag  not declared in manifest of com.android.systemui
+12-05 12:53:34.875  1356 16047 I AudioTrack: pause(22338): 0xb400007a7543dbb0, prior state:STATE_STOPPED, packageName: com.android.systemui
+12-05 12:53:34.877  2719  2837 I TranAuraController: onAudioPlayerChanged: uid=10138, pid=2774, playId=179831, playState=4, aPConfString=AudioPlaybackConfiguration piid:179831 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=44100}
+12-05 12:53:34.880  1875  2386 I rmsSS_AudioState: onPlaybackConfigChangedByAppState all configs = [[AudioPlaybackConfiguration piid:172679 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:164177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=48000}, AudioPlaybackConfiguration piid:178439 deviceIds:[3] type:android.media.MediaPlayer u/pid:1000/1875 state:stopped attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:169961 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179271 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170561 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179815 deviceIds:[22330] type:android.media.AudioTrack u/pid:10345/15969 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0xA00 tags= bundle=null sessionId:171097 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}, AudioPlaybackConfiguration piid:71 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179759 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:171049 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:79 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179287 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170577 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179831 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=44100}, AudioPlaybackConfiguration piid:55 deviceIds:[] type:android.media.SoundPool u/pid:1000/1875 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:87 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:1879 deviceIds:[] type:android.media.SoundPool u/pid:10137/2388 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179231 deviceIds:[] type:android.media.SoundPool u/pid:10169/27415 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIF
+12-05 12:53:34.883  1875  5985 I MediaFocusControl: abandonAudioFocus() from uid/pid 10138/2774 clientId=android.media.AudioManager@1feef70 callingPack=com.android.systemui
+12-05 12:53:34.883  1875  5985 I AS.FadeOutManager: unfadeOutUid() uid:10345
+12-05 12:53:34.887  1327  2030 E uas-service: ioclt error: fd=4 cmd=1075336211 ux_data->pid=14754 ux_data->ux_tags=0
+12-05 12:53:34.887  1198  1623 E TranFlinger_Threads: removeTrack UX fail
+12-05 12:53:34.887  1198  1295 E TranFlinger: setPareters is is 0
+12-05 12:53:34.889  1086  9575 I EffectsFactory: Effect_Command(): self = 0xb400006fb5782840, cmdCode = 4
+12-05 12:53:34.891  1213  1213 I BufferQueueProducer: [VDS-scrcpy SINK](this:0xb400006dd1267e90,id:-1,api:1,p:1213,c:1213) queueBuffer: fps=9.53 dur=1154.12 max=498.40 min=11.28
+12-05 12:53:34.891  1086  9575 I EffectsFactory: EffectRelease(): 0xb400006fb5782840
+12-05 12:53:34.893  1092  1121 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:9.520982,dur:1155.34,max:499.29,min:11.14  
+12-05 12:53:34.894  1198  1409 W audioserver: Binder 0xb4000078ed210d40 destroyed after setInheritRt before being parceled.
+12-05 12:53:34.895  1198  1409 W audioserver: Binder 0xb4000078ed210d40 destroyed after setMinSchedulerPolicy before being parceled.
+12-05 12:53:34.897  2774 16040 I NotificationPlayer: About to release MediaPlayer piid:179831 due to onCompletion
+12-05 12:53:34.897  1198  1409 W AudioPolicyManagerCustomImpl: [MTK_APM_Route]setOutputDevices() mIoHandle 13 mId 1 device (0x2)(0x1, 0x2, 0x4, 0x8, 0x10, 0x20, 0x40, 0x800, 0x1000, 0x4000, 0x100000, 0x4000000) delayMs 84 force 0 size 7
+12-05 12:53:34.902  2402  2501 I Usf_appStateManager: handleUpdateAudioFocusState uid: 10138    packageName: remove
+12-05 12:53:34.903  2402  2501 I Usf_appStateManager: handleUpdateAudioFocusState uid: 10138    packageName: remove
+12-05 12:53:34.905  2402  2766 I Usf_Hiber/stateManager: unfreeze uid: 10345 com.auralyst.app pids:[15969, 19201, 19201]  reason:audioFocusChanged   cpninfo: costTime=4ms ,last freeze 277s ago
+12-05 12:53:34.905  2402  2766 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-05 12:53:34.901, policy_scene_name=audio-focus-changed, policy_start_time=1658290177, policy_policy_name=hiber, policy_end_time=1658290181}] tid = 73
+12-05 12:53:34.907  1875  2386 I rmsSS_AudioState: onPlaybackConfigChangedByAppState all configs = [[AudioPlaybackConfiguration piid:172679 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:stopped attr:AudioAttributes: usage=USAGE_VOICE_COMMUNICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:164177 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=48000}, AudioPlaybackConfiguration piid:178439 deviceIds:[3] type:android.media.MediaPlayer u/pid:1000/1875 state:stopped attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:169961 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179271 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170561 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:179815 deviceIds:[22330] type:android.media.AudioTrack u/pid:10345/15969 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0xA00 tags= bundle=null sessionId:171097 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=48000}, AudioPlaybackConfiguration piid:71 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179759 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:paused attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:171049 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:79 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179287 deviceIds:[3] type:android.media.AudioTrack u/pid:10284/11399 state:stopped attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_UNKNOWN flags=0xA00 tags= bundle=null sessionId:170577 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}, AudioPlaybackConfiguration piid:55 deviceIds:[] type:android.media.SoundPool u/pid:1000/1875 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:87 deviceIds:[] type:android.media.SoundPool u/pid:10138/2774 state:idle attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:1879 deviceIds:[] type:android.media.SoundPool u/pid:10137/2388 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:179231 deviceIds:[] type:android.media.SoundPool u/pid:10169/27415 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x801 tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}, AudioPlaybackConfiguration piid:63 deviceIds:[] type:android.media.SoundPool u/pid:1000/2719 state:idle attr:AudioAttributes: usage=USAGE_ASSISTANCE_SONIFICAT
+12-05 12:53:34.908  2402  2531 I Usf_Hiber/appStateMachine: uid=10345, pkg=com.auralyst.app, transition from Frozen to Running, reason=audioFocusChanged
+12-05 12:53:34.909  2719  2837 I TranAuraController: onAudioPlayerChanged: uid=10138, pid=2774, playId=179831, playState=0, aPConfString=AudioPlaybackConfiguration piid:179831 deviceIds:[3] type:android.media.MediaPlayer u/pid:10138/2774 state:released attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800 tags= bundle=null sessionId:171113 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x1, sampleRate=44100}
+12-05 12:53:34.909  2402  2531 I Usf_Hiber/appStateMachine: uid:10345 exit FrozenState
+12-05 12:53:34.909  2402  2532 I Usf_Hiber/proxyManager: up_service: 10345
+12-05 12:53:34.909  2402  2532 I Usf_Hiber/proxyManager: up_sensor: uid=10345, pkgName=com.auralyst.app
+12-05 12:53:34.909  1875  5754 I UsfSystemServer/TranUsfAppInternal: un_job: 10345
+12-05 12:53:34.910  2402  2536 I Usf_Hiber/hiber: unPorxyWakeLock: uid=10345
+12-05 12:53:34.910  1875  5852 I Hiber/proxyWakeLock: remove uid: 10345 wiht all pids from wakelockUidInfo list
+12-05 12:53:34.910  1356 16047 I AudioTrack: pause(22338): 0xb400007a7543dbb0, prior state:STATE_STOPPED, packageName: com.android.systemui
+12-05 12:53:34.916  1198  1295 E TranFlinger: setPareters is is 0
+12-05 12:53:34.916  1356 16047 I AudioTrack: flush(22338): 0xb400007a7543dbb0, prior state:STATE_STOPPED, packageName: com.android.systemui
+12-05 12:53:34.917  1356 16047 I AudioTrack: stop(22338): 0xb400007a7543dbb0, prior state:STATE_FLUSHED, packageName: com.android.systemui
+12-05 12:53:34.917  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 7
+12-05 12:53:34.917  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 8
+12-05 12:53:34.918  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 10
+12-05 12:53:34.919  1356 16049 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-05 12:53:34.919  1412 31197 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-05 12:53:34.926  1356 16049 I MediaCodec: [0xb400007b1561aad0] setState: 0
+12-05 12:53:34.930  1213  1213 I BufferQueueProducer: [NotificationShade#321255](this:0xb400006eb13b4f80,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=18.36 dur=1634.22 max=1014.65 min=0.06
+12-05 12:53:34.930  1356  7334 W AMessage: failed to post message as target looper for handler 0 is gone.
+12-05 12:53:34.930  1356  7334 I AudioTrack: stop(22338): 0xb400007a7543dbb0, prior state:STATE_FLUSHED, packageName: com.android.systemui
+12-05 12:53:34.930  1356  7334 I AudioTrack: stop(22338): 0xb400007a7543dbb0, prior state:STATE_FLUSHED, packageName: com.android.systemui
+12-05 12:53:34.932  1198  1409 D APM_AudioPolicyManager: [MTK_APM_Output]releaseOutput() 13 portId 22338
+12-05 12:53:35.107  1118  1223 I libPerfCtl: xgfGetFPS pid:1213 fps:-1
+12-05 12:53:35.107  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:35.107  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:35.379  1213  1213 I BufferQueueProducer: [781e063 SurfaceView[com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity](BLAST)#321240](this:0xb400006eb142c920,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=2.00 dur=1497.13 max=499.61 min=498.46
+12-05 12:53:35.515  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-05 12:53:35.515  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-05 12:53:35.515  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :380 SSID :"NAWAF"
+12-05 12:53:35.516  1875  3839 I WifiNetworkQuality: 0.34/0.40
+12-05 12:53:35.517  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-05 12:53:35.517  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 4
+12-05 12:53:35.517  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-40
+12-05 12:53:35.826  1086  1086 E TranAudioHardware: setMixerCtlValue(), retval is -1
+12-05 12:53:35.827  1086  1086 E TranAudioHardware: setAudioPaMode(), set pa mode fail. current pa mode 0.
+12-05 12:53:35.844  1086 16054 I [Awinic]: kctl_vmax_update_pthread exit succeed!
+12-05 12:53:35.846  1086  1086 I [Awinic]: Awinic kctl monitor pthread deinit success
+12-05 12:53:35.893  1213  1213 I BufferQueueProducer: [VDS-scrcpy SINK](this:0xb400006dd1267e90,id:-1,api:1,p:1213,c:1213) queueBuffer: fps=3.99 dur=1002.86 max=455.31 min=45.46
+12-05 12:53:35.895  1092  1121 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:3.989565,dur:1002.62,max:455.75,min:44.27  
+12-05 12:53:36.008  2412 19978 I rms_NormalReclaimer: doReclaim gap: 326408
+12-05 12:53:36.011  2412 19978 I rms_PrunnerPolicy:  kill info -- AppPruner: Reclaimed 0KB while requirement is 326408KB effective:false count:12 costTime:1
+12-05 12:53:36.011  2412 19978 E TraceUtils:  call instant
+12-05 12:53:36.011  2412 19978 I rms_NormalReclaimer:  gap = 326408, targetReclaimSize = 318,8MB, prunerReclaimSize=0,0MB
+12-05 12:53:36.015  2412 19978 I rms_RecentReclaimPolicy: Final candidate bg apps size 8 while expect size 8,isCritical:true
+12-05 12:53:36.019  1875  4703 E rmsSS_ProcState: killProcess skipped: pid 20259, app is vis
+12-05 12:53:36.019  2412 19978 I rms_ProcessReclaimPolicy: Kill process: com.lemon.lvoverseas, pid: 20259, adj: 935, releaseSize: 47002
+12-05 12:53:36.037  2412 19978 I rms_ProcessReclaimPolicy: kill info -- processReclaim:  request: 326408 releaseSize: 47002 killTaskCount: 1 exemptCount: 30 effective: false
+12-05 12:53:36.037  2412 19978 I rms_NormalReclaimer: gap = 279406, processReclaimSize=45,9MB, recentReclaimSize=0,0MB
+12-05 12:53:36.107  1118  1223 I libPerfCtl: xgfGetFPS pid:1213 fps:-1
+12-05 12:53:36.108  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:36.108  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:36.297  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-05 12:53:36.296, policy_scene_name=board-temperature-changed, policy_start_time=1658291572, policy_policy_name=cpu-optimizer, policy_end_time=1658291572}] tid = 37
+12-05 12:53:36.300  2402  2505 I Usf_ThermalService/ThermalEngine: [tran_thermal_engine] event=updateBoardTemperature, op=skip, vtShell=false, temp=38.833C, level=38, scene=defaultScene, fgPkg=com.example.flutter_realtime_notification, fgAct=com.example.flutter_realtime_notification.MainActivity, screenOn=true, backlight=14, multiWin=false, gameMode=0, gameFuncMode=2, curFps=0, touch=false, limits{cpu=0,cluster0=1900000,cluster1=2300000,cluster2=0,gpu=0,isoCpu=0,brightness=0,refreshRate=0,limitFps=0,charge=0,modem=0,camera=0,torch=0,flash=0,wifi=0,hotspot=0,bt=0,volume=0,hbm=0,bgProcess=0}
+12-05 12:53:36.301  2402  2505 E Usf/policyManager: onExecuteResult: Bundle[{policy_index=1, policy_resuest_time=2026-12-05 12:53:36.298, policy_scene_name=board-temperature-changed, policy_start_time=1658291574, policy_policy_name=thermal-policy, policy_end_time=1658291576}] tid = 37
+12-05 12:53:36.363  1320  1338 E thermal_core: find_tz_idx_by_name:"Failed to find thermal zone index of mtk-master-charger\n"
+12-05 12:53:36.428  1213  1213 I BufferQueueProducer: [NotificationShade#321255](this:0xb400006eb13b4f80,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=2.00 dur=1498.14 max=499.84 min=498.84
+12-05 12:53:36.552  2332  2340 I WifiHAL : LLS RSP: data=0xb40000728e413040, len=3740
+12-05 12:53:36.552  2332  2340 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=25
+12-05 12:53:36.552  2332  2340 I WifiHAL : LLS check_data_sanity: 1841: current_radio_stat->num_channels=0
+12-05 12:53:36.552  2332  2340 I WifiHAL : LLS check_data_sanity: confirmed_size=3740, len=3740
+12-05 12:53:36.565  1875  2221 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-05 12:53:36.565  1875  2221 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-05 12:53:36.565  1875  2221 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-05 12:53:36.887  1213  1213 I BufferQueueProducer: [781e063 SurfaceView[com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity](BLAST)#321240](this:0xb400006eb142c920,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=1.99 dur=1507.84 max=509.11 min=498.60
+12-05 12:53:36.898  1213  1213 I BufferQueueProducer: [VDS-scrcpy SINK](this:0xb400006dd1267e90,id:-1,api:1,p:1213,c:1213) queueBuffer: fps=3.98 dur=1004.74 max=458.33 min=46.35
+12-05 12:53:36.900  1092  1121 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:3.980199,dur:1004.97,max:458.79,min:46.19  
+12-05 12:53:37.108  1118  1223 I libPerfCtl: xgfGetFPS pid:1213 fps:-1
+12-05 12:53:37.108  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:37.108  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:37.123  1875  2164 I rmsSS_ProcState: updateOomAdj mStateChangeItem notify
+12-05 12:53:37.407  2733  3416 I TranVoDataController: isVoDataCloudEnabled : true
+12-05 12:53:37.446  1213  1213 I BufferQueueProducer: [NotificationShade#321255](this:0xb400006eb13b4f80,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=1.96 dur=1018.77 max=510.25 min=508.52
+12-05 12:53:37.506  1477  1477 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:dumpsys notification --noredact'
+12-05 12:53:37.540 16058 16058 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: notification
+12-05 12:53:37.727  2402  2531 I Usf_Hiber/importantScene: isTrafficActive uid:10169 speed :0
+12-05 12:53:37.728  2402  2531 I Usf_Hiber/appStateMachine: uid:10169 enter FrozenState
+12-05 12:53:37.735  2402  2531 I Usf_Hiber/stateManager: freeze uid: 10169 com.transsion.camera costTime=7ms ,last unfreeze 5s ago
+12-05 12:53:37.737  2402  2536 I Usf_Hiber/hiber: checkExecutingCmp: transPkg.getUid()=10169
+12-05 12:53:37.737  2402  2536 I Usf_Hiber/hiber: tryProxyWakeLock: transPkg.getUid()=10169
+12-05 12:53:37.739  2402  2532 I Usf_Hiber/hiber: msg for start proxy frozen state
+12-05 12:53:37.740  2402  2532 I Usf_Hiber/hiber: idleUids: uid=10169, pkgName=com.transsion.camera
+12-05 12:53:37.740  2402  2532 I Usf_Hiber/proxyManager: p_service: 10169
+12-05 12:53:37.741  2402  2532 I Usf_Hiber/hiber: proxy alarm (uid=10169, pkgName=com.transsion.camera)
+12-05 12:53:37.741  2402  2532 I Usf_Hiber/proxyManager: p_alarm: uid=10169, pkgName=com.transsion.camera
+12-05 12:53:37.741  2402  2532 I Usf_Hiber/proxyManager: p_sensor: uid=10169, pkgName=com.transsion.camera
+12-05 12:53:37.843  1077 16006 I resolv  : Disconnecting {185.113.30.30/dns.adguard.com}-netId(380)-configId(0), mark 0xf017c
+12-05 12:53:37.899  1213  1213 I BufferQueueProducer: [VDS-scrcpy SINK](this:0xb400006dd1267e90,id:-1,api:1,p:1213,c:1213) queueBuffer: fps=4.00 dur=1001.23 max=463.10 min=48.34
+12-05 12:53:37.901  1092  1121 I hwcomposer: [HWCDisplay] [Display_0 (type:1, mode:2)] fps:3.996047,dur:1000.99,max:462.81,min:48.19  
+12-05 12:53:37.926  2402  2533 I Usf_Hiber/hiber: unfreeze syncBinder (type=1,callerPid=1362,callerUid=1047,targetPid=27415,targetUid=10169), rpcName: SYNC_BINDER, code: -1
+12-05 12:53:37.937  2402  2531 I Usf_Hiber/appStateMachine: uid=10169, pkg=com.transsion.camera, transition from Frozen to Running, reason=syncBinder
+12-05 12:53:37.937  2402  2531 I Usf_Hiber/appStateMachine: uid:10169 exit FrozenState
+12-05 12:53:37.952  2402  2533 W Usf_Hiber/stateManager: need check stop uid=10169 pkgName=com.transsion.camera
+12-05 12:53:37.959  2402  2533 I Usf_Hiber/stateManager: unfreeze uid: 10169 com.transsion.camera pids:[27415]  reason:syncBinder   cpninfo:TRANSACTION_-1 costTime=32ms ,last freeze 0s ago
+12-05 12:53:37.960  2402  2532 I Usf_Hiber/proxyManager: up_service: 10169
+12-05 12:53:37.960  2402  2536 I Usf_Hiber/hiber: unPorxyWakeLock: uid=10169
+12-05 12:53:37.960  2402  2532 I Usf_Hiber/proxyManager: up_sensor: uid=10169, pkgName=com.transsion.camera
+12-05 12:53:37.961  1875  4703 I Hiber/proxyWakeLock: remove uid: 10169 wiht all pids from wakelockUidInfo list
+12-05 12:53:38.011  2412 19978 I rms_NormalReclaimer: doReclaim gap: 337588
+12-05 12:53:38.019  2412 19978 I rms_PrunnerPolicy:  kill info -- AppPruner: Reclaimed 0KB while requirement is 337588KB effective:false count:12 costTime:1
+12-05 12:53:38.019  2412 19978 E TraceUtils:  call instant
+12-05 12:53:38.020  2412 19978 I rms_NormalReclaimer:  gap = 337588, targetReclaimSize = 329,7MB, prunerReclaimSize=0,0MB
+12-05 12:53:38.025  2412 19978 I rms_RecentReclaimPolicy: Final candidate bg apps size 8 while expect size 8,isCritical:true
+12-05 12:53:38.029  1875  4703 E rmsSS_ProcState: killProcess skipped: pid 20259, app is vis
+12-05 12:53:38.029  2412 19978 I rms_ProcessReclaimPolicy: Kill process: com.lemon.lvoverseas, pid: 20259, adj: 935, releaseSize: 47002
+12-05 12:53:38.046  2412 19978 I rms_ProcessReclaimPolicy: kill info -- processReclaim:  request: 337588 releaseSize: 47002 killTaskCount: 1 exemptCount: 30 effective: false
+12-05 12:53:38.047  2412 19978 I rms_NormalReclaimer: gap = 290586, processReclaimSize=45,9MB, recentReclaimSize=0,0MB
+12-05 12:53:38.108  1118  1223 I libPerfCtl: xgfGetFPS pid:1213 fps:-1
+12-05 12:53:38.108  1118  1223 I libPerfCtl: xgfGetFPS pid:2774 fps:-1
+12-05 12:53:38.108  1118  1223 I libPerfCtl: xgfGetFPS pid:11298 fps:-1
+12-05 12:53:38.147  1362  1864 I TranCam/TZService: TranCam/TZService(1864)[shouldProcessTask] mIsLowBattery  pauseDetect   02!
+12-05 12:53:38.148  1362  1864 I TranCam/TZService: TranCam/TZService(1864)[pauseDetect] Detect paused.
+12-05 12:53:38.148  1362  1864 I TranCam/TZService: TranCam/TZService(1864)[shouldProcessTask] <><><> mCapProcCondition mForceStart = 0, mProcDurationValid = 1, mIsLowBattery = 1, mTemp_Mem_PackageNameOk = 0, mTaskQueueEmpty = 0, mUnProcTaskEmpty = 0, mAbortTaskRunning = 0, previewing = 0
+12-05 12:53:38.153  2402  2531 I Usf_Hiber/importantScene: default_sms: packageName=com.transsion.smartmessage
+12-05 12:53:38.250  1477  1477 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:dumpsys notification --noredact'
+12-05 12:53:38.284 16063 16063 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: notification
+12-05 12:53:38.378  1213  1213 I BufferQueueProducer: [781e063 SurfaceView[com.example.flutter_realtime_notification/com.example.flutter_realtime_notification.MainActivity](BLAST)#321240](this:0xb400006eb142c920,id:-1,api:0,p:-1,c:1213) queueBuffer: fps=2.01 dur=1490.92 max=510.29 min=487.73
+12-05 12:53:38.497  2402  2531 I Usf_Hiber/importantScene: widget: packageName=com.rlk.weathers
+12-05 12:53:38.518  1875  3839 I TranWifiSmartAssistantController: start current network monitor 
+12-05 12:53:38.519  1875  3839 I TranWifiSmartAssistantController: userIgnored :false isScoredCurrentNetwork :true
+12-05 12:53:38.519  1875  3839 I TranWifiSmartAssistantController: mCurrentNetwork :380 SSID :"NAWAF"
+12-05 12:53:38.520  1875  3839 I WifiNetworkQuality: 0.18/0.49
+12-05 12:53:38.520  1875  3839 I WifiNetworkQuality: current rssi is sufficient
+12-05 12:53:38.520  1875  3839 I TranWifiSmartAssistantController: mNoCandidateCount : 4
+12-05 12:53:38.520  1875  3839 I TranWifiSmartAssistantController: ====>>rssi :-40
+12-05 12:53:38.652  1477  1477 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color:export ANDROID_LOG_TAGS=''; exec logcat '-d''

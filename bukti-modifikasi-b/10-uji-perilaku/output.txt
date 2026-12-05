@@ -1,0 +1,22 @@
+﻿[2026-12-05 12:53:29]
+
+D:\flutterprojects\real_time>bukti-modifikasi-b\10-uji-perilaku\jalankan-provider.bat
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 logcat -c 
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 shell "dumpsys notification --noredact"  1>bukti-modifikasi-b\10-uji-perilaku\dumpsys-hp-sebelum.txt 
+
+D:\flutterprojects\real_time>powershell -NoProfile -ExecutionPolicy Bypass -File bukti-modifikasi-b\hitung-notif.ps1 -Serial 144042556J011948  1>bukti-modifikasi-b\10-uji-perilaku\notif-sebelum.txt 
+
+D:\flutterprojects\real_time>node tools\kirim-beruntun.js http://192.168.100.7:3000 provider 3 
+
+D:\flutterprojects\real_time>powershell -NoProfile -Command "Start-Sleep -Seconds 3" 
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 shell "dumpsys notification --noredact"  1>bukti-modifikasi-b\10-uji-perilaku\dumpsys-hp-sesudah.txt 
+
+D:\flutterprojects\real_time>powershell -NoProfile -ExecutionPolicy Bypass -File bukti-modifikasi-b\hitung-notif.ps1 -Serial 144042556J011948  1>bukti-modifikasi-b\10-uji-perilaku\notif-sesudah.txt 
+
+D:\flutterprojects\real_time>adb -s 144042556J011948 logcat -d  1>bukti-modifikasi-b\10-uji-perilaku\logcat-provider.txt 
+
+D:\flutterprojects\real_time>powershell -NoProfile -Command "Select-String -Path 'bukti-modifikasi-b\10-uji-perilaku\logcat-provider.txt' -Pattern 'setState\(\) called after dispose|Unhandled Exception|FlutterError' | Out-File -FilePath 'bukti-modifikasi-b\10-uji-perilaku\cuplikan-galat.txt' -Encoding UTF8" 
+
