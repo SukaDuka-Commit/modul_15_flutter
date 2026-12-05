@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_realtime_notification/core/models/user_role.dart';
-import 'package:flutter_realtime_notification/core/services/notification_service.dart';
-import 'package:flutter_realtime_notification/core/services/socket_service.dart';
+import 'package:provider/provider.dart';
+import 'package:flutter_realtime_notification/features/announcement/state/announcement_provider.dart';
+import 'package:flutter_realtime_notification/features/auth/state/session_provider.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_app_bar_title.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/connection_banner.dart';
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_form.dart';
@@ -10,59 +10,21 @@ import 'package:flutter_realtime_notification/features/announcement/widgets/hist
 import 'package:flutter_realtime_notification/features/announcement/widgets/announcement_list.dart';
 
 class AnnouncementPage extends StatefulWidget {
-  final String userName;
-  final UserRole role;
-
-  const AnnouncementPage({
-    super.key,
-    required this.userName,
-    required this.role,
-  });
+  const AnnouncementPage({super.key});
 
   @override
   State<AnnouncementPage> createState() => _AnnouncementPageState();
 }
 
 class _AnnouncementPageState extends State<AnnouncementPage> {
-  final SocketService _socketService = SocketService();
   final TextEditingController _messageController = TextEditingController();
-  final List<Map<String, dynamic>> _announcements = [];
-
-  bool _isConnected = false;
-  static const String _serverUrl =
-      'http://192.168.100.7:3000'; // sesuaikan IP Anda
 
   @override
   void initState() {
     super.initState();
-    _connectSocket();
-  }
-
-  void _connectSocket() {
-    setState(() => _isConnected = _socketService.isConnected);
-
-    _socketService.connect(
-      serverUrl: _serverUrl,
-      onAnnouncementReceived: (data) async {
-        setState(() {
-          _announcements.insert(0, data);
-        });
-
-        final senderName = data['senderName'] ?? 'Unknown';
-        final message = data['message'] ?? '';
-
-        await NotificationService().showNotification(
-          title: 'Pengumuman dari $senderName',
-          body: message,
-        );
-      },
-      onConnected: () {
-        setState(() => _isConnected = true);
-      },
-      onDisconnected: () {
-        setState(() => _isConnected = false);
-      },
-    );
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) context.read<AnnouncementProvider>().connect();
+    });
   }
 
   void _sendAnnouncement() {
@@ -74,19 +36,8 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
       return;
     }
 
-    _socketService.sendAnnouncement(
-      senderName: widget.userName,
-      message: message,
-    );
-
-    setState(() {
-      _announcements.insert(0, {
-        'senderName': widget.userName,
-        'message': message,
-        'timestamp': DateTime.now().toIso8601String(),
-      });
-    });
-
+    final session = context.read<SessionProvider>();
+    context.read<AnnouncementProvider>().send(senderName: session.userName, message: message);
     _messageController.clear();
   }
 
@@ -98,22 +49,22 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
 
   @override
   Widget build(BuildContext context) {
-    final isSender = widget.role == UserRole.sender;
+    final session = context.watch<SessionProvider>();
+    final isSender = session.isSender;
 
     return Scaffold(
       appBar: AppBar(
         title: AnnouncementAppBarTitle(
-          userName: widget.userName,
+          userName: session.userName,
           isSender: isSender,
         ),
       ),
       body: Column(
         children: [
-          ConnectionBanner(isConnected: _isConnected),
+          ConnectionBanner(),
           if (isSender)
             AnnouncementForm(
               controller: _messageController,
-              isConnected: _isConnected,
               onSend: _sendAnnouncement,
             )
           else
@@ -121,7 +72,7 @@ class _AnnouncementPageState extends State<AnnouncementPage> {
           const Divider(),
           const HistoryHeader(),
           Expanded(
-            child: AnnouncementList(items: _announcements),
+            child: AnnouncementList(),
           ),
         ],
       ),

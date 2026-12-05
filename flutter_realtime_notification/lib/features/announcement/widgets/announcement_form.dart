@@ -1,19 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'package:flutter_realtime_notification/features/announcement/state/announcement_provider.dart';
 
 class AnnouncementForm extends StatelessWidget {
   const AnnouncementForm({
     super.key,
     required this.controller,
-    required this.isConnected,
     required this.onSend,
   });
 
   final TextEditingController controller;
-  final bool isConnected;
   final VoidCallback onSend;
 
   @override
   Widget build(BuildContext context) {
+    final isConnected = context.select<AnnouncementProvider, bool>((p) => p.isConnected);
     return Padding(
       padding: const EdgeInsets.all(8.0),
       child: Column(
