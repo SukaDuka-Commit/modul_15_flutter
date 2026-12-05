@@ -1,0 +1,6 @@
+﻿[2026-12-05 12:32:57]
+
+D:\flutterprojects\real_time>cd flutter_realtime_notification   & D:\flutter\bin\flutter.bat analyze lib 
+Analyzing lib...                                                
+No issues found! (ran in 20.5s)
+

@@ -1,0 +1,1 @@
+BERHASIL - lib\core\config\app_config.dart dibuat PERSIS dari prompt (class AppConfig, AppConfig._(), static const String serverUrl = 'http://192.168.100.7:3000'; // sesuaikan IP laptop). Belum ada yang memakainya; tidak ada file lain diubah. flutter analyze lib = "No issues found!".
