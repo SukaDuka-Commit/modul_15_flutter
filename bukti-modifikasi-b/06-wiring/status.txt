@@ -1,0 +1,1 @@
+BERHASIL - lib\my_app.dart ditambah import package:provider/provider.dart, session_provider.dart, announcement_provider.dart. MaterialApp yang lama (isinya tidak diubah, const home: const LoginPage() dipertahankan) dibungkus MultiProvider dengan ChangeNotifierProvider SessionProvider dan AnnouncementProvider. flutter analyze lib = "No issues found!".
