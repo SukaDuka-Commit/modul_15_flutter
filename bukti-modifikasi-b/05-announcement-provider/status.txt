@@ -1,0 +1,1 @@
+BERHASIL - lib\features\announcement\state\announcement_provider.dart dibuat PERSIS dari prompt (AnnouncementProvider extends ChangeNotifier dengan connect/send/_handleReceived/_handleHistory/_setConnected/_notify/dispose). Tidak ada file lain diubah. flutter analyze lib = "No issues found!".
