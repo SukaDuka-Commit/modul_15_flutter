@@ -3,6 +3,7 @@ import 'dart:developer';
 import 'dart:ui';
 
 typedef AnnouncementHandler = void Function(Map<String, dynamic> data);
+typedef HistoryHandler = void Function(List<Map<String, dynamic>> data);
 
 class SocketService {
   SocketService._internal();
@@ -14,6 +15,7 @@ class SocketService {
   String? _serverUrl;
 
   AnnouncementHandler? _onAnnouncementReceived;
+  HistoryHandler? _onHistoryReceived;
   VoidCallback? _onConnected;
   VoidCallback? _onDisconnected;
 
@@ -24,12 +26,14 @@ class SocketService {
     required AnnouncementHandler onAnnouncementReceived,
     VoidCallback? onConnected,
     VoidCallback? onDisconnected,
+    HistoryHandler? onHistoryReceived,
   }) {
     connectIfNeeded(
       serverUrl: serverUrl,
       onAnnouncementReceived: onAnnouncementReceived,
       onConnected: onConnected,
       onDisconnected: onDisconnected,
+      onHistoryReceived: onHistoryReceived,
     );
   }
 
@@ -39,9 +43,11 @@ class SocketService {
     required AnnouncementHandler onAnnouncementReceived,
     VoidCallback? onConnected,
     VoidCallback? onDisconnected,
+    HistoryHandler? onHistoryReceived,
   }) {
     _serverUrl = serverUrl;
     _onAnnouncementReceived = onAnnouncementReceived;
+    _onHistoryReceived = onHistoryReceived;
     _onConnected = onConnected;
     _onDisconnected = onDisconnected;
 
@@ -120,6 +126,17 @@ class SocketService {
         _onAnnouncementReceived?.call(Map<String, dynamic>.from(data));
       }
     });
+
+    s.off('announcement:history');
+    s.on('announcement:history', (data) {
+      if (data is List) {
+        final list = data
+            .whereType<Map>()
+            .map((e) => Map<String, dynamic>.from(e))
+            .toList();
+        _onHistoryReceived?.call(list);
+      }
+    });
   }
 
   void sendAnnouncement({required String senderName, required String message}) {
@@ -160,6 +177,7 @@ class SocketService {
       onAnnouncementReceived: _onAnnouncementReceived!,
       onConnected: _onConnected,
       onDisconnected: _onDisconnected,
+      onHistoryReceived: _onHistoryReceived,
     );
   }
 }
