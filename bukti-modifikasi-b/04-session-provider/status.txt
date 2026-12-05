@@ -1,0 +1,1 @@
+BERHASIL - lib\features\auth\state\session_provider.dart dibuat PERSIS dari prompt (SessionProvider extends ChangeNotifier, userName/role/isSender, login()). Tidak ada file lain diubah. flutter analyze lib = "No issues found!".
