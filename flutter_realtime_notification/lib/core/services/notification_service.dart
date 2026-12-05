@@ -50,7 +50,7 @@ class NotificationService {
     );
 
     await flutterLocalNotificationsPlugin.show(
-      DateTime.now().millisecondsSinceEpoch ~/ 1000,
+      DateTime.now().millisecondsSinceEpoch & 0x7FFFFFFF,
       title,
       body,
       platformChannelSpecifics,
