@@ -1,0 +1,12 @@
+﻿
+bukti-modifikasi-b\00b-reproduksi-bug\logcat-baseline.txt:423:12-05 12:21:01.457 23430 23430 E flutter : 
+[ERROR:flutter/runtime/dart_vm_initializer.cc(40)] Unhandled Exception: setState() called after dispose(): 
+_AnnouncementPageState#22fae(lifecycle state: defunct, not mounted)
+bukti-modifikasi-b\00b-reproduksi-bug\logcat-baseline.txt:449:12-05 12:21:01.459 23430 23430 E flutter : 
+[ERROR:flutter/runtime/dart_vm_initializer.cc(40)] Unhandled Exception: setState() called after dispose(): 
+_AnnouncementPageState#22fae(lifecycle state: defunct, not mounted)
+bukti-modifikasi-b\00b-reproduksi-bug\logcat-baseline.txt:477:12-05 12:21:01.460 23430 23430 E flutter : 
+[ERROR:flutter/runtime/dart_vm_initializer.cc(40)] Unhandled Exception: setState() called after dispose(): 
+_AnnouncementPageState#22fae(lifecycle state: defunct, not mounted)
+
+
