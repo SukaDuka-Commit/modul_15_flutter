@@ -1,0 +1,2 @@
+cd flutter_realtime_notification & D:\flutter\bin\flutter.bat analyze lib
+(perubahan kode: edit _goToAnnouncementPage() di lib\features\auth\pages\login_page.dart — tambah import provider & session_provider, panggil context.read<SessionProvider>().login(userName: name, role: _role); lalu Navigator.push builder: (_) => const AnnouncementPage())

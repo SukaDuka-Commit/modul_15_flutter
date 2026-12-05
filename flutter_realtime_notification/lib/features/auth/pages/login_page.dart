@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import 'package:flutter_realtime_notification/core/models/user_role.dart';
 import 'package:flutter_realtime_notification/features/announcement/pages/announcement_page.dart';
+import 'package:flutter_realtime_notification/features/auth/state/session_provider.dart';
 import 'package:flutter_realtime_notification/features/auth/widgets/name_field.dart';
 import 'package:flutter_realtime_notification/features/auth/widgets/role_selector.dart';
 
@@ -30,9 +32,11 @@ class _LoginPageState extends State<LoginPage> {
       return;
     }
 
+    context.read<SessionProvider>().login(userName: name, role: _role);
+
     Navigator.of(context).push(
       MaterialPageRoute(
-        builder: (_) => AnnouncementPage(userName: name, role: _role),
+        builder: (_) => const AnnouncementPage(),
       ),
     );
   }
